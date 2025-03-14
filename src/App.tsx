@@ -1,13 +1,21 @@
-// import { useState } from 'react'
+import { Routes, Route } from 'react-router-dom'; 
+import Welcome from './pages/welcome'; 
+import Navbar from './components/Navbar'; 
+// import Services from './components/services';
+import Contact from './pages/Contact';
 
-function App() {
+const App = () => {
   return (
     <>
-      <div>
-      </div>
-      <h1>Empecemos</h1>
+    <Navbar /> 
+      <Routes> 
+        <Route path="/" element={<Welcome />} /> 
+  
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    
     </>
-  )
-}
+  );
+};
 
-export default App
+export default App;
