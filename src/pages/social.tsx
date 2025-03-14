@@ -4,8 +4,9 @@ import tote from "../assets/img/TOTEBAG.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
 import flyers from "../assets/img/FLYERS.jpg";
+import Navbar from "../components/Navbar";
 
-const Welcome = () => {
+const Social = () => {
   const [showMore, setShowMore] = useState(false);
 
   const handleClick = () => {
@@ -14,6 +15,7 @@ const Welcome = () => {
 
   return (
     <>
+    <Navbar/>
       {/* Sección de bienvenida */}
       <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 text-gray-900 py-16">
         <motion.div
@@ -23,7 +25,7 @@ const Welcome = () => {
           transition={{ duration: 1 }}
         >
           <h1 className="text-6xl font-extrabold mb-6 drop-shadow-lg">
-            Bienvenido a Printter
+            Bienvenido a la parte social
           </h1>
           <p className="text-xl mb-6">
             La mejor experiencia en regalos personalizados y soluciones
@@ -49,10 +51,10 @@ const Welcome = () => {
           {showMore && (
             <>
               <h2 className="text-4xl font-extrabold mb-4 text-[#5b4e4f]">
-                ¿Qué ofrecemos en Printter?
+                ¿Qué ofrecemos en Social?
               </h2>
               <p className="text-xl text-gray-900 mb-6">
-                En Printter te ofrecemos una amplia gama de regalos
+                En Social te ofrecemos una amplia gama de regalos
                 personalizados que son perfectos para cualquier ocasión. Desde
                 artículos de oficina hasta artículos de lujo, todos nuestros
                 productos son exclusivos y están diseñados para sorprender a tus
@@ -225,4 +227,4 @@ const Welcome = () => {
   );
 };
 
-export default Welcome;
+export default Social;

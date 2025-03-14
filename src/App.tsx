@@ -1,19 +1,19 @@
 import { Routes, Route } from 'react-router-dom'; 
-import Welcome from './pages/welcome'; 
-import Navbar from './components/Navbar'; 
+import  Social from './pages/social'; 
+// import Navbar from './components/Navbar'; 
 // import Services from './components/services';
 import Contact from './pages/Contact';
+import Sections from './pages/sections';
 
 const App = () => {
   return (
     <>
-    <Navbar /> 
+    {/* <Navbar />  */}
       <Routes> 
-        <Route path="/" element={<Welcome />} /> 
-  
+        <Route path="/" element={<Sections />} />
+        <Route path="/social" element={<Social />} /> 
         <Route path="/contact" element={<Contact />} />
       </Routes>
-    
     </>
   );
 };
