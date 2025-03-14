@@ -48,7 +48,7 @@ const Welcome = () => {
         >
           {showMore && (
             <>
-              <h2 className="text-4xl font-extrabold mb-4 text-teal-500">
+              <h2 className="text-4xl font-extrabold mb-4 text-[#5b4e4f]">
                 ¿Qué ofrecemos en Printter?
               </h2>
               <p className="text-xl text-gray-900 mb-6">
@@ -71,7 +71,7 @@ const Welcome = () => {
       {/* Sección de Nosotros */}
       <div id="nosotros" className="py-16 bg-white">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-teal-500">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
             ¿Quiénes somos?
           </h2>
           <p className="text-xl text-gray-700 mb-6">
@@ -93,7 +93,7 @@ const Welcome = () => {
       {/* Sección de Productos */}
       <div id="productos" className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-teal-500">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
             Galería de Productos
           </h2>
           <p className="text-xl text-gray-700 mb-12">
@@ -126,7 +126,7 @@ const Welcome = () => {
        <div id="diferencia" className="py-16">
         <div className="max-w-7xl mx-auto text-center px-6">
           <motion.h2
-            className="text-4xl font-extrabold mb-6 text-teal-500"
+            className="text-4xl font-extrabold mb-6 text-[#5b4e4f]"
             initial={{ opacity: 0, y: -30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -147,7 +147,7 @@ const Welcome = () => {
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
-                className="text-2xl font-extrabold text-teal-500 mb-4"
+                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
                 initial={{ opacity: 1 }}
                 whileHover={{ opacity: 0 }}
                 transition={{ duration: 0.3 }}
@@ -173,7 +173,7 @@ const Welcome = () => {
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
-                className="text-2xl font-extrabold text-teal-500 mb-4"
+                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
                 initial={{ opacity: 1 }}
                 whileHover={{ opacity: 0 }}
                 transition={{ duration: 0.3 }}
@@ -199,7 +199,7 @@ const Welcome = () => {
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
-                className="text-2xl font-extrabold text-teal-500 mb-4"
+                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
                 initial={{ opacity: 1 }}
                 whileHover={{ opacity: 0 }}
                 transition={{ duration: 0.3 }}
