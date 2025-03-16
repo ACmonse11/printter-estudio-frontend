@@ -70,27 +70,7 @@ const Social = () => {
         </motion.div>
       </div>
 
-      {/* Sección de Nosotros */}
-      <div id="nosotros" className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
-            ¿Quiénes somos?
-          </h2>
-          <p className="text-xl text-gray-700 mb-6">
-            En Printter, somos un equipo apasionado por crear experiencias
-            únicas a través de productos personalizados. Creemos que cada regalo
-            tiene el poder de emocionar y conectar a las personas de una manera
-            especial. Nuestro compromiso es ofrecer soluciones creativas y
-            originales que hagan cada momento memorable.
-          </p>
-          <p className="text-lg text-gray-600">
-            Con una amplia variedad de opciones y un enfoque en la calidad,
-            Printter se dedica a entregar productos excepcionales que cumplan
-            con tus expectativas y más. ¡Gracias por elegirnos para hacer tus
-            momentos aún más especiales!
-          </p>
-        </div>
-      </div>
+     
 
       {/* Sección de Productos */}
       <div id="productos" className="py-16 bg-gray-50">

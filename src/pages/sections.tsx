@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const ServicesSection = () => {
   return (
 
-    <div className="py-60">
+    <div className="py-20">
       <div className="max-w-7xl mx-auto text-center px-6">
         <h2 className="text-4xl font-extrabold mb-6 text-gray-900">
           Nuestros Servicios
@@ -74,6 +74,7 @@ const ServicesSection = () => {
   whileHover={{ scale: 1.05 }}
   className="relative bg-white p-10 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
 >
+  <Link to="/corporativo" className="text-teal-600 font-semibold">
   {/* Contenido principal */}
   <motion.h3
     className="text-2xl font-bold text-gray-900 mb-4"
@@ -117,6 +118,7 @@ const ServicesSection = () => {
   >
    
   </motion.div>
+  </Link>
 </motion.div>
        
 
@@ -172,8 +174,32 @@ const ServicesSection = () => {
 
         </div>
       </div>
+       {/* Sección de Nosotros */}
+       <div id="nosotros" className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto text-center px-6">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+            ¿Quiénes somos?
+          </h2>
+          <p className="text-xl text-gray-700 mb-6">
+            En Printter, somos un equipo apasionado por crear experiencias
+            únicas a través de productos personalizados. Creemos que cada regalo
+            tiene el poder de emocionar y conectar a las personas de una manera
+            especial. Nuestro compromiso es ofrecer soluciones creativas y
+            originales que hagan cada momento memorable.
+          </p>
+          <p className="text-lg text-gray-600">
+            Con una amplia variedad de opciones y un enfoque en la calidad,
+            Printter se dedica a entregar productos excepcionales que cumplan
+            con tus expectativas y más. ¡Gracias por elegirnos para hacer tus
+            momentos aún más especiales!
+          </p>
+        </div>
+      </div>
+
     </div>
+    
   );
+  
 };
 
 export default ServicesSection;
