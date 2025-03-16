@@ -6,10 +6,10 @@ const ServicesSection = () => {
 
     <div className="py-50">
       <div className="max-w-7xl mx-auto text-center px-6">
-        <h2 className="text-4xl font-extrabold mb-6 text-teal-500">
+        <h2 className="text-4xl font-extrabold mb-6 text-gray-900">
           Nuestros Servicios
         </h2>
-        <p className="text-lg text-[#917879] mb-12">
+        <p className="text-lg ttext-gray-900 mb-12">
           Ofrecemos soluciones personalizadas en diversas áreas para cubrir todas tus necesidades.
         </p>
 
@@ -19,54 +19,156 @@ const ServicesSection = () => {
           {/* Social */}
           
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="bg-white p-10 rounded-lg shadow-lg border-l-8 border-teal-500 text-center hover:shadow-2xl transition-all"
-          >
+  whileHover={{ scale: 1.05 }}
+  className="relative bg-white p-10 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
+>
               <Link
               to="/social"
               className="text-teal-600 font-semibold"
             >
-            <h3 className="text-2xl font-bold text-[#917879] mb-4">Social</h3>
-            <p className="text-gray-700 mb-4">
-              Crea momentos inolvidables con nuestros productos personalizados para eventos sociales.
-            </p>
+           <motion.h3
+    className="text-2xl font-bold text-gray-900 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+    Social
+  </motion.h3>
+  <motion.p
+    className="text-gray-700 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+      TEXTO DE SOCIAL 
+  </motion.p>
+  <motion.div
+    className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
+    whileHover={{ opacity: 1 }}
+    transition={{ duration: 0.4 }}
+  >
+    {/* Imagen visible al hacer hover */}
+    <motion.img
+      src="/src/assets/img/BORDADOS.jpg"
+      alt="Textil"
+      className="w-full h-full object-cover rounded-lg"
+      initial={{ scale: 1 }}
+      whileHover={{ scale: 1.1 }}
+      transition={{ duration: 0.3 }}
+    />
+  </motion.div>
+
+  {/* Enlace */}
+  <motion.div
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+  </motion.div>
           
             </Link>
           </motion.div>
 
           {/* Corporativo */}
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="bg-white p-10 rounded-lg shadow-lg border-l-8 border-blue-500 text-center hover:shadow-2xl transition-all"
-          >
-            <h3 className="text-2xl font-bold text-[#917879] mb-4">Corporativo</h3>
-            <p className="text-gray-700 mb-4">
-              Potencia tu marca con regalos y artículos promocionales diseñados para empresas.
-            </p>
-            <Link
-              to="/corporativo"
-              className="text-blue-600 font-semibold hover:underline"
-            >
-              Ver más →
-            </Link>
-          </motion.div>
+  whileHover={{ scale: 1.05 }}
+  className="relative bg-white p-10 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
+>
+  {/* Contenido principal */}
+  <motion.h3
+    className="text-2xl font-bold text-gray-900 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+    Corporativo
+  </motion.h3>
+
+  <motion.p
+    className="text-gray-700 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+      Potencia tu marca con regalos y artículos promocionales diseñados para empresas.
+  </motion.p>
+
+  <motion.div
+    className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
+    whileHover={{ opacity: 1 }}
+    transition={{ duration: 0.4 }}
+  >
+    {/* Imagen visible al hacer hover */}
+    <motion.img
+      src="/src/assets/img/BORDADOS.jpg"
+      alt="Textil"
+      className="w-full h-full object-cover rounded-lg"
+      initial={{ scale: 1 }}
+      whileHover={{ scale: 1.1 }}
+      transition={{ duration: 0.3 }}
+    />
+  </motion.div>
+
+  {/* Enlace */}
+  <motion.div
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+   
+  </motion.div>
+</motion.div>
+       
 
           {/* Textil */}
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="bg-white p-10 rounded-lg shadow-lg border-l-8 border-green-500 text-center hover:shadow-2xl transition-all"
-          >
-            <h3 className="text-2xl font-bold text-[#917879] mb-4">Textil</h3>
-            <p className="text-gray-700 mb-4">
-              Personaliza prendas y accesorios con la mejor calidad en bordados y estampados.
-            </p>
-            <Link
-              to="/textil"
-              className="text-green-600 font-semibold hover:underline"
-            >
-              Ver más →
-            </Link>
-          </motion.div>
+  whileHover={{ scale: 1.05 }}
+  className="relative bg-white p-10 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
+>
+  {/* Contenido principal */}
+  <motion.h3
+    className="text-2xl font-bold text-gray-900 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+    Textil
+  </motion.h3>
+
+  <motion.p
+    className="text-gray-700 mb-4"
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+    Personaliza prendas y accesorios con la mejor calidad en bordados y estampados.
+  </motion.p>
+
+  <motion.div
+    className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
+    whileHover={{ opacity: 1 }}
+    transition={{ duration: 0.4 }}
+  >
+    {/* Imagen visible al hacer hover */}
+    <motion.img
+      src="/src/assets/img/BORDADOS.jpg"
+      alt="Textil"
+      className="w-full h-full object-cover rounded-lg"
+      initial={{ scale: 1 }}
+      whileHover={{ scale: 1.1 }}
+      transition={{ duration: 0.3 }}
+    />
+  </motion.div>
+
+  {/* Enlace */}
+  <motion.div
+    initial={{ opacity: 1 }}
+    whileHover={{ opacity: 0 }}
+    transition={{ duration: 0.3 }}
+  >
+  </motion.div>
+</motion.div>
+
 
         </div>
       </div>

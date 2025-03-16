@@ -49,7 +49,7 @@ const Navbar = () => {
             Inicio
           </Link>
         </li>
-        <li>
+        {/* <li>
           <Link
             to="#productos"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
@@ -58,7 +58,7 @@ const Navbar = () => {
           >
             Secciones
           </Link>
-        </li>
+        </li> */}
         <li>
           <Link
             to="#services"
@@ -70,14 +70,7 @@ const Navbar = () => {
           </Link>
         </li>
         <li>
-          <Link
-            to="/contact"
-            className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
-              isActive("/contact") ? "text-teal-300 border-b-2 border-teal-300" : "text-white hover:text-teal-300"
-            }`}
-          >
-            Contacto
-          </Link>
+          
         </li>
       </ul>
     </nav>
