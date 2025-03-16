@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const ServicesSection = () => {
   return (
 
-    <div className="py-60">
+    <div className="py-50">
       <div className="max-w-7xl mx-auto text-center px-6">
         <h2 className="text-4xl font-extrabold mb-6 text-teal-500">
           Nuestros Servicios
