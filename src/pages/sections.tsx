@@ -49,7 +49,7 @@ const ServicesSection = () => {
   >
     {/* Imagen visible al hacer hover */}
     <motion.img
-      src="/src/assets/img/BORDADOS.jpg"
+      src="/src/assets/img/PORTADA SOCIAL.jpg"
       alt="Textil"
       className="w-full h-full object-cover rounded-lg"
       initial={{ scale: 1 }}
@@ -101,7 +101,7 @@ const ServicesSection = () => {
   >
     {/* Imagen visible al hacer hover */}
     <motion.img
-      src="/src/assets/img/BORDADOS.jpg"
+      src="/src/assets/img/PORTADA CORPORATIVO.jpg"
       alt="Textil"
       className="w-full h-full object-cover rounded-lg"
       initial={{ scale: 1 }}
@@ -153,7 +153,7 @@ const ServicesSection = () => {
   >
     {/* Imagen visible al hacer hover */}
     <motion.img
-      src="/src/assets/img/BORDADOS.jpg"
+      src="/src/assets/img/PORTADA TEXTIL.jpg"
       alt="Textil"
       className="w-full h-full object-cover rounded-lg"
       initial={{ scale: 1 }}
