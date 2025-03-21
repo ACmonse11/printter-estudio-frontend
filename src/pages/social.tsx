@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import tote from "../assets/img/TOTEBAG.jpg";
+import tote from "../assets/img/PORTADA-SOCIAL.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
 import flyers from "../assets/img/FLYERS.jpg";
@@ -15,34 +15,48 @@ const Social = () => {
 
   return (
     <>
-    <Navbar/>
-      {/* Sección de bienvenida */}
-      <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 text-gray-900 py-16">
-        <motion.div
-          className="text-center max-w-4xl p-8"
-          initial={{ opacity: 0, y: -30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-        >
-          <h1 className="text-6xl font-extrabold mb-6 drop-shadow-lg">
-            Bienvenido a la parte social
-          </h1>
-          <p className="text-xl mb-6">
-            La mejor experiencia en regalos personalizados y soluciones
-            exclusivas. Sorprende con un detalle único e inolvidable.
-          </p>
-          <motion.button
-            className="bg-transparent text-gray-900 px-8 py-4 rounded-lg font-bold text-lg border-2 border-gray-900 hover:bg-gray-900 hover:text-white transition duration-300"
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            aria-label="Descubre más"
-            onClick={handleClick}
-          >
-            {showMore ? "Ver Menos" : "Descubre más"}
-          </motion.button>
-        </motion.div>
+      <Navbar />
+      <div
+        className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
+        style={{
+          backgroundImage: `url(${tote})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
+        {/* Filtro de opacidad sobre la imagen */}
+        <div className="absolute inset-0 bg-black opacity-70"></div> {/* Fondo semitransparente */}
 
-        <motion.div
+        <div className="id container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
+          {/* Texto y Botón */}
+          <div className="text-center">
+            <motion.h1
+              className="text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
+              initial={{ opacity: 0, y: -50 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+            >
+              Bienvenido a Social
+            </motion.h1>
+            <motion.p
+              className="text-lg sm:text-xl mb-8"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.3, duration: 1 }}
+            >
+              La mejor experiencia en regalos personalizados y soluciones exclusivas. Sorprende con un detalle único e inolvidable.
+            </motion.p>
+
+            <motion.button
+              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300"
+              whileHover={{ scale: 1.1 }} 
+              whileTap={{ scale: 0.9 }}
+              onClick={handleClick}
+            >
+              {showMore ? "Ver Menos" : "Descubre más"}
+            </motion.button>
+
+            {/* <motion.div
           className="mt-0 max-w-4xl mx-auto text-center transition-all"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: showMore ? 1 : 0, y: showMore ? 10 : 0 }}
@@ -50,7 +64,8 @@ const Social = () => {
         >
           {showMore && (
             <>
-              <h2 className="text-4xl font-extrabold mb-4 text-[#5b4e4f]">
+              <h2 classNam
+              +oik7uy |23456789o0p'´+trewqa<FDGHJKL vbne="text-4xl font-extrabold mb-4 text-[#5b4e4f]">
                 ¿Qué ofrecemos en Social?
               </h2>
               <p className="text-xl text-gray-900 mb-6">
@@ -67,28 +82,8 @@ const Social = () => {
               </p>
             </>
           )}
-        </motion.div>
-      </div>
-
-      {/* Sección de Nosotros */}
-      <div id="nosotros" className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
-            ¿Quiénes somos?
-          </h2>
-          <p className="text-xl text-gray-700 mb-6">
-            En Printter, somos un equipo apasionado por crear experiencias
-            únicas a través de productos personalizados. Creemos que cada regalo
-            tiene el poder de emocionar y conectar a las personas de una manera
-            especial. Nuestro compromiso es ofrecer soluciones creativas y
-            originales que hagan cada momento memorable.
-          </p>
-          <p className="text-lg text-gray-600">
-            Con una amplia variedad de opciones y un enfoque en la calidad,
-            Printter se dedica a entregar productos excepcionales que cumplan
-            con tus expectativas y más. ¡Gracias por elegirnos para hacer tus
-            momentos aún más especiales!
-          </p>
+        </motion.div> */}
+          </div>
         </div>
       </div>
 
@@ -112,7 +107,7 @@ const Social = () => {
               >
                 <img
                   src={img}
-                  alt={`Producto ${index }`}
+                  alt={`Producto ${index}`}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent flex items-center justify-center text-white text-2xl font-bold opacity-0 hover:opacity-100 transition-opacity duration-300">
@@ -124,8 +119,8 @@ const Social = () => {
         </div>
       </div>
 
-       {/* Sección de ¿Por qué somos diferentes? */}
-       <div id="diferencia" className="py-16">
+      {/* Sección de ¿Por qué somos diferentes? */}
+      <div id="diferencia" className="py-16">
         <div className="max-w-7xl mx-auto text-center px-6">
           <motion.h2
             className="text-4xl font-extrabold mb-6 text-[#5b4e4f]"
@@ -145,7 +140,7 @@ const Social = () => {
           >
             {/* Tarjeta 1 */}
             <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
+              className="relative bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
@@ -158,7 +153,7 @@ const Social = () => {
               </motion.h3>
               <motion.div
                 className="text-gray-700 opacity-0 absolute inset-0 flex items-center justify-center p-4 rounded-lg bg-black"
-                whileHover={{ opacity: 20 }}
+                whileHover={{ opacity: 1 }}
                 transition={{ duration: 0.4 }}
               >
                 <p className="text-white text-center">
@@ -171,7 +166,7 @@ const Social = () => {
 
             {/* Tarjeta 2 */}
             <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
+              className="relative bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
@@ -197,7 +192,7 @@ const Social = () => {
 
             {/* Tarjeta 3 */}
             <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
+              className="relative bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
               whileHover={{ scale: 1.05 }}
             >
               <motion.h3
