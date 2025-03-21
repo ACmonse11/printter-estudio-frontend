@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+// import portadasoc from "../assets/img/PORTADA-SOCIAL.jpg";
 import tote from "../assets/img/PORTADA-SOCIAL.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
@@ -19,7 +20,7 @@ const Social = () => {
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          backgroundImage: `url(${tote})`,
+          // backgroundImage: `url(${portadasoc})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

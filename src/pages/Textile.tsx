@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import portadatextil from "../assets/img/PORTADA-TEXTIL.jpg";
+// import portadatextil from "../assets/img/PORTADA-TEXTIL.jpg";
 import tote from "../assets/img/TOTEBAG.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
@@ -21,7 +21,7 @@ const Textile = () => {
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          backgroundImage: `url(${portadatextil})`,
+          // backgroundImage: `url(${portadatextil})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}

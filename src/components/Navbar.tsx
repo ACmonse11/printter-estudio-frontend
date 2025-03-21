@@ -45,6 +45,7 @@ const Navbar = () => {
       {/* Enlaces de navegación */}
       <ul className={`lg:flex space-x-6 ${isOpen ? "block" : "hidden"} lg:block`}>
         <li>
+
           <Link
             to="/"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
@@ -58,7 +59,7 @@ const Navbar = () => {
           <Link
             to="/social"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
-              isActive("/social") ? "text-teal-300 border-b-2 border-teal-300" : "text-white hover:text-teal-300"
+              isActive("/social") ? "text-white" : "text-white hover:text-teal-300"
             }`}
           >
             Social
@@ -68,7 +69,7 @@ const Navbar = () => {
           <Link
             to="/corporative"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
-              isActive("/corporativo") ? "text-teal-300 border-b-2 border-teal-300" : "text-white hover:text-teal-300"
+              isActive("/corporativo") ? "text-teal-300 border-teal-300" : "text-white hover:text-teal-300"
             }`}
           >
             Corporativo
@@ -78,12 +79,13 @@ const Navbar = () => {
           <Link
             to="/Textile"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
-              isActive("/textil") ? "text-teal-300 border-b-2 border-teal-300" : "text-white hover:text-teal-300"
+              isActive("/textil") ? "text-teal-300 border-teal-300" : "text-white hover:text-teal-300"
             }`}
           >
             Textil
           </Link>
         </li>
+
       </ul>
     </nav>
   );
