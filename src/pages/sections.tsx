@@ -3,6 +3,9 @@ import { motion } from "framer-motion";
 import logne from "../assets/img/LOGO-NEGRO.png";
 import Footer from "../components/Footer";
 
+// Asegúrate de tener estas imágenes en tu proyecto
+import madera from "../assets/img/PORTADA-SOCIAL.jpg";
+
 const ServicesSection = () => {
   return (
     <>
@@ -45,7 +48,7 @@ const ServicesSection = () => {
             <motion.div
               key={index}
               whileHover={{ scale: 1.05 }}
-              className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
+              className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
             >
               <Link to={service.link} className="block">
                 <h3 className="text-3xl font-semibold text-gray-900 mb-4">{service.title}</h3>
@@ -70,49 +73,55 @@ const ServicesSection = () => {
         </div>
       </div>
 
-      {/* Sección Informativa */}
-      <div className="py-24 bg-gray-50">
-        <div className="max-w-5xl mx-auto px-6">
-          {[
-            {
-              id: "nosotros",
-              title: "¿Quiénes somos?",
-              text1:
-                "En Printter, somos un equipo apasionado por crear experiencias únicas a través de productos personalizados. Creemos que cada detalle cuenta y que cada regalo tiene el poder de emocionar y conectar.",
-              text2:
-                "Nuestra misión es ofrecer productos de calidad con un diseño excepcional, asegurando que cada cliente tenga una experiencia inigualable.",
-            },
-            {
-              id: "mision",
-              title: "Nuestra Misión",
-              text1:
-                "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia.",
-              text2:
-                "Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
-            },
-            {
-              id: "vision",
-              title: "Nuestra Visión",
-              text1:
-                "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos.",
-              text2:
-                "Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
-            },
-          ].map((section, index) => (
-            <div
-              key={index}
-              id={section.id}
-              className={`py-20 ${index % 2 === 0 ? "bg-white" : "bg-gray-100"} text-center`}
-            >
-              <div className="max-w-4xl mx-auto">
-                <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">{section.title}</h2>
-                <p className="text-lg text-gray-700 mb-6 leading-relaxed">{section.text1}</p>
-                <p className="text-base text-gray-600 leading-relaxed">{section.text2}</p>
-              </div>
+      {/* Sección Informativa alternando texto e imagen */}
+      {[
+        {
+          id: "nosotros",
+          title: "¿Quiénes somos?",
+          text: "Equipo de profesionales con superpoderes creativos capaces de crear y conceptualizar la magia que necesita tu marca para trascender fronteras en calidad y creatividad. Somos un laboratorio de ideas que brinda soluciones innovadoras a las necesidades de tu empresa o negocio a través de la construcción de la idea creativa de tu proyecto o la selección de materiales y acabados requeridos para tu proyecto.",
+          img: madera,
+          reverse: false, // Imagen a la derecha
+        },
+        {
+          id: "mision",
+          title: "Nuestra Misión",
+          text: "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia. Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
+          img: madera,
+          reverse: true, // Imagen a la izquierda
+        },
+        {
+          id: "vision",
+          title: "Nuestra Visión",
+          text: "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos. Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
+          img: madera,
+          reverse: false, // Imagen a la derecha
+        },
+      ].map((section, index) => (
+        <div
+          key={index}
+          id={section.id}
+          className={`flex flex-col lg:flex-row ${
+            section.reverse ? "lg:flex-row-reverse" : ""
+          } items-stretch bg-white my-10 shadow-lg rounded-lg`}
+        >
+          {/* Texto */}
+          <div className="lg:w-1/2 flex items-center justify-center p-12">
+            <div className="max-w-md">
+              <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">{section.title}</h2>
+              <p className="text-lg leading-relaxed text-gray-700">{section.text}</p>
             </div>
-          ))}
+          </div>
+
+          {/* Imagen */}
+          <div className="lg:w-1/2">
+            <img
+              src={section.img}
+              alt={section.title}
+              className="w-full h-full object-cover rounded-lg"
+            />
+          </div>
         </div>
-      </div>
+      ))}
 
       <Footer />
     </>
