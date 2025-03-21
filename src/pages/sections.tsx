@@ -3,6 +3,9 @@ import { motion } from "framer-motion";
 import logne from "../assets/img/LOGO-NEGRO.png";
 import Footer from "../components/Footer";
 
+// Asegúrate de tener estas imágenes en tu proyecto
+import madera from "../assets/img/PORTADA-SOCIAL.jpg";
+
 const ServicesSection = () => {
   return (
     <>
@@ -45,7 +48,7 @@ const ServicesSection = () => {
             <motion.div
               key={index}
               whileHover={{ scale: 1.05 }}
-              className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#5b4e4f] text-center hover:shadow-2xl transition-all overflow-hidden"
+              className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
             >
               <Link to={service.link} className="block">
                 <h3 className="text-3xl font-semibold text-gray-900 mb-4">{service.title}</h3>
@@ -78,19 +81,25 @@ const ServicesSection = () => {
               id: "nosotros",
               title: "¿Quiénes somos?",
               text1:
-                "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar."
+                "En Printter, somos un equipo apasionado por crear experiencias únicas a través de productos personalizados. Creemos que cada detalle cuenta y que cada regalo tiene el poder de emocionar y conectar.",
+              text2:
+                "Nuestra misión es ofrecer productos de calidad con un diseño excepcional, asegurando que cada cliente tenga una experiencia inigualable.",
             },
             {
               id: "mision",
-              title: "Misión",
+              title: "Nuestra Misión",
               text1:
-                "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio."
+                "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia.",
+              text2:
+                "Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
             },
             {
               id: "vision",
               title: "Nuestra Visión",
               text1:
-                "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos."
+                "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos.",
+              text2:
+                "Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
             },
           ].map((section, index) => (
             <div
@@ -101,11 +110,21 @@ const ServicesSection = () => {
               <div className="max-w-4xl mx-auto">
                 <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">{section.title}</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">{section.text1}</p>
+                <p className="text-base text-gray-600 leading-relaxed">{section.text2}</p>
               </div>
             </div>
-          ))}
+          </div>
+
+          {/* Imagen */}
+          <div className="lg:w-1/2">
+            <img
+              src={section.img}
+              alt={section.title}
+              className="w-full h-full object-cover rounded-lg"
+            />
+          </div>
         </div>
-      </div>
+      ))}
 
       <Footer />
     </>

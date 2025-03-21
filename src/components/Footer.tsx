@@ -3,7 +3,7 @@ import Logoblan from "../assets/img/LOGO-BCO (1).png";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#82756a] text-white py-12 px-8 shadow-lg bottom-0 left-0 w-full z-50">
+    <footer className="bg-[#000000] text-white py-12 px-8 shadow-lg bottom-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
         
         {/* Sección 1: Logo y descripción */}
