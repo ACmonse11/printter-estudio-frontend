@@ -45,8 +45,7 @@ const Textile = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3, duration: 1 }}
           >
-            La mejor experiencia en regalos personalizados y soluciones
-            exclusivas. Sorprende con un detalle único e inolvidable.
+            Los textiles son esenciales para el uso y el público al que se destinan
           </motion.p>
 
           <motion.button

@@ -45,7 +45,7 @@ const Social = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
             >
-              La mejor experiencia en regalos personalizados y soluciones exclusivas. Sorprende con un detalle único e inolvidable.
+              Encuentra el obsequio perfecto para crear momentos inolvidables. Detalles únicos que dejarán una huella en quien los reciba.
             </motion.p>
 
             <motion.button

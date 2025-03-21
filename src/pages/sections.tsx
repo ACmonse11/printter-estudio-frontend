@@ -25,19 +25,19 @@ const ServicesSection = () => {
           {[
             {
               title: "Social",
-              text: "Eventos inolvidables con impresiones únicas y personalizadas.",
+              text: "Productos ideales para un regalo inolvidables.",
               link: "/social",
               img: "/src/assets/img/PORTADA-SOCIAL.jpg",
             },
             {
               title: "Corporativo",
-              text: "Potencia tu marca con regalos promocionales de alta calidad.",
+              text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
               link: "/corporative",
               img: "/src/assets/img/PORTADA-CORPORATIVO.jpg",
             },
             {
               title: "Textil",
-              text: "Personaliza prendas con la mejor calidad y diseño.",
+              text: "Productos de diferentes tejidos y destinados para diferentes usos.",
               link: "/Textile",
               img: "/src/assets/img/PORTADA-TEXTIL.jpg",
             },
@@ -78,25 +78,19 @@ const ServicesSection = () => {
               id: "nosotros",
               title: "¿Quiénes somos?",
               text1:
-                "En Printter, somos un equipo apasionado por crear experiencias únicas a través de productos personalizados. Creemos que cada detalle cuenta y que cada regalo tiene el poder de emocionar y conectar.",
-              text2:
-                "Nuestra misión es ofrecer productos de calidad con un diseño excepcional, asegurando que cada cliente tenga una experiencia inigualable.",
+                "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar."
             },
             {
               id: "mision",
-              title: "Nuestra Misión",
+              title: "Misión",
               text1:
-                "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia.",
-              text2:
-                "Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
+                "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio."
             },
             {
               id: "vision",
               title: "Nuestra Visión",
               text1:
-                "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos.",
-              text2:
-                "Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
+                "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos."
             },
           ].map((section, index) => (
             <div
@@ -107,7 +101,6 @@ const ServicesSection = () => {
               <div className="max-w-4xl mx-auto">
                 <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">{section.title}</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">{section.text1}</p>
-                <p className="text-base text-gray-600 leading-relaxed">{section.text2}</p>
               </div>
             </div>
           ))}

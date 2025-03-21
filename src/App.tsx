@@ -1,11 +1,10 @@
 import { Routes, Route } from 'react-router-dom'; 
 import Social from './pages/social';
-// import Navbar from './components/Navbar'; 
-// import Services from './components/services';
 import Contact from './pages/Contact';
 import Sections from './pages/sections';
 import Corporative from './pages/Corporative';
 import Textile from './pages/Textile';
+import '@fortawesome/fontawesome-free/css/all.min.css';
 
 const App = () => {
   return (
