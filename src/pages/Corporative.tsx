@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import portadacor from "../assets/img/PORTADA-CORPORATIVO.jpg";
+import portadacor from "../assets/img/FONDO TULIPANES CORP.png";
 import tote from "../assets/img/TOTEBAG.jpg";
 import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/FOTOBOTONES.jpg";
-import flyers from "../assets/img/FLYERS.jpg";
+import fbotones from "../assets/img/KIT 5.jpg";
+import flyers from "../assets/img/KIT 5.jpg";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ComponentContac from "../components/ComponetContact";

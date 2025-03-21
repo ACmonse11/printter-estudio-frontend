@@ -4,7 +4,9 @@ import logne from "../assets/img/LOGO-NEGRO.png";
 import Footer from "../components/Footer";
 
 // Asegúrate de tener estas imágenes en tu proyecto
-import madera from "../assets/img/PORTADA-SOCIAL.jpg";
+import madera from "../assets/img/FONDO TULIPANES TEXTIL NEGRO.png";
+import tulipanesrosa from "../assets/img/FONDO TULIPANES SOCIAL BCO.jpg"
+import fondonegro from "../assets/img/FONDO TULIPANES CORP.png"
 
 const ServicesSection = () => {
   return (
@@ -85,14 +87,14 @@ const ServicesSection = () => {
           id: "mision",
           title: "Nuestra Misión",
           text: "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia. Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
-          img: madera,
+          img: tulipanesrosa,
           reverse: true, // Imagen a la izquierda
         },
         {
           id: "vision",
           title: "Nuestra Visión",
           text: "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos. Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
-          img: madera,
+          img: fondonegro,
           reverse: false, // Imagen a la derecha
         },
       ].map((section, index) => (

@@ -3,7 +3,7 @@ import Logoblan from "../assets/img/LOGO-BCO (1).png";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#000000] text-white py-12 px-8 shadow-lg bottom-0 left-0 w-full z-50">
+    <footer className="bg-[#000000] text-white py-10 px-8 shadow-lg bottom-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
         
         {/* Sección 1: Logo y descripción */}
@@ -37,13 +37,13 @@ const Footer = () => {
             Contacto
           </h3>
           <p className="flex items-center text-gray-300 mb-2">
-            <FaMapMarkerAlt className="mr-2 text-lg" /> CDMX, México
+            <FaMapMarkerAlt className="mr-2 text-lg" /> Cancun,Mexico
           </p>
           <p className="flex items-center text-gray-300 mb-2">
-            <FaPhone className="mr-2 text-lg" /> +52 55 1234 5678
+            <FaPhone className="mr-2 text-lg" /> +983 311 0283
           </p>
           <p className="flex items-center text-gray-300">
-            <FaEnvelope className="mr-2 text-lg" /> contacto@printter.com
+            <FaEnvelope className="mr-2 text-lg" /> ventas.1@printterestudio.com
           </p>
         </div>
       </div>

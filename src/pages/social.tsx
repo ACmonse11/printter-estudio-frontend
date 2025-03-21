@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-// import portadasoc from "../assets/img/PORTADA-SOCIAL.jpg";
+// import portadasoc from "../assets/img/ PORTADA-SOCIAL.jpg";
 import tote from "../assets/img/PORTADA-SOCIAL.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
 import flyers from "../assets/img/FLYERS.jpg";
 import Navbar from "../components/Navbar";
+import portadacor from "../assets/img/FONDO TULIPANES SOCIAL BCO.jpg";
 
 const Social = () => {
   const [showMore, setShowMore] = useState(false);
@@ -23,6 +24,7 @@ const Social = () => {
           // backgroundImage: `url(${portadasoc})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
+          backgroundImage: `url(${portadacor})`,
         }}
       >
         {/* Filtro de opacidad sobre la imagen */}
