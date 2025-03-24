@@ -1,22 +1,27 @@
-import { Routes, Route } from 'react-router-dom'; 
-import Social from './pages/social';
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import Social from './pages/Social';
 import Contact from './pages/Contact';
-import Sections from './pages/sections';
+import Sections from './pages/Sections';
 import Corporative from './pages/Corporative';
 import Textile from './pages/Textile';
+import WhatsappButton from './components/WhatsappButton';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
-const App = () => {
+const App: React.FC = () => {
   return (
     <>
-    {/* <Navbar />  */}
+      {/* <Navbar />  */}
       <Routes> 
         <Route path="/" element={<Sections />} />
         <Route path="/social" element={<Social />} /> 
-        <Route path="/Contact" element={<Contact />} />
-        <Route path="/Corporative" element={<Corporative />} />
-        <Route path="/Textile" element={<Textile />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/corporative" element={<Corporative />} />
+        <Route path="/textile" element={<Textile />} />
       </Routes>
+
+      {/* Botón flotante de WhatsApp */}
+      <WhatsappButton />
     </>
   );
 };
