@@ -4,9 +4,9 @@ import logne from "../assets/img/LOGO-NEGRO.png";
 import Footer from "../components/Footer";
 
 // Asegúrate de tener estas imágenes en tu proyecto
-import madera from "../assets/img/FONDO TULIPANES TEXTIL NEGRO.png";
-import tulipanesrosa from "../assets/img/FONDO TULIPANES SOCIAL BCO.jpg"
-import fondonegro from "../assets/img/FONDO TULIPANES CORP.png"
+import madera from "../assets/img/PORTADA CORPORATIVO TULIPANES.jpg";
+import tulipanesrosa from "../assets/img/PORTADA SOCIAL TULIPANES.jpg"
+import fondonegro from "../assets/img/PORYADA TEXTIL TULIPANES.jpg"
 
 const ServicesSection = () => {
   return (
@@ -38,7 +38,7 @@ const ServicesSection = () => {
               title: "Corporativo",
               text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
               link: "/corporative",
-              img: "/src/assets/img/PORTADA-CORPORATIVO.jpg",
+              img: "/src/assets/img/PORTADA CORPORATIVO.jpg",
             },
             {
               title: "Textil",
@@ -79,21 +79,21 @@ const ServicesSection = () => {
         {
           id: "nosotros",
           title: "¿Quiénes somos?",
-          text: "Equipo de profesionales con superpoderes creativos capaces de crear y conceptualizar la magia que necesita tu marca para trascender fronteras en calidad y creatividad. Somos un laboratorio de ideas que brinda soluciones innovadoras a las necesidades de tu empresa o negocio a través de la construcción de la idea creativa de tu proyecto o la selección de materiales y acabados requeridos para tu proyecto.",
+          text: "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar.",
           img: madera,
           reverse: false, // Imagen a la derecha
         },
         {
           id: "mision",
           title: "Nuestra Misión",
-          text: "Brindar soluciones creativas y personalizadas para hacer que cada ocasión sea especial, con productos que capturan la esencia de cada historia. Nos esforzamos por superar expectativas y ofrecer experiencias únicas a través de la personalización y la excelencia en cada detalle.",
+          text: "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio.",
           img: tulipanesrosa,
           reverse: true, // Imagen a la izquierda
         },
         {
           id: "vision",
           title: "Nuestra Visión",
-          text: "Ser la empresa líder en personalización, reconocida por la innovación y calidad de nuestros productos. Queremos inspirar a nuestros clientes a expresar su identidad a través de creaciones únicas y memorables.",
+          text: "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos.",
           img: fondonegro,
           reverse: false, // Imagen a la derecha
         },

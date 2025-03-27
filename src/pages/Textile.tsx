@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 // import portadatextil from "../assets/img/PORTADA-TEXTIL.jpg";
-import tote from "../assets/img/TOTEBAG.jpg";
+import tote from "../assets/img/TOTE.jpg";
 import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
 import flyers from "../assets/img/FLYERS.jpg";

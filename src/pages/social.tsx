@@ -6,7 +6,7 @@ import border from "../assets/img/BORDADOS.jpg";
 import fbotones from "../assets/img/FOTOBOTONES.jpg";
 import flyers from "../assets/img/FLYERS.jpg";
 import Navbar from "../components/Navbar";
-import portadacor from "../assets/img/FONDO TULIPANES SOCIAL BCO.jpg";
+import portadacor from "../assets/img/PORTADA SOCIAL TULIPANES.jpg";
 
 const Social = () => {
   const [showMore, setShowMore] = useState(false);

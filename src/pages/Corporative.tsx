@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import portadacor from "../assets/img/FONDO TULIPANES CORP.png";
-import tote from "../assets/img/TOTEBAG.jpg";
+import portadacor from "../assets/img/PORTADA CORPORATIVO TULIPANES.jpg";
+import tote from "../assets/img/TOTE.jpg";
 import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/KIT 5.jpg";
-import flyers from "../assets/img/KIT 5.jpg";
+import fbotones from "../assets/img/KIT 5 .jpg";
+import flyers from "../assets/img/KIT 5 .jpg";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ComponentContac from "../components/ComponetContact";
@@ -38,7 +38,7 @@ const Corporative = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              Bienvenido a Corporativo
+              Promocionales Corporativo
             </motion.h1>
 
             <motion.p
