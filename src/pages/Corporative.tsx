@@ -1,13 +1,12 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import portadacor from "../assets/img/PORTADA CORPORATIVO TULIPANES.jpg";
-import tote from "../assets/img/TOTE.jpg";
-import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/KIT 5 .jpg";
-import flyers from "../assets/img/KIT 5 .jpg";
+import portadacor from "../assets/img/corporative/pagecorporative.png";
+import kit5 from "../assets/img/corporative/kit5.png";
+import kit1 from "../assets/img/corporative/kit1.png";
+import kit7 from "../assets/img/corporative/kit7.png";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import ComponentContac from "../components/ComponetContact";
+import ComponentContac from "../components/ContacCor";
 
 const Corporative = () => {
   const [showMore, setShowMore] = useState(false);
@@ -42,14 +41,13 @@ const Corporative = () => {
             </motion.h1>
 
             <motion.p
-              className="text-lg sm:text-xl mb-8"
+              className="text-[20px] text-center mb-8"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
             >
               Descubre cómo un detalle puede mejorar la relación y experiencia
-              con tus clientes, proveedores e invitados. Regalos pensados para
-              dejar una impresión duradera y generar vínculos más sólidos.{" "}
+              con tus clientes, proveedores e invitados.{" "}
             </motion.p>
 
             <motion.button
@@ -58,7 +56,7 @@ const Corporative = () => {
               whileTap={{ scale: 0.9 }}
               onClick={handleClick}
             >
-             Ver mas
+              Ver mas
             </motion.button>
 
             {/* <motion.div
@@ -85,55 +83,48 @@ const Corporative = () => {
               </p>
             </>
           )}
-</motion.div> */}
-
-
-
-                
+          </motion.div> */}
           </div>
         </div>
       </div>
 
       <div id="productos" className="py-16">
-  <div className="max-w-7xl mx-auto text-center px-6">
-    <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
-      Galería de Productos
-    </h2>
-    <p className="text-xl text-gray-700 mb-12">
-      Echa un vistazo a algunos de nuestros productos personalizados más
-      populares. Cada uno ha sido diseñado para hacer tu regalo aún más
-      especial.
-    </p>
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-      {/* Imágenes de Productos */}
-      {[tote, border, fbotones, flyers].map((img, index) => (
-        <div
-          key={index}
-          className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"
-        >
-          {/* Contenedor de la imagen */}
-          <div className="w-full h-64 bg-cover bg-center" style={{ backgroundImage: `url(${img})` }}>
-            {/* Capa de superposición */}
-            <div className="absolute inset-0">
-              Producto {index + 1}
-            </div>
-          </div>
+        <div className="max-w-7xl mx-auto text-center px-6">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+            Galería de Productos
+          </h2>
+          <p className="text-xl text-gray-700 mb-12">
+            Echa un vistazo a algunos de nuestros productos personalizados más
+            populares. Cada uno ha sido diseñado para hacer tu regalo aún más
+            especial.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Imágenes de Productos */}
+            {[kit5, kit1, kit7].map((img, index) => (
+              <div
+                key={index}
+                className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"
+              >
+                {/* Contenedor de la imagen */}
+                <div
+                  className="w-full h-64 bg-cover bg-center"
+                  style={{ backgroundImage: `url(${img})` }}
+                >
+                  {/* Capa de superposición */}
+                  <div className="absolute inset-0">Producto {index + 1}</div>
+                </div>
 
-          {/* Botón debajo de la imagen */}
-          <div className="mt-4 px-6 pb-4 cursor-pointer">
-            <button className="bg-[#5b4e4f]  text-white py-2 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 w-full">
-              Ver Catálogo
-            </button>
+                {/* Botón debajo de la imagen */}
+                <div className="mt-4 px-6 pb-4 cursor-pointer">
+                  <button className="bg-[#5b4e4f]  text-white py-2 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 w-full">
+                    Ver Catálogo
+                  </button>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
-      ))}
-    </div>
-  </div>
-</div>
-
-
-
-
+      </div>
 
       {/* Sección de ¿Por qué somos diferentes? */}
       <div id="diferencia" className="py-16">
@@ -235,70 +226,114 @@ const Corporative = () => {
         </div>
       </div>
 
-      
-{/* Sección de Servicios Corporativos */}
-<div id="servicios" className="py-16 bg-gray-50">
-  <div className="max-w-7xl mx-auto text-center px-6">
-    <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">Servicios Corporativos</h2>
-    <p className="text-xl text-gray-700 mb-12">Ofrecemos una variedad de soluciones para satisfacer las necesidades de tu empresa, siempre con el objetivo de ayudarte a destacar y lograr tus objetivos.</p>
-      
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-      {/* Kit */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Kits</h3>
-        <p className="text-gray-700 mb-4">Nos encargamos de armar todos los kits que necesites, para que puedas dedicarte a lo que realmente importa.</p>
+      {/* Sección de Servicios Corporativos */}
+      <div id="servicios" className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto text-center px-6">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+            Servicios Corporativos
+          </h2>
+          <p className="text-xl text-gray-700 mb-12">
+            Ofrecemos una variedad de soluciones para satisfacer las necesidades
+            de tu empresa, siempre con el objetivo de ayudarte a destacar y
+            lograr tus objetivos.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Kit */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Kits
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Nos encargamos de armar todos los kits que necesites, para que
+                puedas dedicarte a lo que realmente importa.
+              </p>
+            </div>
+
+            {/* Reconocimientos */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Reconocimientos
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Herramientas importantes que ayudan a las personas a sentirse
+                valoradas por su organización y aumentan el compromiso y el
+                rendimiento de los colaboradores.
+              </p>
+            </div>
+
+            {/* Agendas */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Agendas
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Desde un regalo de bienvenida hasta para tus eventos más
+                importantes.
+              </p>
+            </div>
+
+            {/* Artículos promocionales */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Artículos Promocionales
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Ofrecemos una selección de artículos que fortalezcan la
+                identidad de las marcas.
+              </p>
+            </div>
+
+            {/* Papelería Corporativa */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Papelería Corporativa
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Ofrecemos papelería con los elementos gráficos que tienen como
+                objetivo principal representar a la empresa en un tono
+                profesional.
+              </p>
+            </div>
+
+            {/* Regalos Corporativos */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Regalos Corporativos
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Personalizamos cada detalle con la identidad de tu empresa.
+              </p>
+            </div>
+
+            {/* Cajas Personalizadas */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Cajas Personalizadas
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Creamos cajas, empaques y complementos que son perfectos para
+                que nuestros clientes realicen sus envíos de manera segura y
+                reflejando la personalidad de cada marca.
+              </p>
+            </div>
+
+            {/* Señalética */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Señalética
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Ofrecemos servicio de impresión de señalización y decoración
+                para empresas y comercios.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
+      <ComponentContac />
 
-      {/* Reconocimientos */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Reconocimientos</h3>
-        <p className="text-gray-700 mb-4">Herramientas importantes que ayudan a las personas a sentirse valoradas por su organización y aumentan el compromiso y el rendimiento de los colaboradores.</p>
-      </div>
-
-      {/* Agendas */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Agendas</h3>
-        <p className="text-gray-700 mb-4">Desde un regalo de bienvenida hasta para tus eventos más importantes.</p>
-      </div>
-
-      {/* Artículos promocionales */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Artículos Promocionales</h3>
-        <p className="text-gray-700 mb-4">Ofrecemos una selección de artículos que fortalezcan la identidad de las marcas.</p>
-      </div>
-
-      {/* Papelería Corporativa */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Papelería Corporativa</h3>
-        <p className="text-gray-700 mb-4">Ofrecemos papelería con los elementos gráficos que tienen como objetivo principal representar a la empresa en un tono profesional.</p>
-      </div>
-
-      {/* Regalos Corporativos */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Regalos Corporativos</h3>
-        <p className="text-gray-700 mb-4">Personalizamos cada detalle con la identidad de tu empresa.</p>
-      </div>
-
-      {/* Cajas Personalizadas */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Cajas Personalizadas</h3>
-        <p className="text-gray-700 mb-4">Creamos cajas, empaques y complementos que son perfectos para que nuestros clientes realicen sus envíos de manera segura y reflejando la personalidad de cada marca.</p>
-      </div>
-
-      {/* Señalética */}
-      <div className="bg-white p-8 rounded-lg shadow-lg">
-        <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">Señalética</h3>
-        <p className="text-gray-700 mb-4">Ofrecemos servicio de impresión de señalización y decoración para empresas y comercios.</p>
-      </div>
-
-    </div>
-  </div>
-</div>
-<ComponentContac />
-
-<Footer />
-
-
+      <Footer />
     </>
   );
 };

@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-// import portadatextil from "../assets/img/PORTADA-TEXTIL.jpg";
-import tote from "../assets/img/TOTE.jpg";
-import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/FOTOBOTONES.jpg";
-import flyers from "../assets/img/FLYERS.jpg";
+import portadatextil from "../assets/img/texttil/pagetextile.png";
+import tote from "../assets/img/texttil/tote.png";
+import shirtwhite from "../assets/img/texttil/shirt.png";
+import shirblack from "../assets/img/texttil/shirtblack.png";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import Contact from "../components/ContacComponent";
+
 
 const Textile = () => {
   const [showMore, setShowMore] = useState(false);
@@ -21,7 +23,7 @@ const Textile = () => {
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          // backgroundImage: `url(${portadatextil})`,
+          backgroundImage: `url(${portadatextil})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -40,12 +42,13 @@ const Textile = () => {
             </h1>
           </motion.h1>
           <motion.p
-            className="text-lg sm:text-xl mb-8"
+            className="text-[20px] text-center mb-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3, duration: 1 }}
           >
-            Los textiles son esenciales para el uso y el público al que se destinan
+            Los textiles son esenciales para el uso y el público al que se
+            destinan.
           </motion.p>
 
           <motion.button
@@ -100,7 +103,7 @@ const Textile = () => {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Imagenes de Productos */}
-            {[tote, border, fbotones, flyers].map((img, index) => (
+            {[tote, shirtwhite, shirblack].map((img, index) => (
               <div
                 key={index}
                 className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"
@@ -218,6 +221,96 @@ const Textile = () => {
           </motion.div>
         </div>
       </div>
+
+      <div id="servicios" className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto text-center px-6">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+            Servicios Textil
+          </h2>
+          <p className="text-xl text-gray-700 mb-12">
+            Ofrecemos una variedad de soluciones para satisfacer las necesidades
+            de tu empresa, siempre con el objetivo de ayudarte a destacar y
+            lograr tus objetivos.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Uniformes corporativos */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Uniformes corporativos
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Empresariales, casuales, industriales, medicos, chef
+              </p>
+            </div>
+
+            {/* Uniformes deportivos */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Uniformes deportivos
+              </h3>
+              <p className="text-gray-700 mb-4">Dry fit, full print</p>
+            </div>
+
+            {/* Uniformes escolares */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Uniformes escolares
+              </h3>
+              <p className="text-gray-700 mb-4">Playeras, chamarras, hoodies</p>
+            </div>
+
+            {/* Toallas de microfibra */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+              Toallas de microfibra
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Hoteles, eventos deportivos, gimnasios, ecoturismo, spa,
+                escuelas de natación, retiros, conciertos
+              </p>
+            </div>
+
+            {/* Playeras de campaña */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Playeras de campaña
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Playeras de campaña politica o social
+              </p>
+            </div>
+
+            {/* Lonas */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Lonas
+              </h3>
+              <p className="text-gray-700 mb-4">
+                Impresión Offset en gran formato
+              </p>
+            </div>
+
+            {/* Bolsas de mantas */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Bolsas de manta
+              </h3>
+              <p className="text-gray-700 mb-4">Tote bags</p>
+            </div>
+
+            {/* Bolsas ecologicas */}
+            <div className="bg-white p-8 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                Bolsas ecologicas
+              </h3>
+              <p className="text-gray-700 mb-4">Para publicidad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <Contact/>
+      <Footer/>
     </>
   );
 };
