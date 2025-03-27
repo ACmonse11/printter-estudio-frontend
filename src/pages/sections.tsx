@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import logne from "../assets/img/logo/blacklogo.png";
 import Footer from "../components/Footer";
-
+import { FaTshirt, FaStamp, FaPaintBrush, FaBorderStyle, FaLyft, FaCut, FaBook, FaLightbulb } from "react-icons/fa";
 //fondos de nosotros, misión y visión
 import nosotros from "../assets/img/texttil/textitulips.png";
 import mision from "../assets/img/social/socialtulips.png"
@@ -12,6 +12,18 @@ import vision from "../assets/img/corporative/corpotulips.png"
 import butsocial from "../assets/img/social/buttonimage.png"
 import butcorp from "../assets/img/corporative/buttonimage.png"
 import buttex from "../assets/img/texttil/buttonimage.jpg"
+
+const techniques = [
+  { name: "Sublimación", icon: <FaPaintBrush className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Estampado", icon: <FaStamp className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Grabado Láser", icon: <FaLyft className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Corte CO2 y CNC", icon: <FaCut className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Resina Epóxica", icon: <FaLightbulb className="text-5xl text-[#5b4e4f]" /> },
+];
+
 
 const ServicesSection = () => {
   return (
@@ -114,7 +126,7 @@ const ServicesSection = () => {
           <div className="lg:w-1/2 flex items-center justify-center p-12">
             <div className="max-w-md">
               <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">{section.title}</h2>
-              <p className="text-lg leading-relaxed text-gray-700">{section.text}</p>
+              <p className="text-lg text-justify leading-relaxed text-gray-700">{section.text}</p>
 
             </div>
           </div>
@@ -128,6 +140,21 @@ const ServicesSection = () => {
           </div>
         </div>
       ))}
+
+       {/* Sección de Técnicas */}
+       <div className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <h2 className="text-5xl font-bold text-gray-900 mb-10">Técnicas</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            {techniques.map((technique, index) => (
+              <div key={index} className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all">
+                {technique.icon}
+                <h3 className="text-xl font-semibold text-gray-800 mt-4">{technique.name}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
 
       <Footer />
     </>

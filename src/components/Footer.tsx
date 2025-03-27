@@ -24,8 +24,8 @@ const Footer = () => {
             Enlaces Rápidos
           </h3>
           <ul className="space-y-3 text-gray-300">
-            <li><a href="#nosotros" className="hover:text-white transition duration-300">Sobre Nosotros</a></li>
-            <li><a href="/Social" className="hover:text-white transition duration-300">Social</a></li>
+            <li><a href="/" className="hover:text-white transition duration-300">Sobre Nosotros</a></li>
+            <li><a href="/social" className="hover:text-white transition duration-300">Social</a></li>
             <li><a href="/Corporative" className="hover:text-white transition duration-300">Corporativo</a></li>
             <li><a href="/Textile" className="hover:text-white transition duration-300">Textil</a></li>
           </ul>
@@ -43,7 +43,10 @@ const Footer = () => {
             <FaPhone className="mr-2 text-lg" /> +983 311 0283
           </p>
           <p className="flex items-center text-gray-300">
-            <FaEnvelope className="mr-2 text-lg" /> ventas.1@printterestudio.com
+            <FaEnvelope className="mr-2 text-lg" /> 
+            <a href="mailto:ventas.1@printterestudio.com" className="hover:underline">
+            ventas.1@printterestudio.com
+            </a>
           </p>
         </div>
       </div>

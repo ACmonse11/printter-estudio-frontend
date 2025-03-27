@@ -6,7 +6,7 @@ import kit1 from "../assets/img/corporative/kit1.png";
 import kit7 from "../assets/img/corporative/kit7.png";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import ComponentContac from "../components/ComponetContact";
+import ComponentContac from "../components/ContacCor";
 
 const Corporative = () => {
   const [showMore, setShowMore] = useState(false);
