@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-// import portadatextil from "../assets/img/PORTADA-TEXTIL.jpg";
-import tote from "../assets/img/TOTE.jpg";
-import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/FOTOBOTONES.jpg";
-import flyers from "../assets/img/FLYERS.jpg";
+import portadatextil from "../assets/img/texttil/pagetextile.png";
+import tote from "../assets/img/texttil/tote.png";
+import shirtwhite from "../assets/img/texttil/shirt.png";
+import shirblack from "../assets/img/texttil/shirtblack.png";
 import Navbar from "../components/Navbar";
 
 const Textile = () => {
@@ -21,7 +20,7 @@ const Textile = () => {
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          // backgroundImage: `url(${portadatextil})`,
+          backgroundImage: `url(${portadatextil})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -40,12 +39,12 @@ const Textile = () => {
             </h1>
           </motion.h1>
           <motion.p
-            className="text-lg sm:text-xl mb-8"
+            className="text-[20px] text-center mb-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3, duration: 1 }}
           >
-            Los textiles son esenciales para el uso y el público al que se destinan
+            Los textiles son esenciales para el uso y el público al que se destinan.
           </motion.p>
 
           <motion.button
@@ -100,7 +99,7 @@ const Textile = () => {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Imagenes de Productos */}
-            {[tote, border, fbotones, flyers].map((img, index) => (
+            {[tote, shirtwhite, shirblack].map((img, index) => (
               <div
                 key={index}
                 className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"

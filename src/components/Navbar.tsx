@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import Logo from "../assets/img/LOGO-BCO (1).png";
+import Logo from "../assets/img/logo/whitelogo.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const location = useLocation(); // Obtener la ubicación actual
+  const location = useLocation(); 
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);
@@ -22,7 +22,6 @@ const Navbar = () => {
 
   return (
     <nav className={`${navbarClass} text-white py-3 px-6 flex justify-between items-center shadow-xl fixed top-0 left-0 w-full z-50 transition-colors duration-300`}>
-      {/* Logo */}
       <div className="text-2xl font-semibold">
         <Link to="/" className="hover:opacity-80 transition-opacity duration-300">
           <img
@@ -59,7 +58,7 @@ const Navbar = () => {
           <Link
             to="/social"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
-              isActive("/social") ? "text-white" : "text-white hover:text-teal-300"
+              isActive("/social") ? "text-white text-teal-300 border-teal-300" : "text-white hover:text-teal-300"
             }`}
           >
             Social

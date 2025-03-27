@@ -1,12 +1,9 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-// import portadasoc from "../assets/img/ PORTADA-SOCIAL.jpg";
-import tote from "../assets/img/PORTADA-SOCIAL.jpg";
-import border from "../assets/img/BORDADOS.jpg";
-import fbotones from "../assets/img/FOTOBOTONES.jpg";
-import flyers from "../assets/img/FLYERS.jpg";
+import portadasocial from "../assets/img/social/pagesocial.png";
+import stick from "../assets/img/social/stickers.png";
+import cardpre from "../assets/img/social/cardpres.png";
 import Navbar from "../components/Navbar";
-import portadacor from "../assets/img/PORTADA SOCIAL TULIPANES.jpg";
 
 const Social = () => {
   const [showMore, setShowMore] = useState(false);
@@ -21,10 +18,9 @@ const Social = () => {
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          // backgroundImage: `url(${portadasoc})`,
+          backgroundImage: `url(${portadasocial})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
-          backgroundImage: `url(${portadacor})`,
         }}
       >
         {/* Filtro de opacidad sobre la imagen */}
@@ -42,12 +38,12 @@ const Social = () => {
               Bienvenido a Social
             </motion.h1>
             <motion.p
-              className="text-lg sm:text-xl mb-8"
+              className=" text-[20px] text-center mb-8"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
             >
-              Encuentra el obsequio perfecto para crear momentos inolvidables. Detalles únicos que dejarán una huella en quien los reciba.
+              Encuentra el obsequio perfecto para crear momentos inolvidables, detalles únicos que dejarán una huella.
             </motion.p>
 
             <motion.button
@@ -103,7 +99,7 @@ const Social = () => {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Imagenes de Productos */}
-            {[tote, border, fbotones, flyers].map((img, index) => (
+            {[stick, cardpre].map((img, index) => (
               <div
                 key={index}
                 className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"

@@ -1,12 +1,17 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import logne from "../assets/img/LOGO-NEGRO.png";
+import logne from "../assets/img/logo/blacklogo.png";
 import Footer from "../components/Footer";
 
-// Asegúrate de tener estas imágenes en tu proyecto
-import madera from "../assets/img/PORTADA CORPORATIVO TULIPANES.jpg";
-import tulipanesrosa from "../assets/img/PORTADA SOCIAL TULIPANES.jpg"
-import fondonegro from "../assets/img/PORYADA TEXTIL TULIPANES.jpg"
+//fondos de nosotros, misión y visión
+import nosotros from "../assets/img/texttil/textitulips.png";
+import mision from "../assets/img/social/socialtulips.png"
+import vision from "../assets/img/corporative/corpotulips.png"
+
+//fondos de botones
+import butsocial from "../assets/img/social/buttonimage.png"
+import butcorp from "../assets/img/corporative/buttonimage.png"
+import buttex from "../assets/img/texttil/buttonimage.jpg"
 
 const ServicesSection = () => {
   return (
@@ -32,19 +37,19 @@ const ServicesSection = () => {
               title: "Social",
               text: "Productos ideales para un regalo inolvidables.",
               link: "/social",
-              img: "/src/assets/img/PORTADA-SOCIAL.jpg",
+              img: butsocial,
             },
             {
               title: "Corporativo",
               text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
               link: "/corporative",
-              img: "/src/assets/img/PORTADA CORPORATIVO.jpg",
+              img: butcorp,
             },
             {
               title: "Textil",
               text: "Productos de diferentes tejidos y destinados para diferentes usos.",
               link: "/Textile",
-              img: "/src/assets/img/PORTADA-TEXTIL.jpg",
+              img: buttex,
             },
           ].map((service, index) => (
             <motion.div
@@ -61,12 +66,12 @@ const ServicesSection = () => {
                   transition={{ duration: 0.4 }}
                 >
                   <motion.img
-                    src={service.img}
-                    alt={service.title}
-                    className="w-full h-full object-cover rounded-lg"
-                    initial={{ scale: 1 }}
-                    whileHover={{ scale: 1.1 }}
-                    transition={{ duration: 0.3 }}
+                  src={service.img}
+                  alt={service.title}
+                  className="w-full h-full object-cover rounded-lg"
+                  initial={{ scale: 1 }}
+                  whileHover={{ scale: 1.1 }}
+                  transition={{ duration: 0.3 }}
                   />
                 </motion.div>
               </Link>
@@ -80,21 +85,21 @@ const ServicesSection = () => {
           id: "nosotros",
           title: "¿Quiénes somos?",
           text: "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar.",
-          img: madera,
+          img: nosotros,
           reverse: false, // Imagen a la derecha
         },
         {
           id: "mision",
           title: "Nuestra Misión",
           text: "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio.",
-          img: tulipanesrosa,
+          img: mision,
           reverse: true, // Imagen a la izquierda
         },
         {
           id: "vision",
           title: "Nuestra Visión",
           text: "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos.",
-          img: fondonegro,
+          img: vision,
           reverse: false, // Imagen a la derecha
         },
       ].map((section, index) => (

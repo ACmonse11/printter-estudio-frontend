@@ -1,5 +1,5 @@
 import { FaFacebookF, FaInstagram, FaTwitter, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
-import Logoblan from "../assets/img/LOGO-BCO (1).png";
+import Logoblan from "../assets/img/logo/whitelogo.png";
 
 const Footer = () => {
   return (
