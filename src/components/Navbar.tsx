@@ -85,6 +85,16 @@ const Navbar = () => {
             Textil
           </Link>
         </li>
+        <li>
+          <Link
+            to="/"
+            className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
+              isActive("/textil") ? "text-teal-300 border-teal-300" : "text-white hover:text-teal-300"
+            }`}
+          >
+            Política de Privacidad
+          </Link>
+        </li>
 
       </ul>
     </nav>

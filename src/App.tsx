@@ -18,6 +18,7 @@ const App: React.FC = () => {
         <Route path="/contact" element={<Contact />} />
         <Route path="/corporative" element={<Corporative />} />
         <Route path="/textile" element={<Textile />} />
+        <Route path="/Privacy_Policy" element={<PrivacyPolicy />} />
       </Routes>
 
       {/* Botón flotante de WhatsApp */}
