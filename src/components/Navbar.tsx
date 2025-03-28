@@ -84,6 +84,7 @@ const Navbar = () => {
             Textil
           </Link>
         </li>
+        
 
       </ul>
     </nav>

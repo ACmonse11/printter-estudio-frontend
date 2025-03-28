@@ -28,6 +28,7 @@ const Footer = () => {
             <li><a href="/social" className="hover:text-white transition duration-300">Social</a></li>
             <li><a href="/Corporative" className="hover:text-white transition duration-300">Corporativo</a></li>
             <li><a href="/Textile" className="hover:text-white transition duration-300">Textil</a></li>
+            <li><a href="/Privacy_Policy" className="hover:text-white transition duration-300">Política de Privacidad</a></li>
           </ul>
         </div>
 
