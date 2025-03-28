@@ -1,4 +1,6 @@
-const Contact = () => {
+// import React from "react";
+
+const FormContac = ({ type }: { type: "corporative" | "social" | "Textile" }) => {
   return (
     <div
       id="contacto"
@@ -49,18 +51,18 @@ const Contact = () => {
                   <input 
                     type="text" 
                     id="name"
-                    placeholder="Tu nombre"
+                    placeholder="Nombre completo"
                     className="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-gray-400 transition"
                     required
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="lastname" className="block text-gray-600 font-medium">Apellido</label>
+                  <label htmlFor="correo" className="block text-gray-600 font-medium">Correo</label>
                   <input 
-                    type="text" 
-                    id="lastname"
-                    placeholder="Tu apellido"
+                    type="email" 
+                    id="correo"
+                    placeholder="Correo"
                     className="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-gray-400 transition"
                     required
                   />
@@ -68,17 +70,6 @@ const Contact = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label htmlFor="email" className="block text-gray-600 font-medium">Correo</label>
-                  <input 
-                    type="email" 
-                    id="email"
-                    placeholder="Tu correo"
-                    className="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-gray-400 transition"
-                    required
-                  />
-                </div>
-
                 <div>
                   <label htmlFor="phone" className="block text-gray-600 font-medium">Teléfono</label>
                   <input 
@@ -89,13 +80,26 @@ const Contact = () => {
                     required
                   />
                 </div>
+
+                {/* Si el formulario es "corporative", mostramos el campo Empresa */}
+                {type === "corporative" && (
+                  <div>
+                    <label htmlFor="company" className="block text-gray-600 font-medium">Empresa</label>
+                    <input 
+                      type="text" 
+                      id="company"
+                      placeholder="Nombre de tu empresa"
+                      className="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-gray-400 transition"
+                    />
+                  </div>
+                )}
               </div>
 
               <div>
                 <label htmlFor="message" className="block text-gray-600 font-medium">Mensaje</label>
                 <textarea 
                   id="message"
-                  rows="4"
+                  rows={4}
                   placeholder="Escribe tu mensaje..."
                   className="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-gray-400 transition"
                   required
@@ -116,4 +120,4 @@ const Contact = () => {
   );
 };
 
-export default Contact;
+export default FormContac;

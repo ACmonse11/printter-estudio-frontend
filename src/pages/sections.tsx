@@ -203,7 +203,6 @@ const ServicesSection = () => {
           </div>
         </div>
       </div>
-
       <Footer />
     </>
   );

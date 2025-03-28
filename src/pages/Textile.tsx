@@ -6,7 +6,8 @@ import shirtwhite from "../assets/img/texttil/shirt.png";
 import shirblack from "../assets/img/texttil/shirtblack.png";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import Contact from "../components/ContacComponent";
+import FormContac from "../components/contacus";
+import Different from "../components/Different";
 
 
 const Textile = () => {
@@ -59,34 +60,6 @@ const Textile = () => {
           >
             {showMore ? "Ver Menos" : "Descubre más"}
           </motion.button>
-
-          {/* <motion.div
-          className="mt-0 max-w-4xl mx-auto text-center transition-all"
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: showMore ? 1 : 0, y: showMore ? 10 : 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          {showMore && (
-            <>
-              <h2 className="text-4xl font-extrabold mb-4 text-[#5b4e4f]">
-                ¿Qué ofrecemos en Social?
-              </h2>
-              <p className="text-xl text-gray-900 mb-6">
-                En Social te ofrecemos una amplia gama de regalos
-                personalizados que son perfectos para cualquier ocasión. Desde
-                artículos de oficina hasta artículos de lujo, todos nuestros
-                productos son exclusivos y están diseñados para sorprender a tus
-                seres queridos.
-              </p>
-              <p className="text-lg text-gray-700">
-                Cada producto es personalizado con detalles únicos para
-                garantizar que sea el regalo perfecto. ¡Haz que tus momentos
-                especiales sean aún más memorables con Printter!
-              </p>
-            </>
-          )}
-
-        </motion.div> */}
         </div>
       </div>
 
@@ -123,104 +96,7 @@ const Textile = () => {
       </div>
 
       {/* Sección de ¿Por qué somos diferentes? */}
-      <div id="diferencia" className="py-16">
-        <div className="max-w-7xl mx-auto text-center px-6">
-          <motion.h2
-            className="text-4xl font-extrabold mb-6 text-[#5b4e4f]"
-            initial={{ opacity: 0, y: -30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            ¿Por qué somos diferentes?
-          </motion.h2>
-
-          {/* Contenedor de las tarjetas */}
-          <motion.div
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.5, duration: 0.8 }}
-          >
-            {/* Tarjeta 1 */}
-            <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
-              whileHover={{ scale: 1.05 }}
-            >
-              <motion.h3
-                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
-                initial={{ opacity: 1 }}
-                whileHover={{ opacity: 0 }}
-                transition={{ duration: 0.3 }}
-              >
-                Personalización Total
-              </motion.h3>
-              <motion.div
-                className="text-gray-700 opacity-0 absolute inset-0 flex items-center justify-center p-4 rounded-lg bg-black"
-                whileHover={{ opacity: 20 }}
-                transition={{ duration: 0.4 }}
-              >
-                <p className="text-white text-center">
-                  Cada uno de nuestros productos puede ser personalizado para
-                  adaptarse a tus necesidades, haciendo de cada regalo una pieza
-                  única que refleja tu estilo personal.
-                </p>
-              </motion.div>
-            </motion.div>
-
-            {/* Tarjeta 2 */}
-            <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
-              whileHover={{ scale: 1.05 }}
-            >
-              <motion.h3
-                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
-                initial={{ opacity: 1 }}
-                whileHover={{ opacity: 0 }}
-                transition={{ duration: 0.3 }}
-              >
-                Productos Exclusivos
-              </motion.h3>
-              <motion.div
-                className="text-gray-700 opacity-0 absolute inset-0 flex items-center justify-center p-4 rounded-lg bg-black bg-opacity-70"
-                whileHover={{ opacity: 1 }}
-                transition={{ duration: 0.4 }}
-              >
-                <p className="text-white text-center">
-                  Solo trabajamos con materiales de la más alta calidad, lo que
-                  garantiza que cada producto no solo sea hermoso, sino también
-                  duradero y funcional.
-                </p>
-              </motion.div>
-            </motion.div>
-
-            {/* Tarjeta 3 */}
-            <motion.div
-              className="relative bg-white p-15 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-300"
-              whileHover={{ scale: 1.05 }}
-            >
-              <motion.h3
-                className="text-2xl font-extrabold text-[#5b4e4f] mb-4"
-                initial={{ opacity: 1 }}
-                whileHover={{ opacity: 0 }}
-                transition={{ duration: 0.3 }}
-              >
-                Atención al Cliente
-              </motion.h3>
-              <motion.div
-                className="text-gray-700 opacity-0 absolute inset-0 flex items-center justify-center p-4 rounded-lg bg-black bg-opacity-70"
-                whileHover={{ opacity: 1 }}
-                transition={{ duration: 0.4 }}
-              >
-                <p className="text-white text-center">
-                  Nos preocupamos por cada uno de nuestros clientes. Te
-                  ofrecemos un servicio personalizado que asegura que tengas la
-                  mejor experiencia posible al elegir tu regalo.
-                </p>
-              </motion.div>
-            </motion.div>
-          </motion.div>
-        </div>
-      </div>
+      <Different/>
 
       <div id="servicios" className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center px-6">
@@ -309,7 +185,7 @@ const Textile = () => {
           </div>
         </div>
       </div>
-      <Contact/>
+      <FormContac type="Textile"/>
       <Footer/>
     </>
   );
