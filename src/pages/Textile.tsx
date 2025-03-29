@@ -67,7 +67,9 @@ const Textile = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            Bienvenido a Textil
+            <h1 className="text-6xl font-extrabold mb-6 drop-shadow-lg">
+              Productos Textiles
+            </h1>
           </motion.h1>
           <motion.p
             className="text-[20px] text-center mb-8"

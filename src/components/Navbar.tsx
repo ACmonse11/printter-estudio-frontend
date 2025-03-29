@@ -43,7 +43,7 @@ const Navbar = () => {
 
       {/* Enlaces de navegación */}
       <ul className={`lg:flex space-x-6 ${isOpen ? "block" : "hidden"} lg:block`}>
-        <li>
+         <li>
 
           <Link
             to="/"
@@ -53,8 +53,8 @@ const Navbar = () => {
           >
             Inicio
           </Link>
-        </li>
-        <li>
+        </li> 
+        {/* <li>
           <Link
             to="/social"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
@@ -63,8 +63,8 @@ const Navbar = () => {
           >
             Social
           </Link>
-        </li>
-        <li>
+        </li> */}
+        {/* <li>
           <Link
             to="/corporative"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
@@ -73,8 +73,8 @@ const Navbar = () => {
           >
             Corporativo
           </Link>
-        </li>
-        <li>
+        </li> */}
+        {/* <li>
           <Link
             to="/Textile"
             className={`transition-all duration-300 text-lg px-4 py-2 rounded-md ${
@@ -83,7 +83,7 @@ const Navbar = () => {
           >
             Textil
           </Link>
-        </li>
+        </li> */}
         
 
       </ul>

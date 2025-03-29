@@ -65,7 +65,7 @@ const Social = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              Bienvenido a Social
+              Articulos Sociales
             </motion.h1>
             <motion.p
               className="text-[20px] text-center mb-8"
