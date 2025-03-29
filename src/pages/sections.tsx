@@ -25,32 +25,32 @@ import buttex from "../assets/img/texttil/buttonimage.jpg";
 const techniques = [
   {
     name: "Sublimación",
-    icon: <FaPaintBrush className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaPaintBrush className="text-5xl text-black" />,
   },
-  { name: "Estampado", icon: <FaStamp className="text-5xl text-[#5b4e4f]" /> },
+  { name: "Estampado", icon: <FaStamp className="text-5xl text-black" /> },
   {
     name: "Serigrafía",
-    icon: <FaTshirt className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaTshirt className="text-5xl text-black" />,
   },
   {
     name: "Bordado",
-    icon: <FaBorderStyle className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaBorderStyle className="text-5xl text-black" />,
   },
   {
     name: "Grabado Láser",
-    icon: <FaLyft className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaLyft className="text-5xl text-black" />,
   },
   {
     name: "Corte CO2 y CNC",
-    icon: <FaCut className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaCut className="text-5xl text-black" />,
   },
   {
     name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaBook className="text-5xl text-black" />,
   },
   {
     name: "Resina Epóxica",
-    icon: <FaLightbulb className="text-5xl text-[#5b4e4f]" />,
+    icon: <FaLightbulb className="text-5xl text-black" />,
   },
 ];
 
@@ -67,7 +67,7 @@ const ServicesSection = () => {
               className="w-48 md:w-56 lg:w-64"
             />
           </div>
-          <h2 className="text-5xl font-bold text-gray-900">
+          <h2 className="text-5xl font-bold text-black">
             Nuestros Servicios
           </h2>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto leading-relaxed">
@@ -165,7 +165,7 @@ const ServicesSection = () => {
           {/* Texto */}
           <div className="lg:w-1/2 flex items-center justify-center p-12">
             <div className="max-w-md text-center">
-              <h2 className="text-4xl font-bold mb-6 text-[#5b4e4f]">
+              <h2 className="text-4xl font-bold mb-6 text-black">
                 {section.title}
               </h2>
               <p className="text-lg leading-relaxed text-gray-700">
@@ -187,7 +187,7 @@ const ServicesSection = () => {
       {/* Sección de Técnicas */}
       <div className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-5xl font-bold text-gray-900 mb-10">Técnicas</h2>
+          <h2 className="text-5xl font-bold text-black mb-10">Técnicas</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
             {techniques.map((technique, index) => (
               <div

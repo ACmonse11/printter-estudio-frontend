@@ -22,11 +22,11 @@ const Different = () => {
           >
             {/* Tarjeta 1 */}
             <div className="relative bg-[#ffffff] p-12 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-500 ease-in-out">
-              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#5b4e4f] text-white rounded-full flex items-center justify-center border-4 border-white">
+              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#000] text-white rounded-full flex items-center justify-center border-4 border-white">
                 <i className="fas fa-cogs text-2xl"></i>{" "}
               </div>
               <motion.h3
-                className="text-3xl font-extrabold text-[#5b4e4f] mb-4"
+                className="text-3xl font-extrabold text-[#000] mb-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
@@ -45,11 +45,11 @@ const Different = () => {
               </motion.div>
             </div>
             <div className="relative bg-[#ffffff] p-12 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-500 ease-in-out">
-              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#5b4e4f] text-white rounded-full flex items-center justify-center border-4 border-white">
+              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#000] text-white rounded-full flex items-center justify-center border-4 border-white">
                 <i className="fas fa-gift text-2xl"></i>{" "}
               </div>
               <motion.h3
-                className="text-3xl font-extrabold text-[#5b4e4f] mb-4"
+                className="text-3xl font-extrabold text-[#000] mb-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
@@ -68,11 +68,11 @@ const Different = () => {
               </motion.div>
             </div>
             <div className="relative bg-[#ffffff] p-12 rounded-lg shadow-xl hover:shadow-2xl transform transition-all duration-500 ease-in-out">
-              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#5b4e4f] text-white rounded-full flex items-center justify-center border-4 border-white">
+              <div className="absolute top-[-40px] left-[-40px] w-20 h-20 bg-[#000] text-white rounded-full flex items-center justify-center border-4 border-white">
                 <i className="fas fa-headset text-2xl"></i>{" "}
               </div>
               <motion.h3
-                className="text-3xl font-extrabold text-[#5b4e4f] mb-4"
+                className="text-3xl font-extrabold text-[#000] mb-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}

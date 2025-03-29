@@ -43,7 +43,7 @@ const Corporative = () => {
     <>
       <Navbar />
       <div
-        className="min-h-screen flex items-center justify-center bg-gray-100 text-gray-900 py-16"
+        className="min-h-screen flex items-center justify-center bg-gray-100 text-black py-16"
         style={{
           backgroundImage: `url(${portadacor})`,
           backgroundSize: "cover",
@@ -60,7 +60,7 @@ const Corporative = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              Promocionales Corporativo
+              Promocionales Corporativos
             </motion.h1>
 
             <motion.p
@@ -89,7 +89,7 @@ const Corporative = () => {
         <div className="max-w-7xl mx-auto text-center px-6 ">
           <h2
             id="products"
-            className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50"
+            className="text-4xl font-extrabold mb-6 text-[#000000] scroll-mt-50"
           >
             Galería de Productos
           </h2>
@@ -110,7 +110,7 @@ const Corporative = () => {
                   <div className="absolute inset-0">Producto {index + 1}</div>
                 </div>
                 <div className="mt-4 px-6 pb-4 cursor-pointer">
-                  <button className="bg-[#5b4e4f] text-white py-2 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 w-full">
+                  <button className="bg-[#000000] text-white py-2 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 w-full">
                     Ver Catálogo
                   </button>
                 </div>
@@ -124,7 +124,7 @@ const Corporative = () => {
 
       <Section id="servicios">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#000000]">
             Servicios Corporativos
           </h2>
           <p className="text-xl text-gray-700 mb-12">

@@ -39,7 +39,7 @@ const Textile = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-6xl font-extrabold mb-6 drop-shadow-lg">
-              Bienvenido a Textil
+              Productos Textiles
             </h1>
           </motion.h1>
           <motion.p
