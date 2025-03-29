@@ -99,22 +99,26 @@ const Corporative = () => {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[kit5, kit1, kit7].map((img, index) => (
-              <div
+              <motion.div
                 key={index}
-                className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"
+                className="flex flex-col rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl"
+                whileHover={{ y: -5 }}
               >
                 <div
                   className="w-full h-64 bg-cover bg-center"
                   style={{ backgroundImage: `url(${img})` }}
-                >
-                  <div className="absolute inset-0">Producto {index + 1}</div>
-                </div>
-                <div className="mt-4 px-6 pb-4 cursor-pointer">
-                  <button className="bg-[#5b4e4f] text-white py-2 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 w-full">
+                ></div>
+                <div className="p-4 bg-white">
+                  <a
+                    href="https://wa.me/5219833110283"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+                  >
                     Ver Catálogo
-                  </button>
+                  </a>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>

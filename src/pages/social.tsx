@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { useInView } from "react-intersection-observer";
 import portadasocial from "../assets/img/social/pagesocial.png";
 import stick from "../assets/img/social/stickers.png";
 import cardpre from "../assets/img/social/cardpres.png";
@@ -7,6 +8,35 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";
 import Different from "../components/Different";
+
+interface SectionProps {
+  children: React.ReactNode;
+  id: string;
+}
+
+const fadeInVariants = {
+  hidden: { opacity: 0, y: 50 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
+  exit: { opacity: 0, y: -50, transition: { duration: 0.5 } },
+};
+
+const Section = ({ children, id }: SectionProps) => {
+  const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.2 });
+
+  return (
+    <motion.div
+      ref={ref}
+      id={id}
+      className="py-16"
+      variants={fadeInVariants}
+      initial="hidden"
+      animate={inView ? "visible" : "hidden"}
+      exit="exit"
+    >
+      {children}
+    </motion.div>
+  );
+};
 
 const Social = () => {
   const [showMore, setShowMore] = useState(false);
@@ -26,11 +56,8 @@ const Social = () => {
           backgroundPosition: "center",
         }}
       >
-        {/* Filtro de opacidad sobre la imagen */}
-        <div className="absolute inset-0 bg-black opacity-70"></div>{" "}
-        {/* Fondo semitransparente */}
+        <div className="absolute inset-0 bg-black opacity-70"></div>
         <div className="id container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
-          {/* Texto y Botón */}
           <div className="text-center">
             <motion.h1
               className="text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
@@ -41,7 +68,7 @@ const Social = () => {
               Bienvenido a Social
             </motion.h1>
             <motion.p
-              className=" text-[20px] text-center mb-8"
+              className="text-[20px] text-center mb-8"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
@@ -49,23 +76,23 @@ const Social = () => {
               Encuentra el obsequio perfecto para crear momentos inolvidables,
               detalles únicos que dejarán una huella.
             </motion.p>
-
+            <a href="#services">
             <motion.button
-              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300"
+              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={handleClick}
             >
-              {showMore ? "Ver Menos" : "Descubre más"}
+              Ver más
             </motion.button>
+            </a>
           </div>
         </div>
       </div>
 
-      {/* Sección de Productos */}
-      <div id="productos" className="py-16 bg-gray-50">
+      <Section id="productos">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+          <h2 id="services" className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50">
             Galería de Productos
           </h2>
           <p className="text-xl text-gray-700 mb-12">
@@ -74,30 +101,39 @@ const Social = () => {
             especial.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Imagenes de Productos */}
             {[stick, cardpre].map((img, index) => (
-              <div
+              <motion.div
                 key={index}
-                className="relative rounded-lg overflow-hidden shadow-lg transition-all transform hover:scale-105"
+                className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"
+                whileHover={{ y: -5 }}
+                variants={fadeInVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: false }}
               >
-                <img
-                  src={img}
-                  alt={`Producto ${index}`}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent flex items-center justify-center text-white text-2xl font-bold opacity-0 hover:opacity-100 transition-opacity duration-300">
-                  Producto {index + 1}
+                <div
+                  className="w-full h-64 bg-cover bg-center"
+                  style={{ backgroundImage: `url(${img})` }}
+                ></div>
+                <div className="p-4 bg-white">
+                  <a
+                    href="https://wa.me/5219833110283"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+                  >
+                    Ver Catálogo
+                  </a>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
-      </div>
+      </Section>
 
-      {/* Sección de ¿Por qué somos diferentes? */}
-            <Different/>
+      <Different />
 
-      <div id="servicios" className="py-16 bg-gray-50">
+      <Section id="servicios">
         <div className="max-w-7xl mx-auto text-center px-6">
           <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
             Servicios Social
@@ -109,122 +145,76 @@ const Social = () => {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Kit */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Kits
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Para eventos xv años, graduaciones, fiestas
-              </p>
-            </div>
-
-            {/* Gorras */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Gorras
-              </h3>
-              <p className="text-gray-700 mb-4">Personalizadas</p>
-            </div>
-
-            {/* Playeras */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Playeras
-              </h3>
-              <p className="text-gray-700 mb-4">Algodon, dryfit, polo</p>
-            </div>
-
-            {/* Artículos de bodas */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Artículos de bodas
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Tote bags, copas, llaveros, pantuflas, chanclas
-              </p>
-            </div>
-
-            {/* Termos */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Termos
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Tazas, tequileros, copas, vasos
-              </p>
-            </div>
-
-            {/* Tags */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Tags
-              </h3>
-              <p className="text-gray-700 mb-4">Etiquetas para tus productos</p>
-            </div>
-
-            {/* Stickers */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Stickers
-              </h3>
-              <p className="text-gray-700 mb-4">Escolares o sociales</p>
-            </div>
-
-            {/* Papelería social */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Papelería social
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Invitaciones, tarjetas, chip bags, cake toppers, menús,
-                etiquetas de vino
-              </p>
-            </div>
-
-            {/* Agendas */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Agendas
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Para fin de año, personalizada
-              </p>
-            </div>
-
-            {/* Cajas personalizadas */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Cajas personalizadas
-              </h3>
-              <p className="text-gray-700 mb-4">para bodas o dulceros</p>
-            </div>
-
-            {/* Welcome bags */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Welcome bags
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Tote bags de cualquier tamaño
-              </p>
-            </div>
-
-            {/* Otros */}
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                Otros
-              </h3>
-              <p className="text-gray-700 mb-4">
-                Rompecabezas, relojes, sabanas, calcetines, calendarios,
-                botellas de vino
-              </p>
-            </div>
+            {[
+              {
+                title: "Kits",
+                desc: "Para eventos xv años, graduaciones, fiestas",
+              },
+              {
+                title: "Gorras",
+                desc: "Personalizadas",
+              },
+              {
+                title: "Playeras",
+                desc: "Algodon, dryfit, polo",
+              },
+              {
+                title: "Artículos de bodas",
+                desc: "Tote bags, copas, llaveros, pantuflas, chanclas",
+              },
+              {
+                title: "Termos",
+                desc: "Tazas, tequileros, copas, vasos",
+              },
+              {
+                title: "Tags",
+                desc: "Etiquetas para tus productos",
+              },
+              {
+                title: "Stickers",
+                desc: "Escolares o sociales",
+              },
+              {
+                title: "Papelería social",
+                desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino",
+              },
+              {
+                title: "Agendas",
+                desc: "Para fin de año, personalizada",
+              },
+              {
+                title: "Cajas personalizadas",
+                desc: "para bodas o dulceros",
+              },
+              {
+                title: "Welcome bags",
+                desc: "Tote bags de cualquier tamaño",
+              },
+              {
+                title: "Otros",
+                desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino",
+              },
+            ].map((service, index) => (
+              <motion.div
+                key={index}
+                className="bg-white p-8 rounded-lg shadow-lg"
+                variants={fadeInVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: false }}
+              >
+                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                  {service.title}
+                </h3>
+                <p className="text-gray-700 mb-4">{service.desc}</p>
+              </motion.div>
+            ))}
           </div>
         </div>
-      </div>
-      <FormContac type="social"/>
-      <Footer/>
+      </Section>
+
+      <FormContac type="social" />
+      <Footer />
     </>
   );
 };
