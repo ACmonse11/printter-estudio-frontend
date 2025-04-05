@@ -2,8 +2,10 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadasocial from "../assets/img/social/pagesocial.png";
-import stick from "../assets/img/social/stickers.png";
-import cardpre from "../assets/img/social/cardpres.png";
+import stick from "../assets/img/social/31.jpg";
+import cardpre from "../assets/img/social/32.jpg";
+import playeras from "../assets/img/social/33.jpg";
+import adornos from "../assets/img/social/34.jpg";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";
@@ -101,7 +103,7 @@ const Social = () => {
             especial.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[stick, cardpre].map((img, index) => (
+            {[stick, cardpre, playeras, adornos].map((img, index) => (
               <motion.div
                 key={index}
                 className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"

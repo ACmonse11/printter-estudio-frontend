@@ -2,9 +2,10 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadatextil from "../assets/img/texttil/pagetextile.png";
-import tote from "../assets/img/texttil/tote.png";
-import shirtwhite from "../assets/img/texttil/shirt.png";
-import shirblack from "../assets/img/texttil/shirtblack.png";
+import tote from "../assets/img/texttil/23.jpg";
+import shirtwhite from "../assets/img/texttil/24.jpg";
+import shirblack from "../assets/img/texttil/25.jpg";
+import towels from "../assets/img/texttil/26.jpg";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";
@@ -105,7 +106,7 @@ const Textile = () => {
             especial.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[tote, shirtwhite, shirblack].map((img, index) => (
+            {[tote, shirtwhite, shirblack, towels].map((img, index) => (
               <motion.div
                 key={index}
                 className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"
