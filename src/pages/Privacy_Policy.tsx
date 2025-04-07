@@ -1,4 +1,5 @@
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 const Privacy_Policy = () => {
     return (
@@ -124,7 +125,9 @@ const Privacy_Policy = () => {
                 <p className="text-gray-700 mb-4"> 
                 Los cambios al Aviso de Privacidad se informarán a través de nuestro sitio web en la siguiente dirección: https://printterestudio.com/
                 </p>
+                
             </div>
+            <Footer />
         </>
     );
 };

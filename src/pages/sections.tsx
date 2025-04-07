@@ -71,8 +71,7 @@ const ServicesSection = () => {
             Nuestros Servicios
           </h2>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto leading-relaxed">
-            Soluciones personalizadas en diversas áreas para cubrir todas tus
-            necesidades.
+          "Tu marca, tu esencia"
           </p>
         </div>
       </div>
