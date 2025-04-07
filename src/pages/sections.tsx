@@ -20,7 +20,7 @@ import vision from "../assets/img/corporative/corpotulips.png";
 //fondos de botones
 import butsocial from "../assets/img/social/buttonimage.png";
 import butcorp from "../assets/img/corporative/buttonimage.png";
-import buttex from "../assets/img/texttil/buttonimage.jpg";
+import buttex from "../assets/img/texttil/buttonimage.png";
 
 const techniques = [
   {

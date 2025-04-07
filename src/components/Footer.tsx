@@ -1,4 +1,4 @@
-import { FaFacebookF, FaInstagram, FaTwitter, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import Logoblan from "../assets/img/logo/whitelogo.png";
 
 const Footer = () => {
@@ -63,9 +63,7 @@ const Footer = () => {
         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white text-2xl transition-transform transform hover:scale-110">
           <FaInstagram />
         </a>
-        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white text-2xl transition-transform transform hover:scale-110">
-          <FaTwitter />
-        </a>
+
       </div>
 
       {/* Derechos reservados */}
