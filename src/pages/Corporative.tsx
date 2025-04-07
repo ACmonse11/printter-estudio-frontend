@@ -1,11 +1,10 @@
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadacor from "../assets/img/corporative/pagecorporative.png";
-// import kit5 from "../assets/img/corporative/17.jpg";
+import kit5 from "../assets/img/corporative/17.jpg";
 import kit1 from "../assets/img/corporative/18.jpg";
 import kit7 from "../assets/img/corporative/19.jpg";
 import kit2 from "../assets/img/corporative/20.jpg";
-import promoSVG from "../assets/img/corporative/18-example.svg";
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -102,7 +101,7 @@ const Corporative = () => {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[promoSVG, kit1, kit7, kit2].map((img, index) => (
+            {[kit5, kit1, kit7, kit2].map((img, index) => (
               <motion.div
                 key={index}
                 className="flex flex-col rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl"
