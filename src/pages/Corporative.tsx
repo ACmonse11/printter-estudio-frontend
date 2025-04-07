@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadacor from "../assets/img/corporative/pagecorporative.png";
-import kit5 from "../assets/img/corporative/17.jpg";
-import kit1 from "../assets/img/corporative/18.jpg";
-import kit7 from "../assets/img/corporative/19.jpg";
-import kit2 from "../assets/img/corporative/20.jpg";
+import kit5 from "../assets/img/corporative/17.svg";
+import kit1 from "../assets/img/corporative/18.svg";
+import kit7 from "../assets/img/corporative/19.svg";
+import kit2 from "../assets/img/corporative/20.svg";
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
