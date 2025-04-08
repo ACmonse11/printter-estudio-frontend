@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadatextil from "../assets/img/texttil/pagetextile.png";
-import tote from "../assets/img/texttil/23.svg";
-import shirtwhite from "../assets/img/texttil/24.svg";
-import shirblack from "../assets/img/texttil/25.svg";
-import towels from "../assets/img/texttil/26.svg";
+import tote from "../assets/img/texttil/25.svg";
+import shirtwhite from "../assets/img/texttil/26.svg";
+import shirblack from "../assets/img/texttil/27.svg";
+import towels from "../assets/img/texttil/29.svg";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";

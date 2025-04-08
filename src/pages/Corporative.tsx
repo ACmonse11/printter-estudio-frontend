@@ -94,7 +94,7 @@ const Corporative = () => {
               Descubre cómo un detalle puede mejorar la relación y experiencia
               con tus clientes, proveedores e invitados.
             </motion.p>
-            <a href="#productos">
+            <a href="#products">
               <motion.button
                 className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
                 whileHover={{ scale: 1.1 }}
