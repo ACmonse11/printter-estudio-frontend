@@ -144,10 +144,8 @@ const Social = () => {
       <Suspense fallback={<div>Loading Products...</div>}>
         <Section id="productos">
           <div className="max-w-7xl mx-auto text-center px-6">
-            <h2
-              id="services"
-              className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50"
-            >
+
+            <h2 id="services" className="text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50">
               Galería de Productos
             </h2>
             <p className="text-xl text-gray-700 mb-12">
@@ -188,7 +186,7 @@ const Social = () => {
 
       <Section id="servicios">
         <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+          <h2 className="text-4xl font-extrabold mb-6 text-[#000]">
             Servicios Social
           </h2>
           <p className="text-xl text-gray-700 mb-12">
@@ -198,43 +196,10 @@ const Social = () => {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                title: "Kits",
-                desc: "Para eventos xv años, graduaciones, fiestas",
-              },
-              { title: "Gorras", desc: "Personalizadas" },
-              { title: "Playeras", desc: "Algodon, dryfit, polo" },
-              {
-                title: "Artículos de bodas",
-                desc: "Tote bags, copas, llaveros, pantuflas, chanclas",
-              },
-              { title: "Termos", desc: "Tazas, tequileros, copas, vasos" },
-              { title: "Tags", desc: "Etiquetas para tus productos" },
-              { title: "Stickers", desc: "Escolares o sociales" },
-              {
-                title: "Papelería social",
-                desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino",
-              },
-              { title: "Agendas", desc: "Para fin de año, personalizada" },
-              { title: "Cajas personalizadas", desc: "para bodas o dulceros" },
-              { title: "Welcome bags", desc: "Tote bags de cualquier tamaño" },
-              {
-                title: "Otros",
-                desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino",
-              },
-            ].map((service, index) => (
-              <motion.div
-                key={index}
-                className="bg-white p-8 rounded-lg shadow-lg"
-                variants={fadeInVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: false }}
-              >
-                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
-                  {service.title}
-                </h3>
+
+            {[{ title: "Kits", desc: "Para eventos xv años, graduaciones, fiestas" }, { title: "Gorras", desc: "Personalizadas" }, { title: "Playeras", desc: "Algodon, dryfit, polo" }, { title: "Artículos de bodas", desc: "Tote bags, copas, llaveros, pantuflas, chanclas" }, { title: "Termos", desc: "Tazas, tequileros, copas, vasos" }, { title: "Tags", desc: "Etiquetas para tus productos" }, { title: "Stickers", desc: "Escolares o sociales" }, { title: "Papelería social", desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino" }, { title: "Agendas", desc: "Para fin de año, personalizada" }, { title: "Cajas personalizadas", desc: "para bodas o dulceros" }, { title: "Welcome bags", desc: "Tote bags de cualquier tamaño" }, { title: "Otros", desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino" }].map((service, index) => (
+              <motion.div key={index} className="bg-white p-8 rounded-lg shadow-lg" variants={fadeInVariants} initial="hidden" whileInView="visible" viewport={{ once: false }}>
+                <h3 className="text-2xl font-extrabold text-[#000] mb-4">{service.title}</h3>
                 <p className="text-gray-700 mb-4">{service.desc}</p>
               </motion.div>
             ))}

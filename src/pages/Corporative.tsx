@@ -183,7 +183,7 @@ const Corporative = () => {
                 whileInView="visible"
                 viewport={{ once: false }}
               >
-                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                <h3 className="text-2xl font-extrabold text-[#000] mb-4">
                   {service.title}
                 </h3>
                 <p className="text-gray-700 mb-4">{service.desc}</p>

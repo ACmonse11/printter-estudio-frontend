@@ -14,9 +14,9 @@ import {
 } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/textitulips.png";
-import mision from "../assets/img/sections/socialtulips.png";
-import vision from "../assets/img/sections/corpotulips.png";
+import nosotros from "../assets/img/sections/3.svg";
+import mision from "../assets/img/sections/2.svg";
+import vision from "../assets/img/sections/4.svg";
 import butsocial from "../assets/img/sections/buttonimagesoc.png";
 import butcorp from "../assets/img/sections/buttonimagecor.png";
 import buttex from "../assets/img/sections/buttonimagetext.png";
