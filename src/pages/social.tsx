@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadasocial from "../assets/img/social/pagesocial.png";
 
-
 import stick from "../assets/img/social/31.svg";
 import cardpre from "../assets/img/social/37.svg";
 import playeras from "../assets/img/social/33.svg";
@@ -145,7 +144,10 @@ const Social = () => {
       <Suspense fallback={<div>Loading Products...</div>}>
         <Section id="productos">
           <div className="max-w-7xl mx-auto text-center px-6">
-            <h2 id="services" className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50">
+            <h2
+              id="services"
+              className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50"
+            >
               Galería de Productos
             </h2>
             <p className="text-xl text-gray-700 mb-12">
@@ -154,9 +156,24 @@ const Social = () => {
               especial.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[{ img: stick, link: "https://wa.me/5219833110283" }, { img: cardpre, link: "https://wa.me/5219833110283" }, { img: playeras, link: "https://wa.me/5219833110283" }, { img: adornos, link: "https://wa.me/5219833110283" }].map((item, index) => (
-                <motion.div key={index} variants={fadeInVariants} initial="hidden" whileInView="visible" viewport={{ once: false }}>
-                  <Card title="Ver galería" imgSrc={item.img} link={item.link} />
+              {[
+                { img: stick, link: "https://wa.me/5219833110283" },
+                { img: cardpre, link: "https://wa.me/5219833110283" },
+                { img: playeras, link: "https://wa.me/5219833110283" },
+                { img: adornos, link: "https://wa.me/5219833110283" },
+              ].map((item, index) => (
+                <motion.div
+                  key={index}
+                  variants={fadeInVariants}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: false }}
+                >
+                  <Card
+                    title="Ver galería"
+                    imgSrc={item.img}
+                    link={item.link}
+                  />
                 </motion.div>
               ))}
             </div>
@@ -181,9 +198,43 @@ const Social = () => {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[{ title: "Kits", desc: "Para eventos xv años, graduaciones, fiestas" }, { title: "Gorras", desc: "Personalizadas" }, { title: "Playeras", desc: "Algodon, dryfit, polo" }, { title: "Artículos de bodas", desc: "Tote bags, copas, llaveros, pantuflas, chanclas" }, { title: "Termos", desc: "Tazas, tequileros, copas, vasos" }, { title: "Tags", desc: "Etiquetas para tus productos" }, { title: "Stickers", desc: "Escolares o sociales" }, { title: "Papelería social", desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino" }, { title: "Agendas", desc: "Para fin de año, personalizada" }, { title: "Cajas personalizadas", desc: "para bodas o dulceros" }, { title: "Welcome bags", desc: "Tote bags de cualquier tamaño" }, { title: "Otros", desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino" }].map((service, index) => (
-              <motion.div key={index} className="bg-white p-8 rounded-lg shadow-lg" variants={fadeInVariants} initial="hidden" whileInView="visible" viewport={{ once: false }}>
-                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">{service.title}</h3>
+            {[
+              {
+                title: "Kits",
+                desc: "Para eventos xv años, graduaciones, fiestas",
+              },
+              { title: "Gorras", desc: "Personalizadas" },
+              { title: "Playeras", desc: "Algodon, dryfit, polo" },
+              {
+                title: "Artículos de bodas",
+                desc: "Tote bags, copas, llaveros, pantuflas, chanclas",
+              },
+              { title: "Termos", desc: "Tazas, tequileros, copas, vasos" },
+              { title: "Tags", desc: "Etiquetas para tus productos" },
+              { title: "Stickers", desc: "Escolares o sociales" },
+              {
+                title: "Papelería social",
+                desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino",
+              },
+              { title: "Agendas", desc: "Para fin de año, personalizada" },
+              { title: "Cajas personalizadas", desc: "para bodas o dulceros" },
+              { title: "Welcome bags", desc: "Tote bags de cualquier tamaño" },
+              {
+                title: "Otros",
+                desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino",
+              },
+            ].map((service, index) => (
+              <motion.div
+                key={index}
+                className="bg-white p-8 rounded-lg shadow-lg"
+                variants={fadeInVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: false }}
+              >
+                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                  {service.title}
+                </h3>
                 <p className="text-gray-700 mb-4">{service.desc}</p>
               </motion.div>
             ))}
