@@ -95,6 +95,7 @@ const Textile = () => {
             populares. Cada uno ha sido diseñado para hacer tu regalo aún más
             especial.
           </p>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[tote, shirtwhite, shirblack, towels].map((img, index) => (
               <motion.div
@@ -123,6 +124,7 @@ const Textile = () => {
               </motion.div>
             ))}
           </div>
+          
         </div>
       </Section>
 

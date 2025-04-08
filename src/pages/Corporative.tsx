@@ -122,7 +122,8 @@ const Corporative = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[kit5, kit1, kit7, kit2].map((img, index) => (
-              <ProductCard key={index} img={img} link="https://wa.me/5219833110283" />
+              <ProductCard key={index} img={img} link="https://wa.me/5219833110283" 
+              />
             ))}
           </div>
         </div>
