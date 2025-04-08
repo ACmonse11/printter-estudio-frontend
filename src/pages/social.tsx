@@ -74,7 +74,7 @@ const Card = React.memo(({ title, imgSrc, link }: CardProps) => (
       src={imgSrc}
       alt={title}
       className="w-full h-64 object-cover"
-      loading="lazy" // Carga perezosa
+      loading="lazy"
     />
     <div className="p-4 bg-white">
       <a
@@ -195,7 +195,6 @@ const Social = () => {
         <FormContac type="social" />
       </Suspense>
 
-      {/* Footer cargado directamente */}
       <Footer />
     </>
   );
