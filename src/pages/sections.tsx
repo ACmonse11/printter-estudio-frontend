@@ -35,12 +35,6 @@ const techniques = [
 
 const services = [
   {
-    title: "Social",
-    text: "Productos ideales para un regalo inolvidables.",
-    link: "/social",
-    img: butsocial,
-  },
-  {
     title: "Corporativo",
     text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
     link: "/corporative",
@@ -52,6 +46,14 @@ const services = [
     link: "/Textile",
     img: buttex,
   },
+  {
+    title: "Social",
+    text: "Productos ideales para un regalo inolvidables.",
+    link: "/social",
+    img: butsocial,
+  },
+
+ 
 ];
 
 const sections = [

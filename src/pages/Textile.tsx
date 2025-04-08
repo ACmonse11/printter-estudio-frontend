@@ -113,7 +113,7 @@ const Textile = () => {
                 ></div>
                 <div className="p-4 bg-white">
                   <a
-                    href="https://wa.me/5219833110283"
+                    href="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"

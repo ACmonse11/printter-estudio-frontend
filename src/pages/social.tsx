@@ -154,12 +154,18 @@ const Social = () => {
               especial.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[{ img: stick, link: "https://wa.me/5219833110283" }, { img: cardpre, link: "https://wa.me/5219833110283" }, { img: playeras, link: "https://wa.me/5219833110283" }, { img: adornos, link: "https://wa.me/5219833110283" }].map((item, index) => (
-                <motion.div key={index} variants={fadeInVariants} initial="hidden" whileInView="visible" viewport={{ once: false }}>
-                  <Card title="Ver galería" imgSrc={item.img} link={item.link} />
-                </motion.div>
-              ))}
-            </div>
+  {[
+    { img: stick, link: "https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo" },
+    { img: cardpre, link: "https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo" },
+    { img: playeras, link: "https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo" },
+    { img: adornos, link: "https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo" }
+  ].map((item, index) => (
+    <motion.div key={index} variants={fadeInVariants} initial="hidden" whileInView="visible" viewport={{ once: false }}>
+      <Card title="Ver Catálogo" imgSrc={item.img} link={item.link} />
+    </motion.div>
+  ))}
+</div>
+
           </div>
         </Section>
       </Suspense>
