@@ -12,196 +12,185 @@ import {
   FaBook,
   FaLightbulb,
 } from "react-icons/fa";
-//fondos de nosotros, misión y visión
-import nosotros from "../assets/img/texttil/textitulips.png";
-import mision from "../assets/img/social/socialtulips.png";
-import vision from "../assets/img/corporative/corpotulips.png";
 
-//fondos de botones
-import butsocial from "../assets/img/social/buttonimage.png";
-import butcorp from "../assets/img/corporative/buttonimage.png";
-import buttex from "../assets/img/texttil/buttonimage.png";
+// Fondos de imágenes
+import nosotros from "../assets/img/sections/textitulips.png";
+import mision from "../assets/img/sections/socialtulips.png";
+import vision from "../assets/img/sections/corpotulips.png";
+import butsocial from "../assets/img/sections/buttonimagesoc.png";
+import butcorp from "../assets/img/sections/buttonimagecor.png";
+import buttex from "../assets/img/sections/buttonimagetext.png";
 
+// Array de técnicas y servicios
 const techniques = [
-  {
-    name: "Sublimación",
-    icon: <FaPaintBrush className="text-5xl text-black" />,
-  },
+  { name: "Sublimación", icon: <FaPaintBrush className="text-5xl text-black" /> },
   { name: "Estampado", icon: <FaStamp className="text-5xl text-black" /> },
+  { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-black" /> },
+  { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-black" /> },
+  { name: "Grabado Láser", icon: <FaLyft className="text-5xl text-black" /> },
+  { name: "Corte CO2 y CNC", icon: <FaCut className="text-5xl text-black" /> },
+  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-5xl text-black" /> },
+  { name: "Resina Epóxica", icon: <FaLightbulb className="text-5xl text-black" /> },
+];
+
+const services = [
   {
-    name: "Serigrafía",
-    icon: <FaTshirt className="text-5xl text-black" />,
+    title: "Social",
+    text: "Productos ideales para un regalo inolvidables.",
+    link: "/social",
+    img: butsocial,
   },
   {
-    name: "Bordado",
-    icon: <FaBorderStyle className="text-5xl text-black" />,
+    title: "Corporativo",
+    text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
+    link: "/corporative",
+    img: butcorp,
   },
   {
-    name: "Grabado Láser",
-    icon: <FaLyft className="text-5xl text-black" />,
+    title: "Textil",
+    text: "Productos de diferentes tejidos y destinados para diferentes usos.",
+    link: "/Textile",
+    img: buttex,
+  },
+];
+
+const sections = [
+  {
+    id: "nosotros",
+    title: "¿Quiénes somos?",
+    text: "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar.",
+    img: nosotros,
+    reverse: false,
   },
   {
-    name: "Corte CO2 y CNC",
-    icon: <FaCut className="text-5xl text-black" />,
+    id: "mision",
+    title: "Nuestra Misión",
+    text: "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio.",
+    img: mision,
+    reverse: true,
   },
   {
-    name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-5xl text-black" />,
-  },
-  {
-    name: "Resina Epóxica",
-    icon: <FaLightbulb className="text-5xl text-black" />,
+    id: "vision",
+    title: "Nuestra Visión",
+    text: "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos.",
+    img: vision,
+    reverse: false,
   },
 ];
 
 const ServicesSection = () => {
+  const handleLinkClick = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <>
       {/* Sección del logo y presentación */}
-      <div className="py-16 bg-gray-50">
-        <div className="max-w-5xl mx-auto text-center px-6">
+      <section className="py-16 bg-gray-50 text-center">
+        <div className="max-w-5xl mx-auto px-6">
           <div className="flex justify-center mb-8">
             <img
               src={logne}
-              alt="Printter-Studios"
+              alt="Printter Studios logo"
               className="w-48 md:w-56 lg:w-64"
+              loading="lazy"
             />
           </div>
-          <h2 className="text-5xl font-bold text-black">
-            Nuestros Servicios
-          </h2>
+          <h2 className="text-5xl font-bold text-black">Nuestros Servicios</h2>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto leading-relaxed">
-          "Tu marca, tu esencia"
+            "Tu marca, tu esencia"
           </p>
         </div>
-      </div>
+      </section>
 
       {/* Sección de Servicios */}
-      <div className="py-20 bg-white">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-          {[
-            {
-              title: "Social",
-              text: "Productos ideales para un regalo inolvidables.",
-              link: "/social",
-              img: butsocial,
-            },
-            {
-              title: "Corporativo",
-              text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
-              link: "/corporative",
-              img: butcorp,
-            },
-            {
-              title: "Textil",
-              text: "Productos de diferentes tejidos y destinados para diferentes usos.",
-              link: "/Textile",
-              img: buttex,
-            },
-          ].map((service, index) => (
+          {services.map(({ title, text, link, img }, index) => (
             <motion.div
               key={index}
+              initial={{ y: 100, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              transition={{ duration: 0.8 }}
               whileHover={{ scale: 1.05 }}
               className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
             >
-              <Link to={service.link} className="block">
-                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
-                  {service.title}
-                </h3>
-                <p className="text-gray-700 mb-4 leading-relaxed">
-                  {service.text}
-                </p>
+              <Link to={link} onClick={handleLinkClick} className="block">
+                <h3 className="text-3xl font-semibold text-gray-900 mb-4">{title}</h3>
+                <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
                 <motion.div
                   className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
                   whileHover={{ opacity: 1 }}
                   transition={{ duration: 0.4 }}
                 >
                   <motion.img
-                    src={service.img}
-                    alt={service.title}
+                    src={img}
+                    alt={`Imagen de servicio ${title}`}
                     className="w-full h-full object-cover rounded-lg"
                     initial={{ scale: 1 }}
                     whileHover={{ scale: 1.1 }}
                     transition={{ duration: 0.3 }}
+                    loading="lazy"
                   />
                 </motion.div>
               </Link>
             </motion.div>
           ))}
         </div>
-      </div>
+      </section>
+
       {/* Sección Informativa alternando texto e imagen */}
-      {[
-        {
-          id: "nosotros",
-          title: "¿Quiénes somos?",
-          text: "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar.",
-          img: nosotros,
-          reverse: false, // Imagen a la derecha
-        },
-        {
-          id: "mision",
-          title: "Nuestra Misión",
-          text: "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio.",
-          img: mision,
-          reverse: true, // Imagen a la izquierda
-        },
-        {
-          id: "vision",
-          title: "Nuestra Visión",
-          text: "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos.",
-          img: vision,
-          reverse: false, // Imagen a la derecha
-        },
-      ].map((section, index) => (
+      {sections.map(({ id, title, text, img, reverse }, index) => (
         <div
           key={index}
-          id={section.id}
-          className={`flex flex-col lg:flex-row ${
-            section.reverse ? "lg:flex-row-reverse" : ""
-          } items-center justify-center bg-white my-16 shadow-lg rounded-lg max-w-5xl mx-auto`}
+          id={id}
+          className={`flex flex-col lg:flex-row ${reverse ? "lg:flex-row-reverse" : ""} items-center justify-center bg-white my-16 shadow-lg rounded-lg max-w-5xl mx-auto`}
         >
           {/* Texto */}
-          <div className="lg:w-1/2 flex items-center justify-center p-12">
+          <motion.div
+            initial={{ y: 50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.8 }}
+            className="lg:w-1/2 flex items-center justify-center p-12"
+          >
             <div className="max-w-md text-center">
-              <h2 className="text-4xl font-bold mb-6 text-black">
-                {section.title}
-              </h2>
-              <p className="text-lg leading-relaxed text-gray-700">
-                {section.text}
-              </p>
+              <h2 className="text-4xl font-bold mb-6 text-black">{title}</h2>
+              <p className="text-lg leading-relaxed text-gray-700">{text}</p>
             </div>
-          </div>
+          </motion.div>
           {/* Imagen */}
           <div className="lg:w-1/2">
-            <img
-              src={section.img}
-              alt={section.title}
+            <motion.img
+              src={img}
+              alt={`Imagen de sección ${title}`}
               className="w-full h-full object-cover rounded-lg"
+              loading="lazy"
+              initial={{ scale: 1 }}
+              animate={{ scale: 1.05 }}
+              transition={{ duration: 0.3 }}
             />
           </div>
         </div>
       ))}
 
       {/* Sección de Técnicas */}
-      <div className="py-20 bg-gray-50">
+      <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h2 className="text-5xl font-bold text-black mb-10">Técnicas</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-            {techniques.map((technique, index) => (
+            {techniques.map(({ name, icon }, index) => (
               <div
                 key={index}
                 className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
               >
-                {technique.icon}
-                <h3 className="text-xl font-semibold text-gray-800 mt-4">
-                  {technique.name}
-                </h3>
+                {icon}
+                <h3 className="text-xl font-semibold text-gray-800 mt-4">{name}</h3>
               </div>
             ))}
           </div>
         </div>
-      </div>
+      </section>
+
       <Footer />
     </>
   );

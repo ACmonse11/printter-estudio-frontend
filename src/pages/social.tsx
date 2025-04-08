@@ -18,7 +18,11 @@ interface SectionProps {
 
 const fadeInVariants = {
   hidden: { opacity: 0, y: 50 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.8, staggerChildren: 0.2 },
+  },
   exit: { opacity: 0, y: -50, transition: { duration: 0.5 } },
 };
 
@@ -40,6 +44,38 @@ const Section = ({ children, id }: SectionProps) => {
   );
 };
 
+interface CardProps {
+  title: string;
+  imgSrc: string;
+  link: string;
+}
+
+const Card = ({ title, imgSrc, link }: CardProps) => (
+  <motion.div
+    className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"
+    whileHover={{ y: -5 }}
+    variants={fadeInVariants}
+    initial="hidden"
+    whileInView="visible"
+    viewport={{ once: false }}
+  >
+    <div
+      className="w-full h-64 bg-cover bg-center"
+      style={{ backgroundImage: `url(${imgSrc})` }}
+    ></div>
+    <div className="p-4 bg-white">
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+      >
+        {title}
+      </a>
+    </div>
+  </motion.div>
+);
+
 const Social = () => {
   const [showMore, setShowMore] = useState(false);
 
@@ -59,7 +95,7 @@ const Social = () => {
         }}
       >
         <div className="absolute inset-0 bg-black opacity-70"></div>
-        <div className="id container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
+        <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
           <div className="text-center">
             <motion.h1
               className="text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
@@ -79,14 +115,14 @@ const Social = () => {
               detalles únicos que dejarán una huella.
             </motion.p>
             <a href="#services">
-            <motion.button
-              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              onClick={handleClick}
-            >
-              Ver más
-            </motion.button>
+              <motion.button
+                className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleClick}
+              >
+                Ver más
+              </motion.button>
             </a>
           </div>
         </div>
@@ -103,31 +139,18 @@ const Social = () => {
             especial.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[stick, cardpre, playeras, adornos].map((img, index) => (
-              <motion.div
+            {[
+              { img: stick, link: "https://wa.me/5219833110283" },
+              { img: cardpre, link: "https://wa.me/5219833110283" },
+              { img: playeras, link: "https://wa.me/5219833110283" },
+              { img: adornos, link: "https://wa.me/5219833110283" }
+            ].map((item, index) => (
+              <Card
                 key={index}
-                className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"
-                whileHover={{ y: -5 }}
-                variants={fadeInVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: false }}
-              >
-                <div
-                  className="w-full h-64 bg-cover bg-center"
-                  style={{ backgroundImage: `url(${img})` }}
-                ></div>
-                <div className="p-4 bg-white">
-                  <a
-                    href="https://wa.me/5219833110283"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
-                  >
-                    Ver Catálogo
-                  </a>
-                </div>
-              </motion.div>
+                title="Ver galería"
+                imgSrc={item.img}
+                link={item.link}
+              />
             ))}
           </div>
         </div>
@@ -148,54 +171,18 @@ const Social = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              {
-                title: "Kits",
-                desc: "Para eventos xv años, graduaciones, fiestas",
-              },
-              {
-                title: "Gorras",
-                desc: "Personalizadas",
-              },
-              {
-                title: "Playeras",
-                desc: "Algodon, dryfit, polo",
-              },
-              {
-                title: "Artículos de bodas",
-                desc: "Tote bags, copas, llaveros, pantuflas, chanclas",
-              },
-              {
-                title: "Termos",
-                desc: "Tazas, tequileros, copas, vasos",
-              },
-              {
-                title: "Tags",
-                desc: "Etiquetas para tus productos",
-              },
-              {
-                title: "Stickers",
-                desc: "Escolares o sociales",
-              },
-              {
-                title: "Papelería social",
-                desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino",
-              },
-              {
-                title: "Agendas",
-                desc: "Para fin de año, personalizada",
-              },
-              {
-                title: "Cajas personalizadas",
-                desc: "para bodas o dulceros",
-              },
-              {
-                title: "Welcome bags",
-                desc: "Tote bags de cualquier tamaño",
-              },
-              {
-                title: "Otros",
-                desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino",
-              },
+              { title: "Kits", desc: "Para eventos xv años, graduaciones, fiestas" },
+              { title: "Gorras", desc: "Personalizadas" },
+              { title: "Playeras", desc: "Algodon, dryfit, polo" },
+              { title: "Artículos de bodas", desc: "Tote bags, copas, llaveros, pantuflas, chanclas" },
+              { title: "Termos", desc: "Tazas, tequileros, copas, vasos" },
+              { title: "Tags", desc: "Etiquetas para tus productos" },
+              { title: "Stickers", desc: "Escolares o sociales" },
+              { title: "Papelería social", desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino" },
+              { title: "Agendas", desc: "Para fin de año, personalizada" },
+              { title: "Cajas personalizadas", desc: "para bodas o dulceros" },
+              { title: "Welcome bags", desc: "Tote bags de cualquier tamaño" },
+              { title: "Otros", desc: "Rompecabezas, relojes, sabanas, calcetines, calendarios, botellas de vino" },
             ].map((service, index) => (
               <motion.div
                 key={index}

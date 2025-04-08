@@ -26,7 +26,7 @@ const Section = ({ children, id }: SectionProps) => {
   const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.2 });
 
   return (
-    <motion.div
+    <motion.section
       ref={ref}
       id={id}
       className="py-16"
@@ -36,9 +36,31 @@ const Section = ({ children, id }: SectionProps) => {
       exit="exit"
     >
       {children}
-    </motion.div>
+    </motion.section>
   );
 };
+
+const ProductCard = ({ img, link }: { img: string, link: string }) => (
+  <motion.div
+    className="flex flex-col rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl"
+    whileHover={{ y: -5 }}
+  >
+    <div
+      className="w-full h-64 bg-cover bg-center"
+      style={{ backgroundImage: `url(${img})` }}
+    ></div>
+    <div className="p-4 bg-white">
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+      >
+        Ver Catálogo
+      </a>
+    </div>
+  </motion.div>
+);
 
 const Corporative = () => {
   return (
@@ -53,8 +75,7 @@ const Corporative = () => {
         }}
       >
         <div className="absolute inset-0 bg-black opacity-70"></div>
-
-        <div className="id container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
+        <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
           <div className="text-center">
             <motion.h1
               className="text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
@@ -64,7 +85,6 @@ const Corporative = () => {
             >
               Promocionales Corporativos
             </motion.h1>
-
             <motion.p
               className="text-[20px] text-center mb-8"
               initial={{ opacity: 0 }}
@@ -74,7 +94,7 @@ const Corporative = () => {
               Descubre cómo un detalle puede mejorar la relación y experiencia
               con tus clientes, proveedores e invitados.
             </motion.p>
-            <a href="#products">
+            <a href="#productos">
               <motion.button
                 className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
                 whileHover={{ scale: 1.1 }}
@@ -88,7 +108,7 @@ const Corporative = () => {
       </div>
 
       <Section id="productos">
-        <div className="max-w-7xl mx-auto text-center px-6 ">
+        <div className="max-w-7xl mx-auto text-center px-6">
           <h2
             id="products"
             className="text-4xl font-extrabold mb-6 text-[#000000] scroll-mt-50"
@@ -102,26 +122,7 @@ const Corporative = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[kit5, kit1, kit7, kit2].map((img, index) => (
-              <motion.div
-                key={index}
-                className="flex flex-col rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl"
-                whileHover={{ y: -5 }}
-              >
-                <div
-                  className="w-full h-64 bg-cover bg-center"
-                  style={{ backgroundImage: `url(${img})` }}
-                ></div>
-                <div className="p-4 bg-white">
-                  <a
-                    href="https://wa.me/5219833110283"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
-                  >
-                    Ver Catálogo
-                  </a>
-                </div>
-              </motion.div>
+              <ProductCard key={index} img={img} link="https://wa.me/5219833110283" />
             ))}
           </div>
         </div>

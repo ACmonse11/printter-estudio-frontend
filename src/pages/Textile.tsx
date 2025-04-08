@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadatextil from "../assets/img/texttil/pagetextile.png";
@@ -41,12 +40,6 @@ const Section = ({ children, id }: SectionProps) => {
 };
 
 const Textile = () => {
-  const [showMore, setShowMore] = useState(false);
-
-  const handleClick = () => {
-    setShowMore(!showMore);
-  };
-
   return (
     <>
       <Navbar />
@@ -68,9 +61,7 @@ const Textile = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-6xl font-extrabold mb-6 drop-shadow-lg">
               Productos Textiles
-            </h1>
           </motion.h1>
           <motion.p
             className="text-[20px] text-center mb-8"
@@ -82,14 +73,13 @@ const Textile = () => {
             destinan.
           </motion.p>
           <a href="#product">
-          <motion.button
-            className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={handleClick}
-          >
-            Ver más
-          </motion.button>
+            <motion.button
+              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.9 }}
+            >
+              Ver más
+            </motion.button>
           </a>
         </div>
       </div>
@@ -116,7 +106,7 @@ const Textile = () => {
                 whileInView="visible"
                 viewport={{ once: false }}
               >
-                <div 
+                <div
                   className="w-full h-64 bg-cover bg-center"
                   style={{ backgroundImage: `url(${img})` }}
                 ></div>
