@@ -147,23 +147,18 @@ const ServicesSection = () => {
           className={`flex flex-col lg:flex-row ${reverse ? "lg:flex-row-reverse" : ""} items-center justify-center bg-white my-16 shadow-lg rounded-lg max-w-5xl mx-auto`}
         >
           {/* Texto */}
-          <motion.div
-            initial={{ y: 50, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.8 }}
-            className="lg:w-1/2 flex items-center justify-center p-12"
-          >
+          <div className="lg:w-1/2 flex items-center justify-center p-12">
             <div className="max-w-md text-center">
               <h2 className="text-4xl font-bold mb-6 text-black">{title}</h2>
               <p className="text-lg leading-relaxed text-gray-700">{text}</p>
             </div>
-          </motion.div>
+          </div>
           {/* Imagen */}
-          <div className="lg:w-1/2">
+          <div className="lg:w-1/2 overflow-hidden">
             <motion.img
               src={img}
               alt={`Imagen de sección ${title}`}
-              className="w-full h-full object-cover rounded-lg"
+              className="w-full object-cover rounded-lg"
               loading="lazy"
               initial={{ scale: 1 }}
               animate={{ scale: 1.05 }}
