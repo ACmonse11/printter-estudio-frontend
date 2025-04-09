@@ -30,7 +30,7 @@ const fadeInVariants = {
 };
 
 const Section = ({ children, id }: SectionProps) => {
-  const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.2 });
+  const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.1 });
 
   return (
     <motion.div
@@ -166,7 +166,7 @@ const Social = () => {
       </Suspense>
 
       <Section id="servicios">
-        <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
+        <div className="min-h-[70vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
           <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000]">
             Servicios Sociales
           </h2>

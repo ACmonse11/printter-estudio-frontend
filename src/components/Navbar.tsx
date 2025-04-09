@@ -4,7 +4,6 @@ import Logo from "../assets/img/logo/whitelogo.png";
 const Navbar = () => {
   const location = useLocation();
 
-  // Definir colores para cada ruta
   const navbarColors: Record<string, string> = {
     "/social": "bg-[#ccbab1]",
     "/corporative": "bg-[#000000]",
@@ -14,11 +13,15 @@ const Navbar = () => {
   const navbarClass = navbarColors[location.pathname] || "bg-black bg-opacity-90";
   const isActive = (path: string) => location.pathname === path;
 
-  // Componente de enlace reutilizable
+  const handleLinkClick = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const NavLink = ({ to, children }: { to: string, children: React.ReactNode }) => (
     <li>
       <Link
         to={to}
+        onClick={handleLinkClick}
         className={`block text-lg px-4 py-2 rounded-md transition-all duration-300 ${
           isActive(to)
             ? "text-teal-300 border-b-2 border-teal-300"
@@ -37,17 +40,17 @@ const Navbar = () => {
       {/* Logo */}
       <Link
         to="/"
+        onClick={handleLinkClick}
         className="hover:opacity-80 transition-opacity duration-300 block"
       >
         <img
           src={Logo}
           alt="Logo de Printter"
           className="w-28 h-auto transition-transform transform hover:scale-110"
-          loading="lazy"  // Lazy loading de la imagen
+          loading="lazy"
         />
       </Link>
 
-      {/* Enlaces de navegación (sin menú hamburguesa) */}
       <ul className="flex space-x-6">
         <NavLink to="/">Inicio</NavLink>
       </ul>
