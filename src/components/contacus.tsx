@@ -85,14 +85,12 @@ const FormContac = ({
   return (
     <section
       id="contacto"
-      className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-20 px-6"
+      className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-45 px-6"
     >
       <ToastContainer />
       <div className="max-w-6xl mx-auto bg-white rounded-2xl shadow-lg overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-2">
-          {/* Cuadro informativo */}
           <div className="relative bg-black text-white">
-            {/* Versión para pantallas medianas y grandes */}
             <div className="hidden md:flex h-full flex-col justify-center items-center text-white p-10 bg-black bg-opacity-40">
               <h1 className="text-4xl font-bold mb-4">Contáctanos</h1>
               <p className="text-lg mb-6 leading-relaxed text-center">
