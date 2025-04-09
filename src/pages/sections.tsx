@@ -57,7 +57,7 @@ const services = [
   },
   {
     title: "Social",
-    text: "Productos ideales para un regalo inolvidables.",
+    text: "Productos ideales para hacer de tu regalo algo inolvidable.",
     link: "/social",
     img: butsocial,
   },
@@ -107,9 +107,9 @@ const ServicesSection = () => {
               loading="lazy"
             />
           </div>
-          <h2 className="text-5xl font-bold text-black">Nuestros Servicios</h2>
+          <h2 className="text-5xl font-bold text-black">"Tu marca, tu esencia"</h2>
           <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto leading-relaxed">
-            "Tu marca, tu esencia"
+          Nuestros Servicios
           </p>
         </div>
       </section>
