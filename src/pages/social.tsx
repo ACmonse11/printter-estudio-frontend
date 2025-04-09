@@ -153,7 +153,7 @@ const Social = () => {
                   key={index}
                   title="Ver galería"
                   imgSrc={img}
-                  link="https://wa.me/5219833110283"
+                  link="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
                 />
               ))}
             </div>
