@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadatextil from "../assets/img/texttil/pagetextile.png";
@@ -5,6 +6,8 @@ import tote from "../assets/img/texttil/25.svg";
 import shirtwhite from "../assets/img/texttil/26.svg";
 import shirblack from "../assets/img/texttil/27.svg";
 import towels from "../assets/img/texttil/29.svg";
+import React, { Suspense } from "react";
+
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";
@@ -17,8 +20,12 @@ interface SectionProps {
 
 const fadeInVariants = {
   hidden: { opacity: 0, y: 50 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8 } },
-  exit: { opacity: 0, y: -50, transition: { duration: 0.5 } },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.4, ease: "easeOut" },
+  },
+  exit: { opacity: 0, y: -50, transition: { duration: 0.3 } },
 };
 
 const Section = ({ children, id }: SectionProps) => {
@@ -32,18 +39,57 @@ const Section = ({ children, id }: SectionProps) => {
       variants={fadeInVariants}
       initial="hidden"
       animate={inView ? "visible" : "hidden"}
-      exit="exit"
     >
       {children}
     </motion.div>
   );
 };
 
+interface CardProps {
+  title: string;
+  imgSrc: string;
+  link: string;
+}
+
+const Card = React.memo(({ title, imgSrc, link }: CardProps) => (
+  <motion.div
+    className="flex flex-col rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
+    whileHover={{ scale: 1.03 }}
+    variants={fadeInVariants}
+    initial="hidden"
+    whileInView="visible"
+    viewport={{ once: false }}
+  >
+    <img
+      src={imgSrc}
+      alt={title}
+      className="w-full h-64 object-cover"
+      loading="lazy"
+    />
+    <div className="p-4 bg-white">
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-full bg-[#575656] text-white py-3 px-6 rounded-xl font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+      >
+        {title}
+      </a>
+    </div>
+  </motion.div>
+));
+
 const Textile = () => {
+  const [showMore, setShowMore] = useState(false);
+
+  const handleClick = () => {
+    setShowMore(!showMore);
+  };
+
   return (
     <>
       <Navbar />
-      {/* Sección de bienvenida */}
+
       <div
         className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
@@ -53,100 +99,87 @@ const Textile = () => {
         }}
       >
         <div className="absolute inset-0 bg-black opacity-70"></div>
-
-        <div className="id container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
-          <motion.h1
-            className="text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
-            initial={{ opacity: 0, y: -50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-              Productos Textiles
-          </motion.h1>
-          <motion.p
-            className="text-[20px] text-center mb-8"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.3, duration: 1 }}
-          >
-            Los textiles son esenciales para el uso y el público al que se
-            destinan.
-          </motion.p>
-          <a href="#product">
-            <motion.button
-              className="bg-transparent text-white px-8 py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-300 cursor-pointer"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
+        <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
+          <div className="text-center">
+            <motion.h1
+              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
+              initial={{ opacity: 0, y: -50 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5 }}
             >
-              Ver más
-            </motion.button>
-          </a>
+              Productos Textiles
+            </motion.h1>
+            <motion.p
+              className="text-base sm:text-lg md:text-xl text-center mb-8"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.3, duration: 1 }}
+            >
+              Los textiles son esenciales para el uso y el público al que se
+              destinan.
+            </motion.p>
+            <a href="#services">
+              <motion.button
+                className="bg-transparent text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleClick}
+              >
+                Ver más
+              </motion.button>
+            </a>
+          </div>
         </div>
       </div>
 
-      {/* Sección de Productos con animaciones */}
-      <Section id="productos">
-        <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 id="product" className="text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50">
-            Galería de Productos
-          </h2>
-          <p className="text-xl text-gray-700 mb-12">
-            Echa un vistazo a algunos de nuestros productos personalizados más
-            populares. Cada uno ha sido diseñado para hacer tu regalo aún más
-            especial.
-          </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[tote, shirtwhite, shirblack, towels].map((img, index) => (
-              <motion.div
-                key={index}
-                className="flex flex-col rounded-lg overflow-hidden shadow-lg hover:shadow-xl"
-                whileHover={{ y: -5 }}
-                variants={fadeInVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: false }}
-              >
-                <div
-                  className="w-full h-64 bg-cover bg-center"
-                  style={{ backgroundImage: `url(${img})` }}
-                ></div>
-                <div className="p-4 bg-white">
-                  <a
-                    href="https://wa.me/5219833110283"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block w-full bg-[#575656] text-white py-3 px-6 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
-                  >
-                    Ver Catálogo
-                  </a>
-                </div>
-              </motion.div>
-            ))}
+      <Suspense fallback={<div>Loading Products...</div>}>
+        <Section id="productos">
+          <div className="max-w-7xl mx-auto text-center px-4 sm:px-6">
+            <h2
+              id="services"
+              className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50"
+            >
+              Galería de Productos
+            </h2>
+            <p className="text-lg sm:text-xl text-gray-700 mb-12">
+              Echa un vistazo a algunos de nuestros productos personalizados más
+              populares. Cada uno ha sido diseñado para hacer tu regalo aún más
+              especial.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+              {[tote, shirtwhite, shirblack, towels].map((img, index) => (
+                <Card
+                  key={index}
+                  title="Ver galería"
+                  imgSrc={img}
+                  link="https://wa.me/5219833110283"
+                />
+              ))}
+            </div>
           </div>
-          
-        </div>
-      </Section>
+        </Section>
+      </Suspense>
 
-      <Different />
+      <Suspense fallback={<div>Loading Different...</div>}>
+        <Different />
+      </Suspense>
 
-      {/* Sección de Servicios con animaciones */}
       <Section id="servicios">
-        <div className="max-w-7xl mx-auto text-center px-6">
-          <h2 className="text-4xl font-extrabold mb-6 text-[#5b4e4f]">
-            Servicios Textil
+        <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#5b4e4f]">
+            Servicios Textiles
           </h2>
-          <p className="text-xl text-gray-700 mb-12">
+          <p className="text-lg sm:text-xl text-gray-700 mb-12">
             Ofrecemos una variedad de soluciones para satisfacer las necesidades
             de tu empresa, siempre con el objetivo de ayudarte a destacar y
             lograr tus objetivos.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
                 title: "Uniformes corporativos",
-                desc: "Empresariales, casuales, industriales, medicos, chef"
+                desc: "Empresariales, casuales, industriales, médicos, chef"
               },
               {
                 title: "Uniformes deportivos",
@@ -162,7 +195,7 @@ const Textile = () => {
               },
               {
                 title: "Playeras de campaña",
-                desc: "Playeras de campaña politica o social"
+                desc: "Playeras de campaña política o social"
               },
               {
                 title: "Lonas",
@@ -173,29 +206,32 @@ const Textile = () => {
                 desc: "Tote bags"
               },
               {
-                title: "Bolsas ecologicas",
+                title: "Bolsas ecológicas",
                 desc: "Para publicidad"
               }
             ].map((service, index) => (
               <motion.div
                 key={index}
-                className="bg-white p-8 rounded-lg shadow-lg"
+                className="bg-white p-6 sm:p-8 rounded-xl shadow-lg hover:shadow-xl transition"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: false }}
               >
-                <h3 className="text-2xl font-extrabold text-[#5b4e4f] mb-4">
+                <h3 className="text-xl sm:text-2xl font-extrabold text-[#5b4e4f] mb-4">
                   {service.title}
                 </h3>
-                <p className="text-gray-700 mb-4">{service.desc}</p>
+                <p className="text-gray-700">{service.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </Section>
 
-      <FormContac type="Textile" />
+      <Suspense fallback={<div>Loading FormContac...</div>}>
+        <FormContac type="Textile" />
+      </Suspense>
+
       <Footer />
     </>
   );

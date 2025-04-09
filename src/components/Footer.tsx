@@ -1,4 +1,11 @@
-import { FaFacebookF, FaInstagram, FaPhone, FaEnvelope, FaMapMarkerAlt, FaTiktok } from "react-icons/fa";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaPhone,
+  FaEnvelope,
+  FaMapMarkerAlt,
+  FaTiktok,
+} from "react-icons/fa";
 import Logoblan from "../assets/img/logo/whitelogo.png";
 
 const Footer = () => {
@@ -6,24 +13,24 @@ const Footer = () => {
   const jsonLdData = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Printter Studios",
-    "url": "https://www.printterestudio.com",
-    "logo": "https://www.printterestudio.com/logo.png",
-    "contactPoint": {
+    name: "Printter Studios",
+    url: "https://www.printterestudio.com",
+    logo: "https://www.printterestudio.com/logo.png",
+    contactPoint: {
       "@type": "ContactPoint",
-      "telephone": "+52 983 311 0283",
-      "contactType": "Customer Service",
-      "areaServed": "MX",
-      "availableLanguage": "Spanish"
+      telephone: "+52 983 311 0283",
+      contactType: "Customer Service",
+      areaServed: "MX",
+      availableLanguage: "Spanish",
     },
-    "address": {
+    address: {
       "@type": "PostalAddress",
-      "streetAddress": "Cancún, Quintana Roo",
-      "addressLocality": "Cancún",
-      "addressRegion": "Quintana Roo",
-      "postalCode": "77500",
-      "addressCountry": "MX"
-    }
+      streetAddress: "Cancún, Quintana Roo",
+      addressLocality: "Cancún",
+      addressRegion: "Quintana Roo",
+      postalCode: "77500",
+      addressCountry: "MX",
+    },
   };
 
   return (
@@ -32,9 +39,18 @@ const Footer = () => {
       <script type="application/ld+json">{JSON.stringify(jsonLdData)}</script>
 
       {/* Open Graph Meta Tags */}
-      <meta property="og:title" content="Printter Studios - Creando experiencias únicas" />
-      <meta property="og:description" content="Ofrecemos productos personalizados de alta calidad para regalar y sorprender." />
-      <meta property="og:image" content="https://www.printterestudio.com/imagen-de-ejemplo.jpg" />
+      <meta
+        property="og:title"
+        content="Printter Studios - Creando experiencias únicas"
+      />
+      <meta
+        property="og:description"
+        content="Ofrecemos productos personalizados de alta calidad para regalar y sorprender."
+      />
+      <meta
+        property="og:image"
+        content="https://www.printterestudio.com/imagen-de-ejemplo.jpg"
+      />
       <meta property="og:url" content="https://www.printterestudio.com" />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Printter Studios" />
@@ -43,11 +59,11 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Sección 1: Logo y descripción */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <img 
-              src={Logoblan} 
-              alt="Printter Studios" 
-              className="w-36 h-auto mb-4" 
-              loading="lazy"  // Optimización de carga de imágenes
+            <img
+              src={Logoblan}
+              alt="Printter Studios"
+              className="w-36 h-auto mb-4"
+              loading="lazy" // Optimización de carga de imágenes
             />
             <p className="text-gray-300 leading-relaxed">
               Creando experiencias únicas con nuestros productos personalizados.
@@ -60,11 +76,46 @@ const Footer = () => {
               Enlaces Rápidos
             </h3>
             <ul className="space-y-3 text-gray-300">
-              <li><a href="/" className="hover:text-white transition duration-300">Sobre Nosotros</a></li>
-              <li><a href="/social" className="hover:text-white transition duration-300">Social</a></li>
-              <li><a href="/Corporative" className="hover:text-white transition duration-300">Corporativo</a></li>
-              <li><a href="/Textile" className="hover:text-white transition duration-300">Textil</a></li>
-              <li><a href="/Privacy_Policy" className="hover:text-white transition duration-300">Aviso de privacidad</a></li>
+              <li>
+                <a
+                  href="/"
+                  className="hover:text-white transition duration-300"
+                >
+                  Sobre Nosotros
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/social"
+                  className="hover:text-white transition duration-300"
+                >
+                  Social
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/Corporative"
+                  className="hover:text-white transition duration-300"
+                >
+                  Corporativo
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/Textile"
+                  className="hover:text-white transition duration-300"
+                >
+                  Textil
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/Privacy_Policy"
+                  className="hover:text-white transition duration-300"
+                >
+                  Aviso de privacidad
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -80,8 +131,12 @@ const Footer = () => {
               <FaPhone className="mr-2 text-lg" /> +983 311 0283
             </p>
             <p className="flex items-center text-gray-300">
-              <FaEnvelope className="mr-2 text-lg" /> 
-              <a href="mailto:ventas.1@printterestudio.com" className="hover:underline" aria-label="Enviar un correo a ventas">
+              <FaEnvelope className="mr-2 text-lg" />
+              <a
+                href="mailto:ventas.1@printterestudio.com"
+                className="hover:underline"
+                aria-label="Enviar un correo a ventas"
+              >
                 ventas.1@printterestudio.com
               </a>
             </p>
@@ -93,29 +148,29 @@ const Footer = () => {
 
         {/* Sección de redes sociales */}
         <div className="flex justify-center space-x-6">
-          <a 
-            href="https://www.facebook.com/printterestudio" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="text-gray-300 hover:text-white text-2xl transition-transform transform hover:scale-110"
+          <a
+            href="https://www.facebook.com/printterestudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-white text-3xl transition-transform transform hover:scale-110"
             aria-label="Facebook"
           >
             <FaFacebookF />
           </a>
-          <a 
-            href="https://www.instagram.com/printterestudio/" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="text-gray-300 hover:text-white text-2xl transition-transform transform hover:scale-110"
+          <a
+            href="https://www.instagram.com/printterestudio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-white text-3xl transition-transform transform hover:scale-110"
             aria-label="Instagram"
           >
             <FaInstagram />
           </a>
-          <a 
-            href="https://www.tiktok.com/@printter.estudio" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="text-gray-300 hover:text-white text-2xl transition-transform transform hover:scale-110"
+          <a
+            href="https://www.tiktok.com/@printter.estudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-white text-3xl transition-transform transform hover:scale-110"
             aria-label="TikTok"
           >
             <FaTiktok />
@@ -124,7 +179,8 @@ const Footer = () => {
 
         {/* Derechos reservados */}
         <p className="text-center text-white text-gray-400 text-sm mt-6">
-          © {new Date().getFullYear()} Printter Studios. Todos los derechos reservados.
+          © {new Date().getFullYear()} Printter Studios. Todos los derechos
+          reservados.
         </p>
       </footer>
     </>
