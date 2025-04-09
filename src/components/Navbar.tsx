@@ -1,16 +1,8 @@
-import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "../assets/img/logo/whitelogo.png";
 
 const Navbar = () => {
-  const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
-
-  const toggleMenu = () => setIsOpen(prevState => !prevState);
-  const handleLinkClick = () => {
-    setIsOpen(false);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
 
   // Definir colores para cada ruta
   const navbarColors: Record<string, string> = {
@@ -27,7 +19,6 @@ const Navbar = () => {
     <li>
       <Link
         to={to}
-        onClick={handleLinkClick}
         className={`block text-lg px-4 py-2 rounded-md transition-all duration-300 ${
           isActive(to)
             ? "text-teal-300 border-b-2 border-teal-300"
@@ -46,7 +37,6 @@ const Navbar = () => {
       {/* Logo */}
       <Link
         to="/"
-        onClick={handleLinkClick}
         className="hover:opacity-80 transition-opacity duration-300 block"
       >
         <img
@@ -57,33 +47,8 @@ const Navbar = () => {
         />
       </Link>
 
-      {/* Menú hamburguesa (solo en móvil) */}
-      <div className="lg:hidden">
-        <button
-          onClick={toggleMenu}
-          className="text-white focus:outline-none"
-          aria-expanded={isOpen ? "true" : "false"}  // Mejora de accesibilidad
-          aria-label="Menú de navegación"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            className="w-8 h-8"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
-        </button>
-      </div>
-
-      {/* Enlaces de navegación */}
-      <ul className={`lg:flex space-x-6 ${isOpen ? "block" : "hidden"} lg:block`}>
+      {/* Enlaces de navegación (sin menú hamburguesa) */}
+      <ul className="flex space-x-6">
         <NavLink to="/">Inicio</NavLink>
       </ul>
     </nav>

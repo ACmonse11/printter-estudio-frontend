@@ -23,14 +23,23 @@ import buttex from "../assets/img/sections/buttonimagetext.png";
 
 // Array de técnicas y servicios
 const techniques = [
-  { name: "Sublimación", icon: <FaPaintBrush className="text-5xl text-black" /> },
+  {
+    name: "Sublimación",
+    icon: <FaPaintBrush className="text-5xl text-black" />,
+  },
   { name: "Estampado", icon: <FaStamp className="text-5xl text-black" /> },
   { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-black" /> },
   { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-black" /> },
   { name: "Grabado Láser", icon: <FaLyft className="text-5xl text-black" /> },
   { name: "Corte CO2 y CNC", icon: <FaCut className="text-5xl text-black" /> },
-  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-5xl text-black" /> },
-  { name: "Resina Epóxica", icon: <FaLightbulb className="text-5xl text-black" /> },
+  {
+    name: "Papelería Social & Corporativa",
+    icon: <FaBook className="text-5xl text-black" />,
+  },
+  {
+    name: "Resina Epóxica",
+    icon: <FaLightbulb className="text-5xl text-black" />,
+  },
 ];
 
 const services = [
@@ -118,7 +127,9 @@ const ServicesSection = () => {
               className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
             >
               <Link to={link} onClick={handleLinkClick} className="block">
-                <h3 className="text-3xl font-semibold text-gray-900 mb-4">{title}</h3>
+                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+                  {title}
+                </h3>
                 <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
                 <motion.div
                   className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
@@ -142,33 +153,40 @@ const ServicesSection = () => {
       </section>
 
       {/* Sección Informativa alternando texto e imagen */}
-      {sections.map(({ id, title, text, img, reverse }, index) => (
-        <div
-          key={index}
-          id={id}
-          className={`flex flex-col lg:flex-row ${reverse ? "lg:flex-row-reverse" : ""} items-center justify-center bg-white my-16 shadow-lg rounded-lg max-w-5xl mx-auto`}
-        >
-          {/* Texto */}
-          <div className="lg:w-1/2 flex items-center justify-center p-12">
-            <div className="max-w-md text-center">
-              <h2 className="text-4xl font-bold mb-6 text-black">{title}</h2>
-              <p className="text-lg leading-relaxed text-gray-700">{text}</p>
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          {sections.map(({ id, title, text, img, reverse }, index) => (
+            <div
+              key={index}
+              id={id}
+              className={`flex flex-col lg:flex-row ${
+                reverse ? "lg:flex-row-reverse" : ""
+              } items-center justify-center my-16 shadow-lg rounded-lg`}
+            >
+              {/* Contenedor del texto y la imagen con box-shadow */}
+              <div className="lg:w-1/2 text-center px-6 py-8">
+                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+                  {title}
+                </h3>
+                <p className="text-gray-700 mb-4">{text}</p>
+              </div>
+
+              {/* Imagen */}
+              <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
+                <motion.img
+                  src={img}
+                  alt={title}
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                  initial={{ scale: 1 }}
+                  animate={{ scale: 1.05 }}
+                  transition={{ duration: 0.3 }}
+                />
+              </div>
             </div>
-          </div>
-          {/* Imagen */}
-          <div className="lg:w-1/2 overflow-hidden">
-            <motion.img
-              src={img}
-              alt={`Imagen de sección ${title}`}
-              className="w-full object-cover rounded-lg"
-              loading="lazy"
-              initial={{ scale: 1 }}
-              animate={{ scale: 1.05 }}
-              transition={{ duration: 0.3 }}
-            />
-          </div>
+          ))}
         </div>
-      ))}
+      </section>
 
       {/* Sección de Técnicas */}
       <section className="py-20 bg-gray-50">
@@ -181,7 +199,9 @@ const ServicesSection = () => {
                 className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
               >
                 {icon}
-                <h3 className="text-xl font-semibold text-gray-800 mt-4">{name}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mt-4">
+                  {name}
+                </h3>
               </div>
             ))}
           </div>

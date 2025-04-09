@@ -90,10 +90,21 @@ const FormContac = ({
       <ToastContainer />
       <div className="max-w-6xl mx-auto bg-white rounded-2xl shadow-lg overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-2">
-          <div className="relative" aria-hidden="true">
-            <div className="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-white p-10">
+          {/* Cuadro informativo */}
+          <div className="relative bg-black text-white">
+            {/* Versión para pantallas medianas y grandes */}
+            <div className="hidden md:flex h-full flex-col justify-center items-center text-white p-10 bg-black bg-opacity-40">
               <h1 className="text-4xl font-bold mb-4">Contáctanos</h1>
               <p className="text-lg mb-6 leading-relaxed text-center">
+                ¿Tienes alguna duda? Nos encantaría escucharte. Déjanos tu
+                mensaje y te responderemos pronto.
+              </p>
+            </div>
+
+            {/* Versión para pantallas pequeñas */}
+            <div className="md:hidden flex flex-col justify-center items-center text-white p-6 bg-black bg-opacity-70">
+              <h1 className="text-2xl font-bold mb-2">Contáctanos</h1>
+              <p className="text-sm text-center">
                 ¿Tienes alguna duda? Nos encantaría escucharte. Déjanos tu
                 mensaje y te responderemos pronto.
               </p>
