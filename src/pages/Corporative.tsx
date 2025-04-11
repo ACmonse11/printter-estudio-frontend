@@ -180,14 +180,17 @@ const Corporative = () => {
               {
                 title: "Kits",
                 desc: "Nos encargamos de armar todos los kits que necesites.",
+                img: kit1
               },
               {
                 title: "Reconocimientos",
                 desc: "Herramientas para aumentar el compromiso y rendimiento.",
+                img: kit2
               },
               {
                 title: "Agendas",
                 desc: "Desde un regalo de bienvenida hasta eventos importantes.",
+                img: kit5
               },
               {
                 title: "Artículos Promocionales",
