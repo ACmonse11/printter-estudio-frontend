@@ -99,7 +99,6 @@ const Social = () => {
           backgroundPosition: "center",
         }}
       >
-        <div className="absolute inset-0 bg-black opacity-70"></div>
         <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
           <div className="text-center">
             <motion.h1
