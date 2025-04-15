@@ -4,11 +4,17 @@ import { useInView } from "react-intersection-observer";
 import portadasocial from "../assets/img/social/pagesocial.png";
 
 import stick from "../assets/img/social/31.svg";
-import cardpre from "../assets/img/social/37.svg";
+import cardpre from "../assets/img/social/32.svg";
 import playeras from "../assets/img/social/33.svg";
-import adornos from "../assets/img/social/38.svg";
-import React, { Suspense } from "react";
+import adornos from "../assets/img/social/34.svg";
+import termos from "../assets/img/social/35.svg";
+import tags from "../assets/img/social/36.svg";
+import agendas from "../assets/img/social/37.svg";
+import boxes from "../assets/img/social/38.svg";
+import welcome from "../assets/img/social/39.svg";
+import otros from "../assets/img/social/40.svg";
 
+import React, { Suspense } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FormContac from "../components/contacus";
@@ -46,41 +52,62 @@ const Section = ({ children, id }: SectionProps) => {
   );
 };
 
-interface CardProps {
-  title: string;
-  imgSrc: string;
-  link: string;
-}
-
-const Card = React.memo(({ title, imgSrc, link }: CardProps) => (
-  <motion.div
-    className="flex flex-col rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
-    whileHover={{ scale: 1.03 }}
-    variants={fadeInVariants}
-    initial="hidden"
-    whileInView="visible"
-    viewport={{ once: false }}
-  >
-    <img
-      src={imgSrc}
-      alt={title}
-      className="w-full h-64 object-cover"
-      loading="lazy"
-    />
-    <div className="p-4 bg-white">
-      <a
-        href={link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block w-full bg-[#575656] text-white py-3 px-6 rounded-xl font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
-      >
-        {title}
-      </a>
-    </div>
-  </motion.div>
-));
+const services = [
+  {
+    title: "Kits",
+    desc: "Para eventos xv años, graduaciones,fiestas",
+    img: stick,
+  },
+  {
+    title: "Gorras",
+    desc: "Personalizadas.",
+    img: cardpre,
+  },
+  {
+    title: "Playeras",
+    desc: "Algodon, dryfit, polo.",
+    img: playeras,
+  },
+  {
+    title: "Artículos de bodas",
+    desc: "Tote bags, copas, llaveros, pantuflas, chanclas.",
+    img: adornos,
+  },
+  {
+    title: "Termos",
+    desc: "Tazas, tequileros, copas, vasos.",
+    img: termos,
+  },
+  {
+    title: "Tags",
+    desc: "Etiquetas para tus productos.",
+    img: tags,
+  },
+  {
+    title: "Agendas",
+    desc: "Para fin de año, personalizada",
+    img: agendas,
+  },
+  {
+    title: "Cajas Personalizadas",
+    desc: "para bodas o dulceros.",
+    img: boxes,
+  },
+  {
+    title: "Welcome bags",
+    desc: "Tote bags de cualquier tamaño.",
+    img: welcome,
+  },
+  {
+    title: "Otros",
+    desc: "Rompecabezas, relojes, sabanas,calcetines, calendarios, botellas de vino",
+    img: otros,
+  },
+  // Puedes seguir agregando más servicios con imágenes
+];
 
 const Social = () => {
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [showMore, setShowMore] = useState(false);
 
   const handleClick = () => {
@@ -132,84 +159,54 @@ const Social = () => {
         </div>
       </div>
 
-      <Suspense fallback={<div>Loading Products...</div>}>
-        <Section id="productos">
-          <div className="max-w-7xl mx-auto text-center px-4 sm:px-6">
-            <h2
-              id="services"
-              className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
-            >
-              Galería de Productos
-            </h2>
-            <p className="text-lg sm:text-xl text-gray-700 mb-12">
-              Echa un vistazo a algunos de nuestros productos personalizados más
-              populares. Cada uno ha sido diseñado para hacer tu regalo aún más
-              especial.
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-              {[stick, cardpre, playeras, adornos].map((img, index) => (
-                <Card
-                  key={index}
-                  title="Ver galería"
-                  imgSrc={img}
-                  link="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
-                />
-              ))}
-            </div>
-          </div>
-        </Section>
-      </Suspense>
-
-      <Suspense fallback={<div>Loading Different...</div>}>
-        <Different />
-      </Suspense>
-
       <Section id="servicios">
-        <div className="min-h-[70vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000]">
+        <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
+          <h2
+            id="services"
+            className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
+          >
             Servicios Sociales
           </h2>
           <p className="text-lg sm:text-xl text-gray-700 mb-12">
-            Ofrecemos una variedad de soluciones para satisfacer las necesidades
-            de tu empresa, siempre con el objetivo de ayudarte a destacar y
-            lograr tus objetivos.
+            Ofrecemos una variedad de opciones para hacer que tus eventos sean
+            inolvidables. Personaliza cada detalle con nosotros.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {[
-              "Kits",
-              "Gorras",
-              "Playeras",
-              "Artículos de bodas",
-              "Termos",
-              "Tags",
-              "Stickers",
-              "Papelería social",
-              "Agendas",
-              "Cajas personalizadas",
-              "Welcome bags",
-              "Otros",
-            ].map((title, index) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center">
+            {services.map((service, index) => (
               <motion.div
                 key={index}
-                className="bg-white p-6 sm:p-8 rounded-xl shadow-lg hover:shadow-xl transition"
+                className="w-56 h-56 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: false }}
+                onMouseEnter={() => setHoveredIndex(index)}
+                onMouseLeave={() => setHoveredIndex(null)}
               >
-                <h3 className="text-xl sm:text-2xl font-extrabold text-[#000] mb-4">
-                  {title}
-                </h3>
-                <p className="text-gray-700">
-                  Descripción del servicio relacionado con {title.toLowerCase()}
-                  .
-                </p>
+                {hoveredIndex === index ? (
+                  <img
+                    src={service.img}
+                    alt={service.title}
+                    className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
+                  />
+                ) : (
+                  <div className="text-center px-2">
+                    <h3 className="text-base font-bold text-[#000] mb-1">
+                      {service.title}
+                    </h3>
+                    <p className="text-sm text-gray-700">{service.desc}</p>
+                  </div>
+                )}
               </motion.div>
             ))}
           </div>
         </div>
       </Section>
+
+      <Suspense fallback={<div>Loading Different...</div>}>
+        <Different />
+      </Suspense>
 
       <Suspense fallback={<div>Loading FormContac...</div>}>
         <FormContac type="social" />

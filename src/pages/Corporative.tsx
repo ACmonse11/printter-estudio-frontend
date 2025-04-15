@@ -2,10 +2,13 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadacor from "../assets/img/corporative/pagecorporative.png";
-import kit5 from "../assets/img/corporative/17.svg";
-import kit1 from "../assets/img/corporative/18.svg";
-import kit7 from "../assets/img/corporative/19.svg";
-import kit2 from "../assets/img/corporative/20.svg";
+import kits from "../assets/img/corporative/17.svg";
+import reconocimiento from "../assets/img/corporative/18.svg";
+import agendas from "../assets/img/corporative/19.svg";
+import articulos from "../assets/img/corporative/20.svg";
+import cajas from "../assets/img/corporative/21.svg";
+import signs from "../assets/img/corporative/22.svg";
+
 import React, { Suspense } from "react";
 
 import Navbar from "../components/Navbar";
@@ -45,41 +48,51 @@ const Section = ({ children, id }: SectionProps) => {
   );
 };
 
-interface CardProps {
-  title: string;
-  imgSrc: string;
-  link: string;
-}
-
-const Card = React.memo(({ title, imgSrc, link }: CardProps) => (
-  <motion.div
-    className="flex flex-col rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
-    whileHover={{ scale: 1.03 }}
-    variants={fadeInVariants}
-    initial="hidden"
-    whileInView="visible"
-    viewport={{ once: false }}
-  >
-    <img
-      src={imgSrc}
-      alt={title}
-      className="w-full h-64 object-cover"
-      loading="lazy"
-    />
-    <div className="p-4 bg-white">
-      <a
-        href={link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block w-full bg-[#575656] text-white py-3 px-6 rounded-xl font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
-      >
-        {title}
-      </a>
-    </div>
-  </motion.div>
-));
+const services = [
+  {
+    title: "Kits",
+    desc: "Nos encargamos de armar todos los kits que necesites, para que puedas dedicarte a lo que realmente importa.",
+    img: kits,
+  },
+  {
+    title: "Reconocimientos",
+    desc: "Herramientas importante que ayuda a las personas a sentir que son valoradas por su organización y aumenta el compromiso y el rendimiento de los colaboradores.",
+    img: reconocimiento,
+  },
+  {
+    title: "Agendas",
+    desc: "Desde un regalo de bienvenida hasta para tus eventos mas importantes.",
+    img: agendas,
+  },
+  {
+    title: "Artículos Promocionales",
+    desc: "Ofrecemos una selección de artículos que fortalezcan la identidad de las marcas.",
+    img: articulos,
+  },
+  {
+    title: "Papelería Corporativa",
+    desc: "Ofrecemos papelería con los elementos gráficos que tiene como objetivo principal representar a la empresa en un tono profesional.",
+    img: agendas,
+  },
+  {
+    title: "Regalos Corporativos",
+    desc: "Personalizamos cada detalle con la identidad de tu empresa.",
+    img: agendas,
+  },
+  {
+    title: "Cajas Personalizadas",
+    desc: "Creamos cajas, empaques y complementos que son perfectos para que nuestros clientes realicen sus envíos de manera segura y reflejando la personalidad de cada marca.",
+    img: cajas,
+  },
+  {
+    title: "Señalética",
+    desc: "Ofrecemos servicio de impresión de señalización y decoración para empresas y comercios.",
+    img: signs,
+  },
+];
 
 const Corporative = () => {
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [showMore, setShowMore] = useState(false);
 
   const handleClick = () => {
@@ -131,41 +144,12 @@ const Corporative = () => {
         </div>
       </div>
 
-      <Suspense fallback={<div>Loading Products...</div>}>
-        <Section id="productos">
-          <div className="max-w-7xl mx-auto text-center px-4 sm:px-6">
-            <h2
-              id="services"
-              className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
-            >
-              Galería de Productos
-            </h2>
-            <p className="text-lg sm:text-xl text-gray-700 mb-12">
-              Echa un vistazo a algunos de nuestros productos personalizados más
-              populares. Cada uno ha sido diseñado para fortalecer la identidad
-              de tu marca.
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-              {[kit5, kit1, kit7, kit2].map((img, index) => (
-                <Card
-                  key={index}
-                  title="Ver galería"
-                  imgSrc={img}
-                  link="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
-                />
-              ))}
-            </div>
-          </div>
-        </Section>
-      </Suspense>
-
-      <Suspense fallback={<div>Loading Different...</div>}>
-        <Different />
-      </Suspense>
-
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000]">
+          <h2
+            id="services"
+            className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
+          >
             Servicios Corporativos
           </h2>
           <p className="text-lg sm:text-xl text-gray-700 mb-12">
@@ -174,61 +158,41 @@ const Corporative = () => {
             lograr tus objetivos.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {[
-              {
-                title: "Kits",
-                desc: "Nos encargamos de armar todos los kits que necesites.",
-                img: kit1
-              },
-              {
-                title: "Reconocimientos",
-                desc: "Herramientas para aumentar el compromiso y rendimiento.",
-                img: kit2
-              },
-              {
-                title: "Agendas",
-                desc: "Desde un regalo de bienvenida hasta eventos importantes.",
-                img: kit5
-              },
-              {
-                title: "Artículos Promocionales",
-                desc: "Fortalece la identidad de tu marca con nuestros productos.",
-              },
-              {
-                title: "Papelería Corporativa",
-                desc: "Elementos gráficos que representan a tu empresa profesionalmente.",
-              },
-              {
-                title: "Regalos Corporativos",
-                desc: "Personalizamos cada detalle con la identidad de tu empresa.",
-              },
-              {
-                title: "Cajas Personalizadas",
-                desc: "Cajas y empaques personalizados para tus envíos.",
-              },
-              {
-                title: "Señalética",
-                desc: "Impresión de señalización y decoración para empresas.",
-              },
-            ].map((service, index) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center">
+            {services.map((service, index) => (
               <motion.div
                 key={index}
-                className="bg-white p-6 sm:p-8 rounded-xl shadow-lg hover:shadow-xl transition"
+                className="w-56 h-56 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: false }}
+                onMouseEnter={() => setHoveredIndex(index)}
+                onMouseLeave={() => setHoveredIndex(null)}
               >
-                <h3 className="text-xl sm:text-2xl font-extrabold text-[#000] mb-4">
-                  {service.title}
-                </h3>
-                <p className="text-gray-700">{service.desc}</p>
+                {hoveredIndex === index ? (
+                  <img
+                    src={service.img}
+                    alt={service.title}
+                    className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
+                  />
+                ) : (
+                  <div className="text-center px-2">
+                    <h3 className="text-base font-bold text-[#000] mb-1">
+                      {service.title}
+                    </h3>
+                    <p className="text-sm text-gray-700">{service.desc}</p>
+                  </div>
+                )}
               </motion.div>
             ))}
           </div>
         </div>
       </Section>
+
+      <Suspense fallback={<div>Loading Different...</div>}>
+        <Different />
+      </Suspense>
 
       <Suspense fallback={<div>Loading FormContac...</div>}>
         <FormContac type="corporative" />

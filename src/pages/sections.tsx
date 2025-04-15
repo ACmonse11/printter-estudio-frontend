@@ -97,25 +97,26 @@ const ServicesSection = () => {
   return (
     <>
       {/* Sección del logo y presentación */}
-      <section className="py-16 bg-gray-50 text-center">
+      <section className="py-16 bg-white text-center">
         <div className="max-w-5xl mx-auto px-6">
           <div className="flex justify-center mb-8">
             <img
               src={logne}
               alt="Printter Studios logo"
-              className="w-48 md:w-56 lg:w-64"
+              className="w-56 md:w-64 lg:w-[28rem] h-auto"
               loading="lazy"
             />
           </div>
-          <h2 className="text-5xl font-bold text-black">"Tu marca, tu esencia"</h2>
-          <p className="text-lg text-gray-600 mt-4 max-w-3xl mx-auto leading-relaxed">
-          Nuestros Servicios
-          </p>
+          <h2 className="text-3xl font-bold text-black">"Tu marca, tu esencia"</h2>
+         
         </div>
       </section>
 
       {/* Sección de Servicios */}
       <section className="py-20 bg-white">
+      <p className="text-3xl font-bold text-black text-center mb-12">
+    Nuestros Servicios
+  </p>
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
           {services.map(({ title, text, link, img }, index) => (
             <motion.div
@@ -127,7 +128,7 @@ const ServicesSection = () => {
               className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
             >
               <Link to={link} onClick={handleLinkClick} className="block">
-                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+                <h3 className="text-3xl font-semibold text-black mb-4">
                   {title}
                 </h3>
                 <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
@@ -189,7 +190,7 @@ const ServicesSection = () => {
       </section>
 
       {/* Sección de Técnicas */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h2 className="text-5xl font-bold text-black mb-10">Técnicas</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
