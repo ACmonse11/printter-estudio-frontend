@@ -5,6 +5,7 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaTiktok,
+  
 } from "react-icons/fa";
 import Logoblan from "../assets/img/logo/whitelogo.png";
 

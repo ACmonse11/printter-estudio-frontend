@@ -56,7 +56,7 @@ const services = [
   },
   {
     title: "Reconocimientos",
-    desc: "Herramientas importante que ayuda a las personas a sentir que son valoradas por su organización y aumenta el compromiso y el rendimiento de los colaboradores.",
+    desc: "Herramientas que hacen sentir valoradas a las personas y aumentan su compromiso y rendimiento en la organización.",
     img: reconocimiento,
   },
   {
