@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import logne from "../assets/img/logo/blacklogo.png";
 import Footer from "../components/Footer";
+
 import {
   FaTshirt,
   FaStamp,
