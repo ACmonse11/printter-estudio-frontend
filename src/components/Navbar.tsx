@@ -35,7 +35,7 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`${navbarClass} text-white py-3 px-6 flex justify-between items-center shadow-xl fixed top-0 left-0 w-full z-50 transition-colors duration-300`}
+      className={`${navbarClass} text-white py-3 px-6 flex justify-between items-center fixed top-0 left-0 w-full z-50 transition-colors duration-300`}
     >
       {/* Logo */}
       <Link

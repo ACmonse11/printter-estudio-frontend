@@ -162,7 +162,7 @@ const Corporative = () => {
             {services.map((service, index) => (
               <motion.div
                 key={index}
-                className="w-56 h-56 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
+                className="w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
