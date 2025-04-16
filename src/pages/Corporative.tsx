@@ -8,6 +8,8 @@ import agendas from "../assets/img/corporative/19.svg";
 import articulos from "../assets/img/corporative/20.svg";
 import cajas from "../assets/img/corporative/21.svg";
 import signs from "../assets/img/corporative/22.svg";
+import regalos from "../assets/img/corporative/23.svg";
+import papeleria from "../assets/img/corporative/24.svg";
 
 import React, { Suspense } from "react";
 
@@ -56,7 +58,7 @@ const services = [
   },
   {
     title: "Reconocimientos",
-    desc: "Herramientas importante que ayuda a las personas a sentir que son valoradas por su organización y aumenta el compromiso y el rendimiento de los colaboradores.",
+    desc: "Herramientas que hacen sentir valoradas a las personas y aumentan su compromiso y rendimiento en la organización.",
     img: reconocimiento,
   },
   {
@@ -72,12 +74,12 @@ const services = [
   {
     title: "Papelería Corporativa",
     desc: "Ofrecemos papelería con los elementos gráficos que tiene como objetivo principal representar a la empresa en un tono profesional.",
-    img: agendas,
+    img: papeleria,
   },
   {
     title: "Regalos Corporativos",
     desc: "Personalizamos cada detalle con la identidad de tu empresa.",
-    img: agendas,
+    img: regalos,
   },
   {
     title: "Cajas Personalizadas",

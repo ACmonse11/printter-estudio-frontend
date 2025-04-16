@@ -13,6 +13,8 @@ import agendas from "../assets/img/social/37.svg";
 import boxes from "../assets/img/social/38.svg";
 import welcome from "../assets/img/social/39.svg";
 import otros from "../assets/img/social/40.svg";
+import stickers from "../assets/img/social/26.svg";
+import papeleria from "../assets/img/social/25.svg";
 
 import React, { Suspense } from "react";
 import Navbar from "../components/Navbar";
@@ -82,6 +84,16 @@ const services = [
     title: "Tags",
     desc: "Etiquetas para tus productos.",
     img: tags,
+  },
+  {
+    title: "Stickers",
+    desc: "Escolares o sociales.",
+    img: stickers,
+  },
+  {
+    title: "Papelería social ",
+    desc: "Invitaciones, tarjetas, chip bags, cake toppers, menús, etiquetas de vino",
+    img: papeleria,
   },
   {
     title: "Agendas",

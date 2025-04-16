@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import logne from "../assets/img/logo/blacklogo.png";
 import Footer from "../components/Footer";
+
 import {
   FaTshirt,
   FaStamp,
@@ -17,9 +18,9 @@ import {
 import nosotros from "../assets/img/sections/3.svg";
 import mision from "../assets/img/sections/2.svg";
 import vision from "../assets/img/sections/4.svg";
-import butsocial from "../assets/img/sections/buttonimagesoc.png";
-import butcorp from "../assets/img/sections/buttonimagecor.png";
-import buttex from "../assets/img/sections/buttonimagetext.png";
+import butsocial from "../assets/img/sections/7.svg";
+import butcorp from "../assets/img/sections/5.svg";
+import buttex from "../assets/img/sections/6.svg";
 
 // Array de técnicas y servicios
 const techniques = [
@@ -114,44 +115,57 @@ const ServicesSection = () => {
 
       {/* Sección de Servicios */}
       <section className="py-20 bg-white">
-      <p className="text-3xl font-bold text-black text-center mb-12">
+  <p className="text-3xl font-bold text-black text-center mb-12">
     Nuestros Servicios
   </p>
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-          {services.map(({ title, text, link, img }, index) => (
+  <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+    {services.map(({ title, text, link, img }, index) => {
+      // Colores personalizados para los bordes
+      const borderColors = [
+        
+        'border-[#000000]',
+        'border-[#5b4e4f]',
+        'border-[#ccbab1]'
+      ];
+      const borderColor = borderColors[index % borderColors.length];
+
+      return (
+        <motion.div
+          key={index}
+          initial={{ y: 100, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ duration: 0.8 }}
+          whileHover={{ scale: 1.05 }}
+          className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
+        >
+          <Link to={link} onClick={handleLinkClick} className="block">
+            <h3 className="text-3xl font-semibold text-black mb-4">
+              {title}
+            </h3>
+            <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
             <motion.div
-              key={index}
-              initial={{ y: 100, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8 }}
-              whileHover={{ scale: 1.05 }}
-              className="relative bg-white p-8 rounded-lg shadow-lg border-l-8 border-[#000000] text-center hover:shadow-2xl transition-all overflow-hidden"
+              className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
+              whileHover={{ opacity: 1 }}
+              transition={{ duration: 0.4 }}
             >
-              <Link to={link} onClick={handleLinkClick} className="block">
-                <h3 className="text-3xl font-semibold text-black mb-4">
-                  {title}
-                </h3>
-                <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
-                <motion.div
-                  className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
-                  whileHover={{ opacity: 1 }}
-                  transition={{ duration: 0.4 }}
-                >
-                  <motion.img
-                    src={img}
-                    alt={`Imagen de servicio ${title}`}
-                    className="w-full h-full object-cover rounded-lg"
-                    initial={{ scale: 1 }}
-                    whileHover={{ scale: 1.1 }}
-                    transition={{ duration: 0.3 }}
-                    loading="lazy"
-                  />
-                </motion.div>
-              </Link>
+              <motion.img
+                src={img}
+                alt={`Imagen de servicio ${title}`}
+                className="w-full h-full object-cover rounded-lg"
+                initial={{ scale: 1 }}
+                whileHover={{ scale: 1.1 }}
+                transition={{ duration: 0.3 }}
+                loading="lazy"
+              />
             </motion.div>
-          ))}
-        </div>
-      </section>
+          </Link>
+        </motion.div>
+      );
+    })}
+  </div>
+</section>
+
+
 
       {/* Sección Informativa alternando texto e imagen */}
       <section className="py-20 bg-white">
