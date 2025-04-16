@@ -147,17 +147,9 @@ const Textile = () => {
 
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <h2
-            id="services"
-            className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#5b4e4f] scroll-mt-50"
-          >
-            Servicios Textiles
-          </h2>
-          <p className="text-lg sm:text-xl text-gray-700 mb-12">
-            Ofrecemos una variedad de soluciones para satisfacer las necesidades de tu empresa, siempre con el objetivo de ayudarte a destacar y lograr tus objetivos.
-          </p>
+         
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center">
+          <div id="services" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center scroll-mt-50">
             {services.map((service, index) => (
               <motion.div
                 key={index}
