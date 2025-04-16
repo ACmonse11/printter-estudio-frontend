@@ -173,18 +173,9 @@ const Social = () => {
 
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <h2
-            id="services"
-            className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
-          >
-            Servicios Sociales
-          </h2>
-          <p className="text-lg sm:text-xl text-gray-700 mb-12">
-            Ofrecemos una variedad de opciones para hacer que tus eventos sean
-            inolvidables. Personaliza cada detalle con nosotros.
-          </p>
+        
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center">
+          <div id="services" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center scroll-mt-50">
             {services.map((service, index) => (
               <motion.div
                 key={index}

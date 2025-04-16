@@ -63,11 +63,11 @@ const Footer = () => {
             <img
               src={Logoblan}
               alt="Printter Studios"
-              className="w-36 h-auto mb-4"
+              className="w-60 h-auto mb-3"
               loading="lazy" // Optimización de carga de imágenes
             />
             <p className="text-gray-300 leading-relaxed">
-              Creando experiencias únicas con nuestros productos personalizados.
+            "Tu marca, tu esencia"
             </p>
           </div>
 
@@ -82,7 +82,7 @@ const Footer = () => {
                   href="/"
                   className="hover:text-white transition duration-300"
                 >
-                  Sobre Nosotros
+                  ¿Quienes somos?
                 </a>
               </li>
               <li>
@@ -129,7 +129,10 @@ const Footer = () => {
               <FaMapMarkerAlt className="mr-2 text-lg" /> Cancún, Mexico
             </p>
             <p className="flex items-center text-gray-300 mb-2">
-              <FaPhone className="mr-2 text-lg" /> +983 311 0283
+              <FaPhone className="mr-2 text-lg" /> 
+              <a href="tel:+9833110283" className="hover:underline">
+               +983 311 0283
+              </a>
             </p>
             <p className="flex items-center text-gray-300">
               <FaEnvelope className="mr-2 text-lg" />

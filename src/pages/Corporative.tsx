@@ -53,12 +53,12 @@ const Section = ({ children, id }: SectionProps) => {
 const services = [
   {
     title: "Kits",
-    desc: "Nos encargamos de armar todos los kits que necesites, para que puedas dedicarte a lo que realmente importa.",
+    desc: "Armamos tus kits para que te enfoques en lo que realmente importa.",
     img: kits,
   },
   {
     title: "Reconocimientos",
-    desc: "Herramientas que hacen sentir valoradas a las personas y aumentan su compromiso y rendimiento en la organización.",
+    desc: "Herramientas que valoran a las personas y potencian su compromiso y rendimiento.",
     img: reconocimiento,
   },
   {
@@ -73,7 +73,7 @@ const services = [
   },
   {
     title: "Papelería Corporativa",
-    desc: "Ofrecemos papelería con los elementos gráficos que tiene como objetivo principal representar a la empresa en un tono profesional.",
+    desc: "Papelería con diseño corporativo que proyecta profesionalismo y refuerza la imagen de tu empresa.",
     img: papeleria,
   },
   {
@@ -83,7 +83,7 @@ const services = [
   },
   {
     title: "Cajas Personalizadas",
-    desc: "Creamos cajas, empaques y complementos que son perfectos para que nuestros clientes realicen sus envíos de manera segura y reflejando la personalidad de cada marca.",
+    desc: "Diseñamos cajas y empaques que protegen tus envíos y reflejan la esencia de tu marca.",
     img: cajas,
   },
   {
@@ -148,19 +148,9 @@ const Corporative = () => {
 
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <h2
-            id="services"
-            className="text-3xl sm:text-4xl font-extrabold mb-6 text-[#000] scroll-mt-50"
-          >
-            Servicios Corporativos
-          </h2>
-          <p className="text-lg sm:text-xl text-gray-700 mb-12">
-            Ofrecemos una variedad de soluciones para satisfacer las necesidades
-            de tu empresa, siempre con el objetivo de ayudarte a destacar y
-            lograr tus objetivos.
-          </p>
+        
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center">
+          <div id="services" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-cente scroll-mt-50">
             {services.map((service, index) => (
               <motion.div
                 key={index}

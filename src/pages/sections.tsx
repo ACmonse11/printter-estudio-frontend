@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import logne from "../assets/img/logo/blacklogo.png";
+import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
+
 
 import {
   FaTshirt,
@@ -98,7 +99,7 @@ const ServicesSection = () => {
   return (
     <>
       {/* Sección del logo y presentación */}
-      <section className="py-16 bg-white text-center">
+      <section className="py-16 bg-black text-center">
         <div className="max-w-5xl mx-auto px-6">
           <div className="flex justify-center mb-8">
             <img
@@ -108,7 +109,7 @@ const ServicesSection = () => {
               loading="lazy"
             />
           </div>
-          <h2 className="text-3xl font-bold text-black">"Tu marca, tu esencia"</h2>
+          <h2 className="text-3xl font-bold text-white">"Tu marca, tu esencia"</h2>
          
         </div>
       </section>
