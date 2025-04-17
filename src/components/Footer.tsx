@@ -5,9 +5,9 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaTiktok,
-  
 } from "react-icons/fa";
 import Logoblan from "../assets/img/logo/whitelogo.png";
+import { HashLink } from "react-router-hash-link";
 
 const Footer = () => {
   // Datos estructurados JSON-LD
@@ -67,7 +67,7 @@ const Footer = () => {
               loading="lazy" // Optimización de carga de imágenes
             />
             <p className="text-gray-300 leading-relaxed">
-            "Tu marca, tu esencia"
+              "Tu marca, tu esencia"
             </p>
           </div>
 
@@ -78,12 +78,13 @@ const Footer = () => {
             </h3>
             <ul className="space-y-3 text-gray-300">
               <li>
-                <a
-                  href="/"
+                <HashLink
+                  to="/#nosotros"
+                  smooth
                   className="hover:text-white transition duration-300"
                 >
-                  ¿Quienes somos?
-                </a>
+                  ¿Quiénes somos?
+                </HashLink>
               </li>
               <li>
                 <a
@@ -129,9 +130,9 @@ const Footer = () => {
               <FaMapMarkerAlt className="mr-2 text-lg" /> Cancún, Mexico
             </p>
             <p className="flex items-center text-gray-300 mb-2">
-              <FaPhone className="mr-2 text-lg" /> 
+              <FaPhone className="mr-2 text-lg" />
               <a href="tel:+9833110283" className="hover:underline">
-               +983 311 0283
+                +983 311 0283
               </a>
             </p>
             <p className="flex items-center text-gray-300">

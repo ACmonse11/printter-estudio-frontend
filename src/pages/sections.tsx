@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
 
-
 import {
   FaTshirt,
   FaStamp,
@@ -63,8 +62,6 @@ const services = [
     link: "/social",
     img: butsocial,
   },
-
- 
 ];
 
 const sections = [
@@ -110,66 +107,69 @@ const ServicesSection = () => {
             />
           </div>
           <h2 className="text-3xl font-bold text-white">"Tu marca, tu esencia"</h2>
-         
         </div>
       </section>
 
       {/* Sección de Servicios */}
       <section className="py-20 bg-white">
-  <p className="text-3xl font-bold text-black text-center mb-12">
-    Nuestros Servicios
-  </p>
-  <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-    {services.map(({ title, text, link, img }, index) => {
-      // Colores personalizados para los bordes
-      const borderColors = [
-        
-        'border-[#000000]',
-        'border-[#5b4e4f]',
-        'border-[#ccbab1]'
-      ];
-      const borderColor = borderColors[index % borderColors.length];
+        <p className="text-3xl font-bold text-black text-center mb-12">
+          Nuestros Servicios
+        </p>
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+          {services.map(({ title, text, link, img }, index) => {
+            const borderColors = [
+              "border-[#000000]",
+              "border-[#5b4e4f]",
+              "border-[#ccbab1]",
+            ];
+            const borderColor = borderColors[index % borderColors.length];
 
-      return (
-        <motion.div
-          key={index}
-          initial={{ y: 100, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.8 }}
-          whileHover={{ scale: 1.05 }}
-          className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
-        >
-          <Link to={link} onClick={handleLinkClick} className="block">
-            <h3 className="text-3xl font-semibold text-black mb-4">
-              {title}
-            </h3>
-            <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
-            <motion.div
-              className="opacity-0 absolute inset-0 flex items-center justify-center bg-black bg-opacity-70 transition-opacity"
-              whileHover={{ opacity: 1 }}
-              transition={{ duration: 0.4 }}
-            >
-              <motion.img
-                src={img}
-                alt={`Imagen de servicio ${title}`}
-                className="w-full h-full object-cover rounded-lg"
-                initial={{ scale: 1 }}
-                whileHover={{ scale: 1.1 }}
-                transition={{ duration: 0.3 }}
-                loading="lazy"
-              />
-            </motion.div>
-          </Link>
-        </motion.div>
-      );
-    })}
-  </div>
-</section>
+            return (
+              <motion.div
+                key={index}
+                initial={{ y: 100, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.8 }}
+                whileHover={{ scale: 1.05 }}
+                className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
+              >
+                <Link to={link} onClick={handleLinkClick} className="block">
+                  <h3 className="text-3xl font-semibold text-black mb-4">{title}</h3>
+                  <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
 
+                  {/* Imagen visible solo en mobile */}
+                  <img
+                    src={img}
+                    alt={`Imagen de servicio ${title}`}
+                    className="block lg:hidden w-full h-40 object-cover rounded-md mt-4"
+                    loading="lazy"
+                  />
 
+                  {/* Imagen animada visible solo en desktop */}
+                  <motion.div
+                    className="hidden lg:flex opacity-0 absolute inset-0 items-center justify-center bg-black bg-opacity-70 transition-opacity"
+                    whileHover={{ opacity: 1 }}
+                    transition={{ duration: 0.4 }}
+                  >
+                    <motion.img
+                      src={img}
+                      alt={`Imagen de servicio ${title}`}
+                      className="w-full h-full object-cover rounded-lg"
+                      initial={{ scale: 1 }}
+                      whileHover={{ scale: 1.1 }}
+                      transition={{ duration: 0.3 }}
+                      loading="lazy"
+                    />
+                  </motion.div>
+                </Link>
+              </motion.div>
+            );
+          })}
+        </div>
+      </section>
 
-      {/* Sección Informativa alternando texto e imagen */}
-      <section className="py-20 bg-white">
+      {/* Sección Informativa */}
+      <section id="nosotros" className="bg-white scroll-mt-20">
         <div className="max-w-7xl mx-auto px-6">
           {sections.map(({ id, title, text, img, reverse }, index) => (
             <div
@@ -179,15 +179,12 @@ const ServicesSection = () => {
                 reverse ? "lg:flex-row-reverse" : ""
               } items-center justify-center my-16 shadow-lg rounded-lg`}
             >
-              {/* Contenedor del texto y la imagen con box-shadow */}
               <div className="lg:w-1/2 text-center px-6 py-8">
                 <h3 className="text-3xl font-semibold text-gray-900 mb-4">
                   {title}
                 </h3>
                 <p className="text-gray-700 mb-4">{text}</p>
               </div>
-
-              {/* Imagen */}
               <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
                 <motion.img
                   src={img}
@@ -204,7 +201,7 @@ const ServicesSection = () => {
         </div>
       </section>
 
-      {/* Sección de Técnicas */}
+      {/* Técnicas */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h2 className="text-5xl font-bold text-black mb-10">Técnicas</h2>
@@ -215,9 +212,7 @@ const ServicesSection = () => {
                 className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
               >
                 {icon}
-                <h3 className="text-xl font-semibold text-gray-800 mt-4">
-                  {name}
-                </h3>
+                <h3 className="text-xl font-semibold text-gray-800 mt-4">{name}</h3>
               </div>
             ))}
           </div>

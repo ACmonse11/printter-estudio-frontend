@@ -104,19 +104,18 @@ const Corporative = () => {
   return (
     <>
       <Navbar />
-
       <div
-        className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
+        className="min-h-[80vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
           backgroundImage: `url(${portadacor})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
-        <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
+        <div className="container mx-auto px-6 py-12 flex flex-col items-center text-white relative z-10">
           <div className="text-center">
             <motion.h1
-              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
+              className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 drop-shadow-lg"
               initial={{ opacity: 0, y: -50 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
@@ -124,7 +123,7 @@ const Corporative = () => {
               Promocionales Corporativos
             </motion.h1>
             <motion.p
-              className="text-base sm:text-lg md:text-xl text-center mb-8"
+              className="text-sm sm:text-base md:text-lg text-center mb-6"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
@@ -134,7 +133,7 @@ const Corporative = () => {
             </motion.p>
             <a href="#services">
               <motion.button
-                className="bg-transparent text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
+                className="bg-transparent text-white px-5 py-2 sm:px-6 sm:py-3 rounded-lg font-bold text-base border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={handleClick}
@@ -148,13 +147,14 @@ const Corporative = () => {
 
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-        
-
-          <div id="services" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-cente scroll-mt-50">
+          <div
+            id="services"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center scroll-mt-50"
+          >
             {services.map((service, index) => (
               <motion.div
                 key={index}
-                className="w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
+                className="relative transition"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
@@ -162,20 +162,43 @@ const Corporative = () => {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
               >
-                {hoveredIndex === index ? (
-                  <img
-                    src={service.img}
-                    alt={service.title}
-                    className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
-                  />
-                ) : (
-                  <div className="text-center px-2">
+                {/* Mobile: imagen arriba flotante + carta debajo */}
+                <div className="lg:hidden flex flex-col items-center relative mb-8">
+                  {/* Imagen flotando */}
+                  <div className="z-10 relative">
+                    <img
+                      src={service.img}
+                      alt={service.title}
+                      className="w-64 h-65 object-contain -mb-7 rounded-t-xl"
+                    />
+                  </div>
+
+                  {/* Carta con texto */}
+                  <div className="bg-white rounded-xl shadow-md px-4 pt-8 pb-4 w-64 text-center z-0">
                     <h3 className="text-base font-bold text-[#000] mb-1">
                       {service.title}
                     </h3>
                     <p className="text-sm text-gray-700">{service.desc}</p>
                   </div>
-                )}
+                </div>
+
+                {/* Desktop: carta clásica con hover */}
+                <div className="hidden lg:flex w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition items-center justify-center overflow-hidden">
+                  {hoveredIndex === index ? (
+                    <img
+                      src={service.img}
+                      alt={service.title}
+                      className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
+                    />
+                  ) : (
+                    <div className="text-center px-2">
+                      <h3 className="text-base font-bold text-[#000] mb-1">
+                        {service.title}
+                      </h3>
+                      <p className="text-sm text-gray-700">{service.desc}</p>
+                    </div>
+                  )}
+                </div>
               </motion.div>
             ))}
           </div>

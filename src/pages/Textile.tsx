@@ -90,7 +90,6 @@ const services = [
     desc: "Para publicidad.",
     img: ecologicas,
   },
- 
 ];
 
 const Textile = () => {
@@ -129,7 +128,8 @@ const Textile = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
             >
-              Los textiles son esenciales para el uso y el público al que se destinan.
+              Los textiles son esenciales para el uso y el público al que se
+              destinan.
             </motion.p>
             <a href="#services">
               <motion.button
@@ -147,13 +147,14 @@ const Textile = () => {
 
       <Section id="servicios">
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-         
-
-          <div id="services" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center scroll-mt-50">
+          <div
+            id="services"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center scroll-mt-50"
+          >
             {services.map((service, index) => (
               <motion.div
                 key={index}
-                className="w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition relative flex items-center justify-center overflow-hidden"
+                className="relative transition"
                 variants={fadeInVariants}
                 initial="hidden"
                 whileInView="visible"
@@ -161,20 +162,43 @@ const Textile = () => {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
               >
-                {hoveredIndex === index ? (
-                  <img
-                    src={service.img}
-                    alt={service.title}
-                    className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
-                  />
-                ) : (
-                  <div className="text-center px-2">
+                {/* Mobile: imagen arriba flotante + carta debajo */}
+                <div className="lg:hidden flex flex-col items-center relative mb-8">
+                  {/* Imagen flotando */}
+                  <div className="z-10 relative">
+                    <img
+                      src={service.img}
+                      alt={service.title}
+                      className="w-64 h-65 object-contain -mb-7 rounded-t-xl"
+                    />
+                  </div>
+
+                  {/* Carta con texto */}
+                  <div className="bg-white rounded-xl shadow-md px-4 pt-8 pb-4 w-64 text-center z-0">
                     <h3 className="text-base font-bold text-[#000] mb-1">
                       {service.title}
                     </h3>
                     <p className="text-sm text-gray-700">{service.desc}</p>
                   </div>
-                )}
+                </div>
+
+                {/* Desktop: carta clásica con hover */}
+                <div className="hidden lg:flex w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition items-center justify-center overflow-hidden">
+                  {hoveredIndex === index ? (
+                    <img
+                      src={service.img}
+                      alt={service.title}
+                      className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
+                    />
+                  ) : (
+                    <div className="text-center px-2">
+                      <h3 className="text-base font-bold text-[#000] mb-1">
+                        {service.title}
+                      </h3>
+                      <p className="text-sm text-gray-700">{service.desc}</p>
+                    </div>
+                  )}
+                </div>
               </motion.div>
             ))}
           </div>

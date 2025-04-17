@@ -50,20 +50,29 @@ const Different = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.2, duration: 0.5 }}
             >
-              {/* Icono flotante, visible */}
-              <div className="absolute top-4 left-4 w-16 h-16 bg-black text-white rounded-full flex items-center justify-center border-4 border-white shadow-md">
-                {item.icon}
+              {/* Versión Desktop: hover con icono flotante */}
+              <div className="hidden lg:block">
+                <div className="absolute top-4 left-4 w-16 h-16 bg-black text-white rounded-full flex items-center justify-center border-4 border-white shadow-md">
+                  {item.icon}
+                </div>
+
+                <h3 className="text-3xl font-extrabold text-black mb-4 mt-8">
+                  {item.title}
+                </h3>
+
+                <motion.div className="absolute top-0 left-0 w-full h-full flex items-center justify-center bg-black bg-opacity-80 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg p-6">
+                  <p className="text-center text-xl px-6">{item.description}</p>
+                </motion.div>
               </div>
 
-              <h3 className="text-3xl font-extrabold text-black mb-4 mt-8">
-                {item.title}
-              </h3>
-
-              <motion.div
-                className="absolute top-0 left-0 w-full h-full flex items-center justify-center bg-black bg-opacity-80 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg p-6"
-              >
-                <p className="text-center text-xl px-6">{item.description}</p>
-              </motion.div>
+              {/* Versión Mobile: Icono arriba, luego texto */}
+              <div className="flex flex-col items-center text-center gap-4 lg:hidden">
+                <div className="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center border-4 border-white shadow-md">
+                  {item.icon}
+                </div>
+                <h3 className="text-xl font-bold text-black">{item.title}</h3>
+                <p className="text-gray-700">{item.description}</p>
+              </div>
             </motion.div>
           ))}
         </motion.div>
