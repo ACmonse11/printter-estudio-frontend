@@ -3,16 +3,7 @@ import { motion } from "framer-motion";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
 
-import {
-  FaTshirt,
-  FaStamp,
-  FaPaintBrush,
-  FaBorderStyle,
-  FaLyft,
-  FaCut,
-  FaBook,
-  FaLightbulb,
-} from "react-icons/fa";
+import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
 import nosotros from "../assets/img/sections/3.svg";
@@ -22,25 +13,21 @@ import butsocial from "../assets/img/sections/7.svg";
 import butcorp from "../assets/img/sections/5.svg";
 import buttex from "../assets/img/sections/6.svg";
 
+import sublimacion from "../assets/img/logo/44.svg";
+import Laser from "../assets/img/logo/46.svg";
+import Corte from "../assets/img/logo/47.svg";
+import Resina from "../assets/img/logo/45.svg";
+
 // Array de técnicas y servicios
 const techniques = [
-  {
-    name: "Sublimación",
-    icon: <FaPaintBrush className="text-5xl text-black" />,
-  },
-  { name: "Estampado", icon: <FaStamp className="text-5xl text-black" /> },
-  { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-black" /> },
-  { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-black" /> },
-  { name: "Grabado Láser", icon: <FaLyft className="text-5xl text-black" /> },
-  { name: "Corte CO2 y CNC", icon: <FaCut className="text-5xl text-black" /> },
-  {
-    name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-5xl text-black" />,
-  },
-  {
-    name: "Resina Epóxica",
-    icon: <FaLightbulb className="text-5xl text-black" />,
-  },
+  { name: "Sublimación", icon: ( <img src={sublimacion} alt="Sublimación" className="w-16 h-16 object-contain"/>), },
+  { name: "Estampado", icon: <FaStamp className="text-5xl text-black" />, },
+  { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-black" />, },
+  { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-black" />, },
+  { name: "Grabado Láser", icon: ( <img src={Laser} alt="Grabado Láser" className="w-16 h-16 object-contain"/> ), },
+  { name: "Corte CO2 y CNC", icon: ( <img src={Corte} alt="Corte CO2 y CNC" className="w-16 h-16 object-contain"/> ), },
+  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-5xl text-black" />,},
+  { name: "Resina Epóxica", icon: ( <img src={Resina} alt="Resina Epóxica" className="w-16 h-16 object-contain"/> ),},
 ];
 
 const services = [
@@ -106,7 +93,9 @@ const ServicesSection = () => {
               loading="lazy"
             />
           </div>
-          <h2 className="text-3xl font-bold text-white">"Tu marca, tu esencia"</h2>
+          <h2 className="text-3xl font-bold text-white">
+            "Tu marca, tu esencia"
+          </h2>
         </div>
       </section>
 
@@ -134,7 +123,9 @@ const ServicesSection = () => {
                 className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
               >
                 <Link to={link} onClick={handleLinkClick} className="block">
-                  <h3 className="text-3xl font-semibold text-black mb-4">{title}</h3>
+                  <h3 className="text-3xl font-semibold text-black mb-4">
+                    {title}
+                  </h3>
                   <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
 
                   {/* Imagen visible solo en mobile */}
@@ -212,7 +203,9 @@ const ServicesSection = () => {
                 className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
               >
                 {icon}
-                <h3 className="text-xl font-semibold text-gray-800 mt-4">{name}</h3>
+                <h3 className="text-xl font-semibold text-gray-800 mt-4">
+                  {name}
+                </h3>
               </div>
             ))}
           </div>
