@@ -20,14 +20,53 @@ import Resina from "../assets/img/logo/45.svg";
 
 // Array de técnicas y servicios
 const techniques = [
-  { name: "Sublimación", icon: ( <img src={sublimacion} alt="Sublimación" className="w-16 h-16 object-contain"/>), },
-  { name: "Estampado", icon: <FaStamp className="text-5xl text-black" />, },
-  { name: "Serigrafía", icon: <FaTshirt className="text-5xl text-black" />, },
-  { name: "Bordado", icon: <FaBorderStyle className="text-5xl text-black" />, },
-  { name: "Grabado Láser", icon: ( <img src={Laser} alt="Grabado Láser" className="w-16 h-16 object-contain"/> ), },
-  { name: "Corte CO2 y CNC", icon: ( <img src={Corte} alt="Corte CO2 y CNC" className="w-16 h-16 object-contain"/> ), },
-  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-5xl text-black" />,},
-  { name: "Resina Epóxica", icon: ( <img src={Resina} alt="Resina Epóxica" className="w-16 h-16 object-contain"/> ),},
+  {
+    name: "Sublimación",
+    icon: (
+      <img
+        src={sublimacion}
+        alt="Sublimación"
+        className="w-16 h-16 object-contain"
+      />
+    ),
+  },
+  { name: "Estampado", icon: <FaStamp className="text-3xl text-black" /> },
+  { name: "Serigrafía", icon: <FaTshirt className="text-3xl text-black" /> },
+  { name: "Bordado", icon: <FaBorderStyle className="text-3xl text-black" /> },
+  {
+    name: "Grabado Láser",
+    icon: (
+      <img
+        src={Laser}
+        alt="Grabado Láser"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name: "Corte CO2 y CNC",
+    icon: (
+      <img
+        src={Corte}
+        alt="Corte CO2 y CNC"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name: "Papelería Social & Corporativa",
+    icon: <FaBook className="w-10 h-10 text-5xl text-black" />,
+  },
+  {
+    name: "Resina Epóxica",
+    icon: (
+      <img
+        src={Resina}
+        alt="Resina Epóxica"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
 ];
 
 const services = [
@@ -200,9 +239,9 @@ const ServicesSection = () => {
             {techniques.map(({ name, icon }, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
+                className="flex flex-col items-center justify-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
               >
-                {icon}
+                <div className="flex justify-center items-center">{icon}</div>
                 <h3 className="text-xl font-semibold text-gray-800 mt-4">
                   {name}
                 </h3>
