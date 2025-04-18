@@ -105,7 +105,7 @@ const Textile = () => {
       <Navbar />
 
       <div
-        className="min-h-screen flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
+        className="min-h-[60vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
           backgroundImage: `url(${portadatextil})`,
           backgroundSize: "cover",

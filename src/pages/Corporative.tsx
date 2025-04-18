@@ -105,7 +105,7 @@ const Corporative = () => {
     <>
       <Navbar />
       <div
-        className="min-h-[80vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
+        className="min-h-[60vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
           backgroundImage: `url(${portadacor})`,
           backgroundSize: "cover",

@@ -6,7 +6,7 @@ const Privacy_Policy = () => {
         <>
             <Navbar />
 
-            <div className="max-w-4xl mx-auto mt-10 px-4 py-20 bg-white rounded-2xl shadow-md">
+            <div className="max-w-4xl mx-auto mt-10 px-4 py-20 bg-white rounded-2xl shadow-md text-justify">
                 <h1 className="text-3xl font-bold text-gray-800 mb-6 text-center">Aviso de Privacidad Sitio Web Integral</h1>
                 <p className="text-gray-700 mb-4">
                 Printter Estudio es el responsable del uso y protección de sus datos personales, y al respecto le informamos lo siguiente:
@@ -16,7 +16,11 @@ const Privacy_Policy = () => {
                 <p className="text-gray-700 mb-4">
                 Para atender cualquier solicitud acerca del ejercicio de sus derechos ARCO, para la revocación del consentimiento que nos haya otorgado del tratamiento de sus datos personales, para limitar el uso o divulgación de sus datos, o acerca de las finalidades para el tratamiento de sus datos personales, ponemos a su disposición nuestro Departamento de Privacidad en los siguientes medios de contacto:
                 </p>
-                <p className="text-gray-700 mb-4 font-semibold">Correo electrónico: ventas.1@printterestudio.com</p>
+                <p className="text-gray-700 mb-4 font-semibold">Correo electrónico:</p>
+<a className="text-blue-500 underline" href="mailto:ventas.1@printterestudio.com" target="_blank" rel="noopener noreferrer">
+  ventas.1@printterestudio.com
+</a>
+
                 <p className="text-gray-700 mb-4">Para poder comunicarnos con usted, necesitamos los siguientes datos personales y de contacto en su solicitud:</p>
                 <ul className="list-disc list-inside text-gray-700 mb-4">
                     <li>Nombre del titular</li>
@@ -30,7 +34,7 @@ const Privacy_Policy = () => {
                     Después de recibir su solicitud, recibirá nuestra respuesta en un plazo máximo de veinte días hábiles por los medios de contacto que nos proporcione.
                 </p>
 
-                <h2 className="text-2xl font-semibold text-gray-800 mt-6 mb-2">¿Para qué fines utilizaremos sus datos personales?</h2>
+                <h2 className="text-2xl font-semibold text-gray-800 mt-6 mb-2">¿Para que fines utilizaremos sus datos personales?</h2>
                 <p className="text-gray-700 mb-4">
                 Los datos personales que recabamos de usted, los utilizaremos para las siguientes finalidades que son necesarias para el servicio que solicita:
                 </p>

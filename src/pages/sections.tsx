@@ -6,9 +6,9 @@ import Footer from "../components/Footer";
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/3.svg";
-import mision from "../assets/img/sections/2.svg";
-import vision from "../assets/img/sections/4.svg";
+import nosotros from "../assets/img/sections/61.svg";
+import mision from "../assets/img/sections/8.svg";
+import vision from "../assets/img/sections/71.svg";
 import butsocial from "../assets/img/sections/7.svg";
 import butcorp from "../assets/img/sections/5.svg";
 import buttex from "../assets/img/sections/6.svg";
@@ -101,7 +101,7 @@ const ServicesSection = () => {
 
       {/* Sección de Servicios */}
       <section className="py-20 bg-white">
-        <p className="text-3xl font-bold text-black text-center mb-12">
+        <p className="text-5xl font-bold text-black text-center mb-12">
           Nuestros Servicios
         </p>
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
