@@ -184,7 +184,7 @@ const Footer = () => {
 
         {/* Derechos reservados */}
         <p className="text-center text-white text-gray-400 text-sm mt-6">
-          © {new Date().getFullYear()} Printter Studios. Todos los derechos
+          © {new Date().getFullYear()} Printter Estudio. Todos los derechos
           reservados.
         </p>
       </footer>

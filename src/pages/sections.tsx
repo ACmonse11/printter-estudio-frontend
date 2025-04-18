@@ -6,9 +6,9 @@ import Footer from "../components/Footer";
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/61.svg";
-import mision from "../assets/img/sections/8.svg";
-import vision from "../assets/img/sections/71.svg";
+import nosotros from "../assets/img/sections/8.svg";
+import mision from "../assets/img/sections/71.svg";
+import vision from "../assets/img/sections/61.svg";
 import butsocial from "../assets/img/sections/7.svg";
 import butcorp from "../assets/img/sections/5.svg";
 import buttex from "../assets/img/sections/6.svg";
@@ -55,7 +55,7 @@ const techniques = [
   },
   {
     name: "Papelería Social & Corporativa",
-    icon: <FaBook className="w-10 h-10 text-5xl text-black" />,
+    icon: <FaBook className="text-3xl text-black" />,
   },
   {
     name: "Resina Epóxica",
