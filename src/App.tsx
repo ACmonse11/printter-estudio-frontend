@@ -7,6 +7,7 @@ import PrivacyPolicy from './pages/Privacy_Policy';
 import Textile from './pages/Textile';
 import WhatsappButton from './components/WhatsappButton';
 import '@fortawesome/fontawesome-free/css/all.min.css';
+
 const App: React.FC = () => {
   return (
     <>
