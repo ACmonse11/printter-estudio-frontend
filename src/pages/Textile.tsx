@@ -33,7 +33,10 @@ const fadeInVariants = {
 };
 
 const Section = ({ children, id }: SectionProps) => {
-  const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.1 });
+   const { ref, inView } = useInView({
+      triggerOnce: false,
+      threshold: 0,
+    });
 
   return (
     <motion.div

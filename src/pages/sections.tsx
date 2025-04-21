@@ -142,7 +142,7 @@ const ServicesSection = () => {
             ? "fixed top-0 left-0 w-full bg-cover bg-center shadow-md z-50"
             : "bg-cover bg-center pt-20 pb-12 text-center"
         }`}
-        style={{ backgroundImage: `url(${Fondocor})` }} // Reemplaza 'yourImageUrl' con la URL de la imagen
+        style={{ backgroundImage: `url(${Fondocor})` }} 
       >
         <div
           className={`max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
