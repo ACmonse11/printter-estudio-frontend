@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
+import Fondocor from "../assets/img/corporative/pagecorporative.png";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
@@ -119,28 +121,68 @@ const ServicesSection = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const [isSticky, setIsSticky] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsSticky(window.scrollY > 100);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
     <>
       {/* Sección del logo y presentación */}
-      <section className="py-16 bg-black text-center">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="flex justify-center mb-8">
-            <img
-              src={logne}
-              alt="Printter Studios logo"
-              className="w-56 md:w-64 lg:w-[28rem] h-auto"
-              loading="lazy"
-            />
-          </div>
-          <h2 className="text-3xl font-bold text-white">
+      <a href="#Attendance">
+      <section
+        className={`transition-all duration-500 ease-in-out ${
+          isSticky
+            ? "fixed top-0 left-0 w-full bg-cover bg-center shadow-md z-50"
+            : "bg-cover bg-center pt-20 pb-12 text-center"
+        }`}
+        style={{ backgroundImage: `url(${Fondocor})` }} // Reemplaza 'yourImageUrl' con la URL de la imagen
+      >
+        <div
+          className={`max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
+            isSticky
+              ? "flex-row items-center justify-between py-2"
+              : "flex-col items-center"
+          }`}
+        >
+          {/* Logo alineado a la esquina izquierda */}
+          <img
+            src={logne}
+            alt="Printter Studios logo"
+            className={`transition-all duration-500 ease-in-out ${
+              isSticky
+                ? "w-32 md:w-40 lg:w-48 ml-0" // Logo completamente a la izquierda
+                : "w-56 md:w-64 lg:w-[25rem] mb-6"
+            }`}
+            loading="lazy"
+          />
+
+          {/* Texto alineado a la esquina derecha */}
+          <h2
+            className={`text-2xl font-bold text-white transition-all duration-500 ease-in-out ${
+              isSticky
+                ? "text-right ml-auto" // Texto completamente a la derecha
+                : "text-center"
+            }`}
+          >
             "Tu marca, tu esencia"
           </h2>
         </div>
       </section>
+      </a>
+
+      {/* Espacio para evitar que el contenido se superponga al logo */}
+      {isSticky && <div className="h-80"></div>}
 
       {/* Sección de Servicios */}
-      <section className="py-20 bg-white">
-        <p className="text-5xl font-bold text-black text-center mb-12">
+      <section id="Attendance" className="py-20 bg-white scroll-mt-20">
+        <p className="text-3xl font-bold text-black text-center mb-12">
           Nuestros Servicios
         </p>
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -234,7 +276,7 @@ const ServicesSection = () => {
       {/* Técnicas */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-5xl font-bold text-black mb-10">Técnicas</h2>
+          <h2 className="text-4xl font-bold text-black mb-10">Técnicas</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
             {techniques.map(({ name, icon }, index) => (
               <div
