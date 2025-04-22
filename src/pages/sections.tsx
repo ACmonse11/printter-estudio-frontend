@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
 import Fondocor from "../assets/img/corporative/pagecorporative.png";
+import valores from "../assets/img/logo/valores.svg";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
@@ -114,6 +115,21 @@ const sections = [
     img: vision,
     reverse: false,
   },
+  {
+    id: "valores",
+    title: "Nuestros Valores",
+    text: [
+      "Pasión",
+      "Trabajo en equipo",
+      "Diversidad e inclusión",
+      "Empatía",
+      "Integridad"
+    ],
+    img: valores,
+    reverse: true,
+  }
+  
+ 
 ];
 
 const ServicesSection = () => {
@@ -242,36 +258,47 @@ const ServicesSection = () => {
 
       {/* Sección Informativa */}
       <section id="nosotros" className="bg-white scroll-mt-20">
-        <div className="max-w-7xl mx-auto px-6">
-          {sections.map(({ id, title, text, img, reverse }, index) => (
-            <div
-              key={index}
-              id={id}
-              className={`flex flex-col lg:flex-row ${
-                reverse ? "lg:flex-row-reverse" : ""
-              } items-center justify-center my-16 shadow-lg rounded-lg`}
-            >
-              <div className="lg:w-1/2 text-center px-6 py-8">
-                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
-                  {title}
-                </h3>
-                <p className="text-gray-700 mb-4">{text}</p>
-              </div>
-              <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
-                <motion.img
-                  src={img}
-                  alt={title}
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                  initial={{ scale: 1 }}
-                  animate={{ scale: 1.05 }}
-                  transition={{ duration: 0.3 }}
-                />
-              </div>
-            </div>
-          ))}
+  <div className="max-w-7xl mx-auto px-6">
+    {sections.map(({ id, title, text, img, reverse }, index) => (
+      <div
+        key={index}
+        id={id}
+        className={`flex flex-col lg:flex-row ${
+          reverse ? "lg:flex-row-reverse" : ""
+        } items-center justify-center my-16 shadow-lg rounded-lg`}
+      >
+        <div className="lg:w-1/2 text-center px-6 py-8">
+          <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+            {title}
+          </h3>
+
+          {Array.isArray(text) ? (
+            <ul className="text-gray-700 mb-4 list-disc list-inside space-y-2 text-left inline-block">
+              {text.map((item, i) => (
+                <li key={i}>{item}</li>
+              ))}
+            </ul>
+          ) : (
+            <p className="text-gray-700 mb-4">{text}</p>
+          )}
         </div>
-      </section>
+
+        <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
+          <motion.img
+            src={img}
+            alt={title}
+            className="w-full h-full object-cover"
+            loading="lazy"
+            initial={{ scale: 1 }}
+            animate={{ scale: 1.05 }}
+            transition={{ duration: 0.3 }}
+          />
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
 
       {/* Técnicas */}
       <section className="py-20 bg-white">
