@@ -256,7 +256,7 @@ const ServicesSection = () => {
       </section>
 
       {/* Sección Informativa */}
-      <section id="nosotros" className="bg-white scroll-mt-20">
+      <section id="nosotros" className="bg-white scroll-mt-50">
         <div className="max-w-7xl mx-auto px-6">
           {sections.map(({ id, title, text, img, reverse }, index) => (
             <div
