@@ -4,22 +4,22 @@ import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
 import Fondocor from "../assets/img/corporative/pagecorporative.png";
-import valores from "../assets/img/logo/valores.svg";
+import valores from "../assets/img/sections/valores.svg";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/8.svg";
-import mision from "../assets/img/sections/71.svg";
-import vision from "../assets/img/sections/61.svg";
-import butsocial from "../assets/img/sections/7.svg";
-import butcorp from "../assets/img/sections/5.svg";
-import buttex from "../assets/img/sections/6.svg";
+import nosotros from "../assets/img/sections/Quienes-Somos.svg";
+import mision from "../assets/img/sections/Misión.svg";
+import vision from "../assets/img/sections/Visión.svg";
+import butsocial from "../assets/img/sections/Boton-Social.svg";
+import butcorp from "../assets/img/sections/Boton-Coporativo.svg";
+import buttex from "../assets/img/sections/Boton-Textil.svg";
 
-import sublimacion from "../assets/img/logo/44.svg";
-import Laser from "../assets/img/logo/46.svg";
-import Corte from "../assets/img/logo/47.svg";
-import Resina from "../assets/img/logo/45.svg";
+import sublimacion from "../assets/img/icons/Sublimación.svg";
+import Laser from "../assets/img/icons/Grabado-Láser.svg";
+import Corte from "../assets/img/icons/Corte-CO2-CNC.svg";
+import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
 const techniques = [
