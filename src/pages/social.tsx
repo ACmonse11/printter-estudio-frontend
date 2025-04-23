@@ -4,7 +4,7 @@ import { useInView } from "react-intersection-observer";
 import portadasocial from "../assets/img/social/pagesocial.png";
 
 import stick from "../assets/img/social/kitssocial.svg";
-import cardpre from "../assets/img/social/cajaspersonalizadas.svg";
+import cardpre from "../assets/img/social/gorras.svg";
 import playeras from "../assets/img/social/playeras.svg";
 import adornos from "../assets/img/social/articulosbodas.svg";
 import termos from "../assets/img/social/termos.svg";
