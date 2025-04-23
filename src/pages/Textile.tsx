@@ -207,6 +207,16 @@ const Textile = () => {
           </div>
         </div>
       </Section>
+      <div className="flex justify-center my-1 px-4">
+  <a
+      href="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
+  >
+    Consultar catálogo
+  </a>
+</div>
 
       <Suspense fallback={<div>Loading Different...</div>}>
         <Different />
