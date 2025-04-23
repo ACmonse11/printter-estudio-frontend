@@ -2,14 +2,14 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import portadacor from "../assets/img/corporative/pagecorporative.png";
-import kits from "../assets/img/corporative/17.svg";
-import reconocimiento from "../assets/img/corporative/18.svg";
-import agendas from "../assets/img/corporative/19.svg";
-import articulos from "../assets/img/corporative/20.svg";
-import cajas from "../assets/img/corporative/21.svg";
-import signs from "../assets/img/corporative/22.svg";
-import regalos from "../assets/img/corporative/23.svg";
-import papeleria from "../assets/img/corporative/24.svg";
+import kits from "../assets/img/corporative/kits.svg";
+import reconocimiento from "../assets/img/corporative/reconocimientos.svg";
+import agendas from "../assets/img/corporative/agendas.svg";
+import articulos from "../assets/img/corporative/articulospromocionales.svg";
+import cajas from "../assets/img/corporative/cajasPersonalizadas.svg";
+import signs from "../assets/img/corporative/señales.svg";
+import regalos from "../assets/img/corporative/regalospersonalizados.svg";
+import papeleria from "../assets/img/corporative/papeleriacorporativos.svg";
 
 import React, { Suspense } from "react";
 
