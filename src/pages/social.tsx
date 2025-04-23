@@ -162,7 +162,7 @@ const Social = () => {
             </motion.p>
             <a href="#services">
               <motion.button
-                className="bg-transparent text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-bold text-lg border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
+                className="bg-transparent text-white px-5 py-2 sm:px-6 sm:py-3 rounded-lg font-bold text-base border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={handleClick}
