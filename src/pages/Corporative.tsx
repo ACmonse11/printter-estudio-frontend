@@ -215,7 +215,7 @@ const Corporative = () => {
     rel="noopener noreferrer"
     className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#232323] transition duration-300 text-center"
   >
-    Ver Catálogo
+    Consultar catálogo
   </a>
 </div>
 

@@ -240,7 +240,7 @@ const Social = () => {
     rel="noopener noreferrer"
     className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#CCBAB1] transition duration-300 text-center"
   >
-    Ver Catálogo
+    Consultar catálogo
   </a>
 </div>
 
