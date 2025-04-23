@@ -4,22 +4,22 @@ import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
 import Fondocor from "../assets/img/corporative/pagecorporative.png";
-import valores from "../assets/img/logo/valores.svg";
+import valores from "../assets/img/sections/valores.svg";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/8.svg";
-import mision from "../assets/img/sections/71.svg";
-import vision from "../assets/img/sections/61.svg";
-import butsocial from "../assets/img/sections/7.svg";
-import butcorp from "../assets/img/sections/5.svg";
-import buttex from "../assets/img/sections/6.svg";
+import nosotros from "../assets/img/sections/Quienes-Somos.svg";
+import mision from "../assets/img/sections/Misión.svg";
+import vision from "../assets/img/sections/Visión.svg";
+import butsocial from "../assets/img/sections/Boton-Social.svg";
+import butcorp from "../assets/img/sections/Boton-Coporativo.svg";
+import buttex from "../assets/img/sections/Boton-Textil.svg";
 
-import sublimacion from "../assets/img/logo/44.svg";
-import Laser from "../assets/img/logo/46.svg";
-import Corte from "../assets/img/logo/47.svg";
-import Resina from "../assets/img/logo/45.svg";
+import sublimacion from "../assets/img/icons/Sublimación.svg";
+import Laser from "../assets/img/icons/Grabado-Láser.svg";
+import Corte from "../assets/img/icons/Corte-CO2-CNC.svg";
+import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
 const techniques = [
@@ -123,13 +123,11 @@ const sections = [
       "Trabajo en equipo",
       "Diversidad e inclusión",
       "Empatía",
-      "Integridad"
+      "Integridad",
     ],
     img: valores,
     reverse: true,
-  }
-  
- 
+  },
 ];
 
 const ServicesSection = () => {
@@ -151,14 +149,14 @@ const ServicesSection = () => {
   return (
     <>
       {/* Sección del logo y presentación */}
-      <a href="#Attendance">
+
       <section
         className={`transition-all duration-500 ease-in-out ${
           isSticky
             ? "fixed top-0 left-0 w-full bg-cover bg-center shadow-md z-50"
             : "bg-cover bg-center pt-20 pb-12 text-center"
         }`}
-        style={{ backgroundImage: `url(${Fondocor})` }} 
+        style={{ backgroundImage: `url(${Fondocor})` }}
       >
         <div
           className={`max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
@@ -168,16 +166,18 @@ const ServicesSection = () => {
           }`}
         >
           {/* Logo alineado a la esquina izquierda */}
-          <img
-            src={logne}
-            alt="Printter Studios logo"
-            className={`transition-all duration-500 ease-in-out ${
-              isSticky
-                ? "w-32 md:w-40 lg:w-48 ml-0" // Logo completamente a la izquierda
-                : "w-56 md:w-64 lg:w-[25rem] mb-6"
-            }`}
-            loading="lazy"
-          />
+          <a href="#Attendance" className="scroll-mt-50">
+            <img
+              src={logne}
+              alt="Printter Studios logo"
+              className={`transition-all duration-500 ease-in-out ${
+                isSticky
+                  ? "w-32 md:w-40 lg:w-48 ml-0" // Logo completamente a la izquierda
+                  : "w-56 md:w-64 lg:w-[25rem] mb-6"
+              }`}
+              loading="lazy"
+            />
+          </a>
 
           {/* Texto alineado a la esquina derecha */}
           <h2
@@ -191,13 +191,12 @@ const ServicesSection = () => {
           </h2>
         </div>
       </section>
-      </a>
 
       {/* Espacio para evitar que el contenido se superponga al logo */}
       {isSticky && <div className="h-80"></div>}
 
       {/* Sección de Servicios */}
-      <section id="Attendance" className="py-20 bg-white scroll-mt-20">
+      <section id="Attendance" className="py-20 bg-white scroll-mt-40">
         <p className="text-3xl font-bold text-black text-center mb-12">
           Nuestros Servicios
         </p>
@@ -257,48 +256,47 @@ const ServicesSection = () => {
       </section>
 
       {/* Sección Informativa */}
-      <section id="nosotros" className="bg-white scroll-mt-20">
-  <div className="max-w-7xl mx-auto px-6">
-    {sections.map(({ id, title, text, img, reverse }, index) => (
-      <div
-        key={index}
-        id={id}
-        className={`flex flex-col lg:flex-row ${
-          reverse ? "lg:flex-row-reverse" : ""
-        } items-center justify-center my-16 shadow-lg rounded-lg`}
-      >
-        <div className="lg:w-1/2 text-center px-6 py-8">
-          <h3 className="text-3xl font-semibold text-gray-900 mb-4">
-            {title}
-          </h3>
+      <section id="nosotros" className="bg-white scroll-mt-50">
+        <div className="max-w-7xl mx-auto px-6">
+          {sections.map(({ id, title, text, img, reverse }, index) => (
+            <div
+              key={index}
+              id={id}
+              className={`flex flex-col lg:flex-row ${
+                reverse ? "lg:flex-row-reverse" : ""
+              } items-center justify-center my-16 shadow-lg rounded-lg`}
+            >
+              <div className="lg:w-1/2 text-center px-6 py-8">
+                <h3 className="text-3xl font-semibold text-gray-900 mb-4">
+                  {title}
+                </h3>
 
-          {Array.isArray(text) ? (
-            <ul className="text-gray-700 mb-4 list-disc list-inside space-y-2 text-left inline-block">
-              {text.map((item, i) => (
-                <li key={i}>{item}</li>
-              ))}
-            </ul>
-          ) : (
-            <p className="text-gray-700 mb-4">{text}</p>
-          )}
+                {Array.isArray(text) ? (
+                  <ul className="text-gray-700 mb-4 list-disc list-inside space-y-2 text-left inline-block">
+                    {text.map((item, i) => (
+                      <li key={i}>{item}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="text-gray-700 mb-4">{text}</p>
+                )}
+              </div>
+
+              <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
+                <motion.img
+                  src={img}
+                  alt={title}
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                  initial={{ scale: 1 }}
+                  animate={{ scale: 1.05 }}
+                  transition={{ duration: 0.3 }}
+                />
+              </div>
+            </div>
+          ))}
         </div>
-
-        <div className="lg:w-1/2 overflow-hidden rounded-lg shadow-lg">
-          <motion.img
-            src={img}
-            alt={title}
-            className="w-full h-full object-cover"
-            loading="lazy"
-            initial={{ scale: 1 }}
-            animate={{ scale: 1.05 }}
-            transition={{ duration: 0.3 }}
-          />
-        </div>
-      </div>
-    ))}
-  </div>
-</section>
-
+      </section>
 
       {/* Técnicas */}
       <section className="py-20 bg-white">
