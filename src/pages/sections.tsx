@@ -3,18 +3,18 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
-import Fondocor from "../assets/img/corporative/pagecorporative.png";
-import valores from "../assets/img/sections/valores.svg";
+import Fondocor from "../assets/img/sections/Portada-Sections.png";
+import valores from "../assets/img/sections/Valores.png";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/Quienes-Somos.svg";
-import mision from "../assets/img/sections/Misión.svg";
-import vision from "../assets/img/sections/Visión.svg";
-import butsocial from "../assets/img/sections/Boton-Social.svg";
-import butcorp from "../assets/img/sections/Boton-Coporativo.svg";
-import buttex from "../assets/img/sections/Boton-Textil.svg";
+import nosotros from "../assets/img/sections/Quienes-Somos.png";
+import mision from "../assets/img/sections/Misión.png"; 
+import vision from "../assets/img/sections/Visión.png";
+import butsocial from "../assets/img/sections/Boton-Social.png";  
+import butcorp from "../assets/img/sections/Boton-Coporativo.png";
+import buttex from "../assets/img/sections/Boton-Textil.png";
 
 import sublimacion from "../assets/img/icons/Sublimación.svg";
 import Laser from "../assets/img/icons/Grabado-Láser.svg";
