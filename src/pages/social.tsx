@@ -1,20 +1,20 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import portadasocial from "../assets/img/social/Portada-Social.png";
+import portadasocial from "../assets/img/social/Portada-Social.webp";
 
-import stick from "../assets/img/social/Kit-Social.png";
-import cardpre from "../assets/img/social/Gorras.png";
-import playeras from "../assets/img/social/Playeras.png";
-import adornos from "../assets/img/social/Articulos-Bodas.png";
-import termos from "../assets/img/social/Termos.png";
-import tags from "../assets/img/social/Tags.png";
-import agendas from "../assets/img/social/Agendas.png";
-import boxes from "../assets/img/social/Cajas-Perso.png";
-import welcome from "../assets/img/social/Welcome-Bag.png";
-import otros from "../assets/img/social/Otros.png";
-import stickers from "../assets/img/social/Stickers.png";
-import papeleria from "../assets/img/social/Papeleria-Social.png";
+import stick from "../assets/img/social/Kit-Social.webp";
+import cardpre from "../assets/img/social/Gorras.webp";
+import playeras from "../assets/img/social/Playeras.webp";
+import adornos from "../assets/img/social/Articulos-Bodas.webp";
+import termos from "../assets/img/social/Termos.webp";
+import tags from "../assets/img/social/Tags.webp";
+import agendas from "../assets/img/social/Agendas.webp";
+import boxes from "../assets/img/social/Cajas-Perso.webp";
+import welcome from "../assets/img/social/Welcome-Bag.webp";
+import otros from "../assets/img/social/Otros.webp";
+import stickers from "../assets/img/social/stickers.webp";
+import papeleria from "../assets/img/social/Papeleria-Social.webp";
 
 import React, { Suspense } from "react";
 import Navbar from "../components/Navbar";

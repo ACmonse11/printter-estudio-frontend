@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import portadacor from "../assets/img/corporative/Portada-Corp.png";
-import kits from "../assets/img/corporative/Kits.png";
-import reconocimiento from "../assets/img/corporative/Reconocimiento.png";
-import agendas from "../assets/img/corporative/Agendas.png";
-import articulos from "../assets/img/corporative/Articulos-Promo.png";
-import cajas from "../assets/img/corporative/Caja-Perso.png";
-import signs from "../assets/img/corporative/Señales.png";
-import regalos from "../assets/img/corporative/Regalos-Personalizados.png";
-import papeleria from "../assets/img/corporative/Papeleria-Corporativa.png";
+import portadacor from "../assets/img/corporative/Portada-Corp.webp";
+import kits from "../assets/img/corporative/Kits.webp";
+import reconocimiento from "../assets/img/corporative/Reconocimiento.webp";
+import agendas from "../assets/img/corporative/Agendas.webp";
+import articulos from "../assets/img/corporative/Articulos-Promo.webp";
+import cajas from "../assets/img/corporative/Caja-Perso.webp";
+import signs from "../assets/img/corporative/Señales.webp";
+import regalos from "../assets/img/corporative/Regalos-Personalizados.webp";
+import papeleria from "../assets/img/corporative/Papeleria-Corporativa.webp";
 
 import React, { Suspense } from "react";
 
