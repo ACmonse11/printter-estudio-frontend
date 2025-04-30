@@ -23,53 +23,14 @@ import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
 const techniques = [
-  {
-    name: "Sublimación",
-    icon: (
-      <img
-        src={sublimacion}
-        alt="Sublimación"
-        className="w-16 h-16 object-contain"
-      />
-    ),
-  },
+  { name: "Sublimación", icon: ( <img src={sublimacion} alt="Sublimación" className="w-16 h-16 object-contain"  /> ),},
   { name: "Estampado", icon: <FaStamp className="text-3xl text-black" /> },
   { name: "Serigrafía", icon: <FaTshirt className="text-3xl text-black" /> },
   { name: "Bordado", icon: <FaBorderStyle className="text-3xl text-black" /> },
-  {
-    name: "Grabado Láser",
-    icon: (
-      <img
-        src={Laser}
-        alt="Grabado Láser"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
-  {
-    name: "Corte CO2 y CNC",
-    icon: (
-      <img
-        src={Corte}
-        alt="Corte CO2 y CNC"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
-  {
-    name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-3xl text-black" />,
-  },
-  {
-    name: "Resina Epóxica",
-    icon: (
-      <img
-        src={Resina}
-        alt="Resina Epóxica"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
+  { name: "Grabado Láser", icon: ( <img src={Laser}  alt="Grabado Láser" className="w-20 h-20 object-contain" /> ), },
+  { name: "Corte CO2 y CNC", icon: ( <img  src={Corte}  alt="Corte CO2 y CNC" className="w-20 h-20 object-contain" /> ),},
+  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-3xl text-black" />,},
+  { name: "Resina Epóxica", icon: (  <img src={Resina} alt="Resina Epóxica" className="w-20 h-20 object-contain" /> ), },
 ];
 
 const services = [
