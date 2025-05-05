@@ -10,7 +10,7 @@ import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
 import nosotros from "../assets/img/sections/Quienes-Somos.webp";
-import mision from "../assets/img/sections/Misión.webp"; 
+import mision from "../assets/img/sections/Misión.webp";
 import vision from "../assets/img/sections/Visión.webp";
 import butsocial from "../assets/img/sections/Boton-Social.webp";
 import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
@@ -23,14 +23,53 @@ import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
 const techniques = [
-  { name: "Sublimación", icon: ( <img src={sublimacion} alt="Sublimación" className="w-16 h-16 object-contain"  /> ),},
+  {
+    name: "Sublimación",
+    icon: (
+      <img
+        src={sublimacion}
+        alt="Sublimación"
+        className="w-16 h-16 object-contain"
+      />
+    ),
+  },
   { name: "Estampado", icon: <FaStamp className="text-3xl text-black" /> },
   { name: "Serigrafía", icon: <FaTshirt className="text-3xl text-black" /> },
   { name: "Bordado", icon: <FaBorderStyle className="text-3xl text-black" /> },
-  { name: "Grabado Láser", icon: ( <img src={Laser}  alt="Grabado Láser" className="w-20 h-20 object-contain" /> ), },
-  { name: "Corte CO2 y CNC", icon: ( <img  src={Corte}  alt="Corte CO2 y CNC" className="w-20 h-20 object-contain" /> ),},
-  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-3xl text-black" />,},
-  { name: "Resina Epóxica", icon: (  <img src={Resina} alt="Resina Epóxica" className="w-20 h-20 object-contain" /> ), },
+  {
+    name: "Grabado Láser",
+    icon: (
+      <img
+        src={Laser}
+        alt="Grabado Láser"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name: "Corte CO2 y CNC",
+    icon: (
+      <img
+        src={Corte}
+        alt="Corte CO2 y CNC"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name: "Papelería Social & Corporativa",
+    icon: <FaBook className="text-3xl text-black" />,
+  },
+  {
+    name: "Resina Epóxica",
+    icon: (
+      <img
+        src={Resina}
+        alt="Resina Epóxica"
+        className="w-20 h-20 object-contain"
+      />
+    ),
+  },
 ];
 
 const services = [
@@ -91,6 +130,12 @@ const sections = [
   },
 ];
 
+const buttonColors: Record<string, string> = {
+  Corporativo: "#000000",
+  Textil: "#5b4e4f",
+  Social: "#ccbab1",
+};
+
 const ServicesSection = () => {
   const handleLinkClick = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -133,7 +178,7 @@ const ServicesSection = () => {
               alt="Printter Studios logo"
               className={`transition-all duration-500 ease-in-out ${
                 isSticky
-                  ? "w-32 md:w-40 lg:w-48 ml-0" // Logo completamente a la izquierda
+                  ? "w-32 md:w-40 lg:w-48 ml-0"
                   : "w-56 md:w-64 lg:w-[25rem] mb-6"
               }`}
               loading="lazy"
@@ -143,9 +188,7 @@ const ServicesSection = () => {
           {/* Texto alineado a la esquina derecha */}
           <h2
             className={`text-2xl font-bold text-white transition-all duration-500 ease-in-out ${
-              isSticky
-                ? "text-right ml-auto" // Texto completamente a la derecha
-                : "text-center"
+              isSticky ? "text-right ml-auto" : "text-center"
             }`}
           >
             "Tu marca, tu esencia"
@@ -179,7 +222,6 @@ const ServicesSection = () => {
                 whileHover={{ scale: 1.05 }}
                 className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
               >
-
                 <Link to={link} onClick={handleLinkClick} className="block">
                   <h3 className="text-3xl font-semibold text-black mb-4">
                     {title}
@@ -193,9 +235,13 @@ const ServicesSection = () => {
                     className="block lg:hidden w-full h-40 object-cover rounded-md mt-4"
                     loading="lazy"
                   />
+
                   {/* Botones ver más */}
-                  <button className="block lg:hidden w-full h-10 object-cover rounded-md mt-4 bg-black text-white font-bold">
-                    Ver mas
+                  <button
+                    className="block lg:hidden mt-4 w-full px-6 py-2 rounded-md text-white font-semibold transition-all objecto-cover"
+                    style={{ backgroundColor: buttonColors[title] }}
+                  >
+                    Ver más
                   </button>
 
                   {/* Imagen animada visible solo en desktop */}
