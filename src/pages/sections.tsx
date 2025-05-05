@@ -12,7 +12,7 @@ import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 import nosotros from "../assets/img/sections/Quienes-Somos.webp";
 import mision from "../assets/img/sections/Misión.webp"; 
 import vision from "../assets/img/sections/Visión.webp";
-import butsocial from "../assets/img/sections/Boton-Social.webp";  
+import butsocial from "../assets/img/sections/Boton-Social.webp";
 import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
 import buttex from "../assets/img/sections/Boton-Textil.webp";
 
@@ -37,19 +37,19 @@ const services = [
   {
     title: "Corporativo",
     text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
-    link: "/corporative",
+    link: "/Corporativo",
     img: butcorp,
   },
   {
     title: "Textil",
     text: "Productos de diferentes tejidos y destinados para diferentes usos.",
-    link: "/Textile",
+    link: "/Textil",
     img: buttex,
   },
   {
     title: "Social",
     text: "Productos ideales para hacer de tu regalo algo inolvidable.",
-    link: "/social",
+    link: "/Social",
     img: butsocial,
   },
 ];
@@ -179,6 +179,7 @@ const ServicesSection = () => {
                 whileHover={{ scale: 1.05 }}
                 className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
               >
+
                 <Link to={link} onClick={handleLinkClick} className="block">
                   <h3 className="text-3xl font-semibold text-black mb-4">
                     {title}
@@ -192,6 +193,10 @@ const ServicesSection = () => {
                     className="block lg:hidden w-full h-40 object-cover rounded-md mt-4"
                     loading="lazy"
                   />
+                  {/* Botones ver más */}
+                  <button className="block lg:hidden w-full h-10 object-cover rounded-md mt-4 bg-black text-white font-bold">
+                    Ver mas
+                  </button>
 
                   {/* Imagen animada visible solo en desktop */}
                   <motion.div

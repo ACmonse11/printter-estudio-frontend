@@ -1,16 +1,15 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import portadacor from "../assets/img/corporative/Portada-Corp.webp";
-import kits from "../assets/img/corporative/Kits.webp";
-import reconocimiento from "../assets/img/corporative/Reconocimiento.webp";
-import agendas from "../assets/img/corporative/Agendas.webp";
-import articulos from "../assets/img/corporative/Articulos-Promo.webp";
-import cajas from "../assets/img/corporative/Caja-Perso.webp";
-import signs from "../assets/img/corporative/Señales.webp";
-import regalos from "../assets/img/corporative/Regalos-Personalizados.webp";
-import papeleria from "../assets/img/corporative/Papeleria-Corporativa.webp";
-
+import portadatextil from "../assets/img/textil/Portada-Textil.webp";
+import corpotivo from "../assets/img/textil/Uniforme-Corp.webp";
+import deportivos from "../assets/img/textil/Uniforme-Depo.webp";
+import escolares from "../assets/img/textil/Uniforme-Esco.webp";
+import toallas from "../assets/img/textil/Toallas.webp";
+import playeras from "../assets/img/textil/Playeras-Camp.webp";
+import lonas from "../assets/img/textil/Lonas.webp";
+import bolsas from "../assets/img/textil/Bolsa-Mant.webp";
+import ecologicas from "../assets/img/textil/Bolsas-Ecol.webp";
 import React, { Suspense } from "react";
 
 import Navbar from "../components/Navbar";
@@ -34,11 +33,10 @@ const fadeInVariants = {
 };
 
 const Section = ({ children, id }: SectionProps) => {
-  const { ref, inView } = useInView({
-    triggerOnce: false,
-    threshold: 0,
-  });
-  
+   const { ref, inView } = useInView({
+      triggerOnce: false,
+      threshold: 0,
+    });
 
   return (
     <motion.div
@@ -56,48 +54,48 @@ const Section = ({ children, id }: SectionProps) => {
 
 const services = [
   {
-    title: "Kits",
-    desc: "Armamos tus kits para que te enfoques en lo que realmente importa.",
-    img: kits,
+    title: "Uniformes corporativos",
+    desc: "Empresariales, casuales, industriales, medicos, chef.",
+    img: corpotivo,
   },
   {
-    title: "Reconocimientos",
-    desc: "Herramientas que valoran a las personas y potencian su compromiso y rendimiento.",
-    img: reconocimiento,
+    title: "Uniformes deportivos",
+    desc: "Dry fit, full print.",
+    img: deportivos,
   },
   {
-    title: "Agendas",
-    desc: "Desde un regalo de bienvenida hasta para tus eventos mas importantes.",
-    img: agendas,
+    title: "Uniformes escolares",
+    desc: "Playeras, chamarras, hoodies.",
+    img: escolares,
   },
   {
-    title: "Artículos Promocionales",
-    desc: "Ofrecemos una selección de artículos que fortalezcan la identidad de las marcas.",
-    img: articulos,
+    title: "Toallas de microfibra",
+    desc: "Hoteles, eventos deportivos, gimnasios, ecoturismo, spa, escuelas de natación, retiros, conciertos.",
+    img: toallas,
   },
   {
-    title: "Papelería Corporativa",
-    desc: "Papelería con diseño corporativo que proyecta profesionalismo y refuerza la imagen de tu empresa.",
-    img: papeleria,
+    title: "Playeras de campaña",
+    desc: "Playeras de campaña politica o social.",
+    img: playeras,
   },
   {
-    title: "Regalos Corporativos",
-    desc: "Personalizamos cada detalle con la identidad de tu empresa.",
-    img: regalos,
+    title: "Lonas",
+    desc: "Impresión Offset en gran formato.",
+    img: lonas,
   },
   {
-    title: "Cajas Personalizadas",
-    desc: "Diseñamos cajas y empaques que protegen tus envíos y reflejan la esencia de tu marca.",
-    img: cajas,
+    title: "Bolsas de manta",
+    desc: "Tote bags.",
+    img: bolsas,
   },
   {
-    title: "Señalética",
-    desc: "Ofrecemos servicio de impresión de señalización y decoración para empresas y comercios.",
-    img: signs,
+    title: "Bolsas ecologicas",
+    desc: "Para publicidad.",
+    img: ecologicas,
   },
 ];
 
-const Corporative = () => {
+const Textil = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [showMore, setShowMore] = useState(false);
 
@@ -108,32 +106,33 @@ const Corporative = () => {
   return (
     <>
       <Navbar />
+
       <div
         className="min-h-[60vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
         style={{
-          backgroundImage: `url(${portadacor})`,
+          backgroundImage: `url(${portadatextil})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
-        <div className="container mx-auto px-6 py-12 flex flex-col items-center text-white relative z-10">
+        <div className="container mx-auto px-6 py-20 flex flex-col items-center text-white relative z-10">
           <div className="text-center">
             <motion.h1
-              className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 drop-shadow-lg"
+              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 drop-shadow-lg"
               initial={{ opacity: 0, y: -50 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              Promocionales Corporativos
+              Productos Textiles
             </motion.h1>
             <motion.p
-              className="text-sm sm:text-base md:text-lg text-center mb-6"
+              className="text-base sm:text-lg md:text-xl text-center mb-8"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 1 }}
             >
-              Descubre cómo un detalle puede mejorar la relación y experiencia
-              con tus clientes, proveedores e invitados.
+              Los textiles son esenciales para el uso y el público al que se
+              destinan.
             </motion.p>
             <a href="#services">
               <motion.button
@@ -153,7 +152,7 @@ const Corporative = () => {
         <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
           <div
             id="services"
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center scroll-mt-50"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center scroll-mt-50"
           >
             {services.map((service, index) => (
               <motion.div
@@ -210,10 +209,10 @@ const Corporative = () => {
       </Section>
       <div className="flex justify-center my-1 px-4">
   <a
-    href="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
+      href="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
     target="_blank"
     rel="noopener noreferrer"
-    className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#232323] transition duration-300 text-center"
+    className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#3c3332] transition duration-300 text-center"
   >
     Consultar catálogo
   </a>
@@ -224,7 +223,7 @@ const Corporative = () => {
       </Suspense>
 
       <Suspense fallback={<div>Loading FormContac...</div>}>
-        <FormContac type="corporative" />
+        <FormContac type="Textile" />
       </Suspense>
 
       <Footer />
@@ -232,4 +231,4 @@ const Corporative = () => {
   );
 };
 
-export default Corporative;
+export default Textil;

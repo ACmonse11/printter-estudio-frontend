@@ -27,7 +27,7 @@ const WhatsappButton: React.FC = () => {
           href={whatsappLink}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-blue-500 hover:underline"
+          className="text-blue-500 hover:underline font-semibold"
           aria-label="Chatea con nosotros por WhatsApp"
         >
           ¿Necesitas ayuda? <br /> Chatea con nosotros

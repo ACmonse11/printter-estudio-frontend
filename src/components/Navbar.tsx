@@ -5,9 +5,9 @@ const Navbar = () => {
   const location = useLocation();
 
   const navbarColors: Record<string, string> = {
-    "/social": "bg-[#ccbab1]",
-    "/corporative": "bg-[#000000]",
-    "/Textile": "bg-[#5b4e4f]",
+    "/Social": "bg-[#ccbab1]",
+    "/Corporativo": "bg-[#000000]",
+    "/Textil": "bg-[#5b4e4f]",
   };
 
   const navbarClass = navbarColors[location.pathname] || "bg-black bg-opacity-90";
