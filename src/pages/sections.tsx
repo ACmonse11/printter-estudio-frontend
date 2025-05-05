@@ -37,19 +37,19 @@ const services = [
   {
     title: "Corporativo",
     text: "Articulos corporativo como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
-    link: "/corporative",
+    link: "/Corporativo",
     img: butcorp,
   },
   {
     title: "Textil",
     text: "Articulos corporativos textiles entre otros tejidos y destinados para diferentes usos.",
-    link: "/Textile",
+    link: "/Textil",
     img: buttex,
   },
   {
     title: "Social",
     text: "Souvenirs y obsequios distintivos, ideales para convertir cada detalle en un recuerdo inolvidable.",
-    link: "/social",
+    link: "/Social",
     img: butsocial,
   },
 ];

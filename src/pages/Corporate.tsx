@@ -97,7 +97,7 @@ const services = [
   },
 ];
 
-const Corporativo = () => {
+const Corporate = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [showMore, setShowMore] = useState(false);
 
@@ -232,4 +232,4 @@ const Corporativo = () => {
   );
 };
 
-export default Corporativo;
+export default Corporate;
