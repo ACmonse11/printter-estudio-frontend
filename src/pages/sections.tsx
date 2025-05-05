@@ -3,18 +3,18 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/whitelogo.png";
 import Footer from "../components/Footer";
-import Fondocor from "../assets/img/sections/Portada-Sections.png";
-import valores from "../assets/img/sections/Valores.png";
+import Fondocor from "../assets/img/sections/Portada-Sections.webp";
+import valores from "../assets/img/sections/Valores.webp";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/Quienes-Somos.png";
-import mision from "../assets/img/sections/Misión.png"; 
-import vision from "../assets/img/sections/Visión.png";
-import butsocial from "../assets/img/sections/Boton-Social.png";  
-import butcorp from "../assets/img/sections/Boton-Coporativo.png";
-import buttex from "../assets/img/sections/Boton-Textil.png";
+import nosotros from "../assets/img/sections/Quienes-Somos.webp";
+import mision from "../assets/img/sections/Misión.webp"; 
+import vision from "../assets/img/sections/Visión.webp";
+import butsocial from "../assets/img/sections/Boton-Social.webp";  
+import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
+import buttex from "../assets/img/sections/Boton-Textil.webp";
 
 import sublimacion from "../assets/img/icons/Sublimación.svg";
 import Laser from "../assets/img/icons/Grabado-Láser.svg";
@@ -23,53 +23,14 @@ import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
 const techniques = [
-  {
-    name: "Sublimación",
-    icon: (
-      <img
-        src={sublimacion}
-        alt="Sublimación"
-        className="w-16 h-16 object-contain"
-      />
-    ),
-  },
+  { name: "Sublimación", icon: ( <img src={sublimacion} alt="Sublimación" className="w-16 h-16 object-contain"  /> ),},
   { name: "Estampado", icon: <FaStamp className="text-3xl text-black" /> },
   { name: "Serigrafía", icon: <FaTshirt className="text-3xl text-black" /> },
   { name: "Bordado", icon: <FaBorderStyle className="text-3xl text-black" /> },
-  {
-    name: "Grabado Láser",
-    icon: (
-      <img
-        src={Laser}
-        alt="Grabado Láser"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
-  {
-    name: "Corte CO2 y CNC",
-    icon: (
-      <img
-        src={Corte}
-        alt="Corte CO2 y CNC"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
-  {
-    name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-3xl text-black" />,
-  },
-  {
-    name: "Resina Epóxica",
-    icon: (
-      <img
-        src={Resina}
-        alt="Resina Epóxica"
-        className="w-20 h-20 object-contain"
-      />
-    ),
-  },
+  { name: "Grabado Láser", icon: ( <img src={Laser}  alt="Grabado Láser" className="w-20 h-20 object-contain" /> ), },
+  { name: "Corte CO2 y CNC", icon: ( <img  src={Corte}  alt="Corte CO2 y CNC" className="w-20 h-20 object-contain" /> ),},
+  { name: "Papelería Social & Corporativa", icon: <FaBook className="text-3xl text-black" />,},
+  { name: "Resina Epóxica", icon: (  <img src={Resina} alt="Resina Epóxica" className="w-20 h-20 object-contain" /> ), },
 ];
 
 const services = [

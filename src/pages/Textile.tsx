@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import portadatextil from "../assets/img/textil/Portada-Textil.png";
-import corpotivo from "../assets/img/textil/Uniforme-Corp.png";
-import deportivos from "../assets/img/textil/Uniforme-Depo.png";
-import escolares from "../assets/img/textil/Uniforme-Esco.png";
-import toallas from "../assets/img/textil/Toallas.png";
-import playeras from "../assets/img/textil/Playeras-Camp.png";
-import lonas from "../assets/img/textil/Lonas.png";
-import bolsas from "../assets/img/textil/Bolsa-Mant.png";
-import ecologicas from "../assets/img/textil/Bolsas-Ecol.png";
+import portadatextil from "../assets/img/textil/Portada-Textil.webp";
+import corpotivo from "../assets/img/textil/Uniforme-Corp.webp";
+import deportivos from "../assets/img/textil/Uniforme-Depo.webp";
+import escolares from "../assets/img/textil/Uniforme-Esco.webp";
+import toallas from "../assets/img/textil/Toallas.webp";
+import playeras from "../assets/img/textil/Playeras-Camp.webp";
+import lonas from "../assets/img/textil/Lonas.webp";
+import bolsas from "../assets/img/textil/Bolsa-Mant.webp";
+import ecologicas from "../assets/img/textil/Bolsas-Ecol.webp";
 import React, { Suspense } from "react";
 
 import Navbar from "../components/Navbar";
