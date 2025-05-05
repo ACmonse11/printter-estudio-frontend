@@ -36,20 +36,20 @@ const techniques = [
 const services = [
   {
     title: "Corporativo",
-    text: "Productos como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
-    link: "/Corporativo",
+    text: "Articulos corporativo como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
+    link: "/corporative",
     img: butcorp,
   },
   {
     title: "Textil",
-    text: "Productos de diferentes tejidos y destinados para diferentes usos.",
-    link: "/Textil",
+    text: "Articulos corporativos textiles entre otros tejidos y destinados para diferentes usos.",
+    link: "/Textile",
     img: buttex,
   },
   {
     title: "Social",
-    text: "Productos ideales para hacer de tu regalo algo inolvidable.",
-    link: "/Social",
+    text: "Souvenirs y obsequios distintivos, ideales para convertir cada detalle en un recuerdo inolvidable.",
+    link: "/social",
     img: butsocial,
   },
 ];
