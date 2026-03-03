@@ -6,7 +6,7 @@ import {
   FaMapMarkerAlt,
   FaTiktok,
 } from "react-icons/fa";
-import Logoblan from "../assets/img/logo/whitelogo.png";
+import Logoblan from "../assets/img/logo/LOGO NUEVO PRINTTER SIN FONDO.png";
 import { HashLink } from "react-router-hash-link";
 
 const Footer = () => {
@@ -149,7 +149,7 @@ const Footer = () => {
         </div>
 
         {/* Línea divisoria */}
-        <div className="border-t border-gray-500 my-8 opacity-50"></div>
+        <div className="h-2 bg-gradient-to-r from-[#00aeef] via-[#ec008c] to-[#fff200] my-8 rounded-full"></div>
 
         {/* Sección de redes sociales */}
         <div className="flex justify-center space-x-6">

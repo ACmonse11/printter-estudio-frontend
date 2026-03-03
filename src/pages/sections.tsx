@@ -1,17 +1,16 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import logne from "../assets/img/logo/whitelogo.png";
+import logne from "../assets/img/logo/LOGO NUEVO PRINTTER SIN FONDO.png";
 import Footer from "../components/Footer";
-import Fondocor from "../assets/img/sections/Portada-Sections.webp";
-import valores from "../assets/img/sections/Valores.webp";
+import valores from "../assets/img/sections/4.svg";
 
 import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
 
 // Fondos de imágenes
-import nosotros from "../assets/img/sections/Quienes-Somos.webp";
-import mision from "../assets/img/sections/Misión.webp";
-import vision from "../assets/img/sections/Visión.webp";
+import nosotros from "../assets/img/sections/1.svg";
+import mision from "../assets/img/sections/2.svg";
+import vision from "../assets/img/sections/3.svg";
 import butsocial from "../assets/img/sections/Boton-Social.webp";
 import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
 import buttex from "../assets/img/sections/Boton-Textil.webp";
@@ -97,21 +96,21 @@ const sections = [
   {
     id: "nosotros",
     title: "¿Quiénes somos?",
-    text: "Creamos experiencias únicas personalizando cada detalle con la identidad de tu marca o evento, con el cuidado para poder comunicar el mensaje que buscas expresar.",
+    text: "Somos una empresa especializada en artículos promocionales e impresión personalizada, dedicada a ayudar a marcas, emprendedores y empresas a proyectar una imagen profesional y atractiva. Transformamos ideas en productos que comunican, conectan y dejan huella, ofreciendo calidad, creatividad y atención personalizada en cada proyecto.",
     img: nosotros,
     reverse: false,
   },
   {
     id: "mision",
     title: "Nuestra Misión",
-    text: "Comercializar y fabricar los más innovadores artículos promocionales, personalizados con la marca y la información solicitada de nuestros clientes; cumpliendo en puntualidad, calidad y precio.",
+    text: "Brindar soluciones creativas en artículos promocionales e impresión, ofreciendo productos de alta calidad que fortalezcan la identidad y posicionamiento de nuestros clientes, a través de un servicio confiable, eficiente y cercano.",
     img: mision,
     reverse: true,
   },
   {
     id: "vision",
     title: "Nuestra Visión",
-    text: "Incrementar a corto plazo la rentabilidad de nuestra empresa, siendo reconocidos en el medio por la preferencia y satisfacción de nuestros clientes, explorando nuevos mercados y atendiéndolos por segmentos.",
+    text: "Ser una empresa líder en el sector de artículos publicitarios e impresión en nuestra región, reconocida por nuestra innovación, compromiso, calidad y capacidad de convertir cada idea en una poderosa herramienta de marketing.",
     img: vision,
     reverse: false,
   },
@@ -120,10 +119,12 @@ const sections = [
     title: "Nuestros Valores",
     text: [
       "Pasión",
-      "Trabajo en equipo",
+      "Compromiso",
+      "Calidad",
+      "Responsabilidad",
+      "Servicio al cliente",
+      "Creatividad",
       "Diversidad e inclusión",
-      "Empatía",
-      "Integridad",
     ],
     img: valores,
     reverse: true,
@@ -156,18 +157,20 @@ const ServicesSection = () => {
     <>
       {/* Sección del logo y presentación */}
 
+      <div className="w-full h-2 bg-gradient-to-r from-[#00aeef] via-[#ec008c] via-50% to-[#fff200]" />
+
       <section
         className={`transition-all duration-500 ease-in-out ${
           isSticky
-            ? "fixed top-0 left-0 w-full bg-cover bg-center shadow-md z-50"
-            : "bg-cover bg-center pt-20 pb-12 text-center"
+            ? "fixed top-0 left-0 w-full bg-black shadow-md z-50"
+            : "bg-black pt-20 pb-12 text-center"
         }`}
-        style={{ backgroundImage: `url(${Fondocor})` }}
+
       >
         <div
           className={`max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
             isSticky
-              ? "flex-row items-center justify-between py-2"
+              ? "flex-row items-center justify-between py-0"
               : "flex-col items-center"
           }`}
         >
@@ -276,7 +279,7 @@ const ServicesSection = () => {
               id={id}
               className={`flex flex-col lg:flex-row ${
                 reverse ? "lg:flex-row-reverse" : ""
-              } items-center justify-center my-16 shadow-lg rounded-lg`}
+              } items-center justify-center my-16 shadow-md hover:shadow-2xl transition-shadow duration-300 rounded-lg `}
             >
               <div className="lg:w-1/2 text-center px-6 py-8">
                 <h3 className="text-3xl font-semibold text-gray-900 mb-4">
