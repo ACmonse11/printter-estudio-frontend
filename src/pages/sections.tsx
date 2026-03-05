@@ -14,10 +14,18 @@ import vision from "../assets/img/sections/3.svg";
 import butsocial from "../assets/img/sections/Boton-Social.webp";
 import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
 import buttex from "../assets/img/sections/Boton-Textil.webp";
+import Bordado from "../assets/img/icons/Bordado.svg";
+import Serigrafia from "../assets/img/icons/Serigrafia.svg";
+import Letreros from "../assets/img/icons/Letreros.svg";
+import DTFFuv from "../assets/img/icons/DTFuv.svg";
+import Impresiones from "../assets/img/icons/Impresion.svg";
+import Vinil from "../assets/img/icons/VinilTextil.svg";
+import DTFtextil from "../assets/img/icons/DTFtextil.svg";
+import Embalajes from "../assets/img/icons/Embalajes.svg";
 
-import sublimacion from "../assets/img/icons/Sublimación.svg";
+import sublimacion from "../assets/img/icons/Sublimacion.svg";
 import Laser from "../assets/img/icons/Grabado-Láser.svg";
-import Corte from "../assets/img/icons/Corte-CO2-CNC.svg";
+import Corte from "../assets/img/icons/CorteLaser.svg";
 import Resina from "../assets/img/icons/Resina-Epóxica.svg";
 
 // Array de técnicas y servicios
@@ -28,13 +36,40 @@ const techniques = [
       <img
         src={sublimacion}
         alt="Sublimación"
-        className="w-16 h-16 object-contain"
+        className="w-29 h-16 object-contain"
       />
     ),
   },
-  { name: "Estampado", icon: <FaStamp className="text-3xl text-black" /> },
-  { name: "Serigrafía", icon: <FaTshirt className="text-3xl text-black" /> },
-  { name: "Bordado", icon: <FaBorderStyle className="text-3xl text-black" /> },
+  { 
+    name: "Embalajes y displays personalizados",
+    icon: (
+      <img  
+        src={Embalajes}
+        alt="Embalajes"
+        className="w-30 h-16 object-contain"
+      />
+    ),
+  },
+  { name: "Serigrafía",
+    icon: (
+      <img
+        src={Serigrafia}
+        alt="Serigrafía"
+        className="w-24 h-16 object-contain"
+      />
+    ),
+  },
+  { 
+    name: "Bordado",
+    icon: (
+      <img
+        src={Bordado}
+        alt="Bordado"
+        className="w-24 h16 object-contain"
+      />
+    ),
+   },
+
   {
     name: "Grabado Láser",
     icon: (
@@ -46,18 +81,24 @@ const techniques = [
     ),
   },
   {
-    name: "Corte CO2 y CNC",
+    name: "Corte Laser",
     icon: (
       <img
         src={Corte}
-        alt="Corte CO2 y CNC"
-        className="w-20 h-20 object-contain"
+        alt="Corte Laser"
+        className="w-30 h-20 object-contain"
       />
     ),
   },
   {
-    name: "Papelería Social & Corporativa",
-    icon: <FaBook className="text-3xl text-black" />,
+    name: "Letreros",
+    icon: (
+      <img
+        src={Letreros}
+        alt="Letreros"
+        className="w- h-20 object-contain"
+      />
+    ),
   },
   {
     name: "Resina Epóxica",
@@ -65,10 +106,50 @@ const techniques = [
       <img
         src={Resina}
         alt="Resina Epóxica"
-        className="w-20 h-20 object-contain"
+        className="w-30 h-20 object-contain"
       />
     ),
   },
+  {
+    name: "DTF UV",
+    icon: (
+      <img
+        src={DTFFuv}    
+        alt="DTF UV"
+        className="w-30 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name: "Impresiones Digitales de alta calidad",
+    icon: (
+      <img
+        src={Impresiones}
+        alt="Impresiones Digitales de alta calidad"
+        className="w-30 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name : "Vinil Textil",
+    icon: (
+      <img
+        src={Vinil}
+        alt="Vinil Textil"
+        className="w-30 h-20 object-contain"
+      />
+    ),
+  },
+  {
+    name : "DTF Textil",
+    icon: (
+      <img
+        src={DTFtextil}
+        alt="DTF Textil"
+        className="w-30 h-20 object-contain"
+      />
+    ),
+  }
 ];
 
 const services = [
@@ -210,9 +291,9 @@ const ServicesSection = () => {
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
           {services.map(({ title, text, link, img }, index) => {
             const borderColors = [
-              "border-[#000000]",
-              "border-[#5b4e4f]",
-              "border-[#ccbab1]",
+              "border-[#00aeef]",
+              "border-[#fff200]",
+              "border-[#ec008c]",
             ];
             const borderColor = borderColors[index % borderColors.length];
 
