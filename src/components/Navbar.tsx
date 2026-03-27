@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import Logo from "../assets/img/logo/whitelogo.png";
+import Logo from "../assets/img/logo/LOGO NUEVO PRINTTER SIN FONDO.png";
 
 const Navbar = () => {
   const location = useLocation();
@@ -7,7 +7,13 @@ const Navbar = () => {
   const navbarColors: Record<string, string> = {
     "/Social": "bg-[#ccbab1]",
     "/Corporativo": "bg-[#000000]",
-    "/Textil": "bg-[#5b4e4f]",
+    "/Textil": "bg-[#00aeef]",
+    "/displays": "bg-[#54BAAD]",
+    "/kits": "bg-[#ec008c]",
+    "/tazas": "bg-[#57A161]",
+    "/termos": "bg-[#8C469C]",
+    "/articulos": "bg-[#fff200]",
+    
   };
 
   const navbarClass = navbarColors[location.pathname] || "bg-black bg-opacity-90";
@@ -35,7 +41,7 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`${navbarClass} text-white py-3 px-6 flex justify-between items-center fixed top-0 left-0 w-full z-50 transition-colors duration-300`}
+      className={`${navbarClass} text-white py-0 px-6 flex justify-between items-center fixed top-0 left-0 w-full z-50 transition-colors duration-300`}
     >
       {/* Logo */}
       <Link

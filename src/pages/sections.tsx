@@ -4,16 +4,12 @@ import { useEffect, useState } from "react";
 import logne from "../assets/img/logo/LOGO NUEVO PRINTTER SIN FONDO.png";
 import Footer from "../components/Footer";
 import valores from "../assets/img/sections/4.svg";
-
-import { FaTshirt, FaStamp, FaBorderStyle, FaBook } from "react-icons/fa";
+import videoHero from "../assets/video/Video Project.mp4";
 
 // Fondos de imágenes
 import nosotros from "../assets/img/sections/1.svg";
 import mision from "../assets/img/sections/2.svg";
 import vision from "../assets/img/sections/3.svg";
-import butsocial from "../assets/img/sections/Boton-Social.webp";
-import butcorp from "../assets/img/sections/Boton-Coporativo.webp";
-import buttex from "../assets/img/sections/Boton-Textil.webp";
 import Bordado from "../assets/img/icons/Bordado.svg";
 import Serigrafia from "../assets/img/icons/Serigrafia.svg";
 import Letreros from "../assets/img/icons/Letreros.svg";
@@ -22,6 +18,14 @@ import Impresiones from "../assets/img/icons/Impresion.svg";
 import Vinil from "../assets/img/icons/VinilTextil.svg";
 import DTFtextil from "../assets/img/icons/DTFtextil.svg";
 import Embalajes from "../assets/img/icons/Embalajes.svg";
+// Nuevas imagenes
+import Articulos from "../assets/img/sections/articulospromocionales.webp"
+import displays from "../assets/img/sections/displays&embalajes.webp"
+import kitssociales from "../assets/img/sections/kitssociales&corporativos.webp"
+import papeleriasocial from "../assets/img/sections/papeleriasocial&corporativa.webp"
+import tazas from "../assets/img/sections/tazas.webp"
+import termos from "../assets/img/sections/termos.webp"
+import textiles from "../assets/img/sections/textiles.webp"
 
 import sublimacion from "../assets/img/icons/Sublimacion.svg";
 import Laser from "../assets/img/icons/Grabado-Láser.svg";
@@ -154,22 +158,44 @@ const techniques = [
 
 const services = [
   {
-    title: "Corporativo",
-    text: "Articulos corporativo como estrategia para mejorar la relación y experiencia con tus clientes, proveedores y/o invitados.",
+    title: "Artículos Promocionales",
+
+    link: "/articulos",
+    img: Articulos,
+  },
+    {
+    title: "Displays y Embalajes",
+
+    link: "/displays",
+    img: displays,
+  },
+    {
+    title: "Kits Sociales & corporativos",
+    link: "/kits",
+    img: kitssociales,
+  },
+    {
+    title: "Papelería Social & Corporativa",
+
     link: "/Corporativo",
-    img: butcorp,
+    img: papeleriasocial,
   },
   {
-    title: "Textil",
-    text: "Articulos corporativos textiles entre otros tejidos y destinados para diferentes usos.",
+    title: "Tazas",
+
+    link: "/tazas",
+    img: tazas,
+  },
+  {
+    title: "Termos",
+    link: "/termos",
+    img: termos,
+  },
+    {
+    title: "Textiles",
     link: "/Textil",
-    img: buttex,
-  },
-  {
-    title: "Social",
-    text: "Souvenirs y obsequios distintivos, ideales para convertir cada detalle en un recuerdo inolvidable.",
-    link: "/Social",
-    img: butsocial,
+    img: textiles,
+    
   },
 ];
 
@@ -234,121 +260,138 @@ const ServicesSection = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+
+
   return (
     <>
       {/* Sección del logo y presentación */}
 
       <div className="w-full h-2 bg-gradient-to-r from-[#00aeef] via-[#ec008c] via-50% to-[#fff200]" />
 
-      <section
+     <section
+  className={`relative overflow-hidden transition-all duration-500 ease-in-out ${
+    isSticky
+      ? "fixed top-0 left-0 w-full bg-black shadow-md z-50"
+      : "bg-black pt-20 pb-12 text-center"
+  }`}
+>
+  {/* VIDEO DE FONDO */}
+  {!isSticky && (
+    <video
+      autoPlay
+      loop
+      muted
+      playsInline
+      className="absolute inset-0 w-full h-full object-cover"
+    >
+      <source src={videoHero} type="video/mp4" />
+    </video>
+  )}
+
+  {/* OVERLAY OSCURO (para que el texto se vea bien) */}
+  {!isSticky && (
+    <div className="absolute inset-0 bg-black/60"></div>
+  )}
+
+  {/* CONTENIDO */}
+  <div
+    className={`relative max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
+      isSticky
+        ? "flex-row items-center justify-between py-0"
+        : "flex-col items-center"
+    }`}
+  >
+    <a href="#Attendance" className="scroll-mt-50">
+      <img
+        src={logne}
+        alt="Printter Studios logo"
         className={`transition-all duration-500 ease-in-out ${
           isSticky
-            ? "fixed top-0 left-0 w-full bg-black shadow-md z-50"
-            : "bg-black pt-20 pb-12 text-center"
+            ? "w-32 md:w-40 lg:w-48 ml-0"
+            : "w-56 md:w-64 lg:w-[25rem] mb-6"
         }`}
+      />
+    </a>
 
-      >
-        <div
-          className={`max-w-6xl mx-auto px-6 flex transition-all duration-500 ease-in-out ${
-            isSticky
-              ? "flex-row items-center justify-between py-0"
-              : "flex-col items-center"
-          }`}
-        >
-          {/* Logo alineado a la esquina izquierda */}
-          <a href="#Attendance" className="scroll-mt-50">
-            <img
-              src={logne}
-              alt="Printter Studios logo"
-              className={`transition-all duration-500 ease-in-out ${
-                isSticky
-                  ? "w-32 md:w-40 lg:w-48 ml-0"
-                  : "w-56 md:w-64 lg:w-[25rem] mb-6"
-              }`}
-              loading="lazy"
-            />
-          </a>
+    <h2
+      className={`text-2xl font-bold text-white transition-all duration-500 ease-in-out ${
+        isSticky ? "text-right ml-auto" : "text-center"
+      }`}
+    >
+      "Tu marca, tu esencia"
+    </h2>
+  </div>
+</section>
 
-          {/* Texto alineado a la esquina derecha */}
-          <h2
-            className={`text-2xl font-bold text-white transition-all duration-500 ease-in-out ${
-              isSticky ? "text-right ml-auto" : "text-center"
-            }`}
-          >
-            "Tu marca, tu esencia"
-          </h2>
-        </div>
-      </section>
-
-      {/* Espacio para evitar que el contenido se superponga al logo */}
-      {isSticky && <div className="h-80"></div>}
 
       {/* Sección de Servicios */}
       <section id="Attendance" className="py-20 bg-white scroll-mt-40">
         <p className="text-3xl font-bold text-black text-center mb-12">
           Nuestros Servicios
         </p>
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-          {services.map(({ title, text, link, img }, index) => {
-            const borderColors = [
-              "border-[#00aeef]",
-              "border-[#fff200]",
-              "border-[#ec008c]",
-            ];
-            const borderColor = borderColors[index % borderColors.length];
+       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 items-stretch ">
+  {services.map(({ title, link, img }, index) => {
+    const borderColors = [
+      "border-[#fff200]",
+      "border-[#54BAAD]",
+      "border-[#ec008c]",
+      "border-[#000000]",
+      "border-[#57A161]",
+      "border-[#8C469C]",
+      "border-[#00aeef]",
+    ];
 
-            return (
-              <motion.div
-                key={index}
-                initial={{ y: 100, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.8 }}
-                whileHover={{ scale: 1.05 }}
-                className={`relative bg-white p-8 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden`}
-              >
-                <Link to={link} onClick={handleLinkClick} className="block">
-                  <h3 className="text-3xl font-semibold text-black mb-4">
-                    {title}
-                  </h3>
-                  <p className="text-gray-700 mb-4 leading-relaxed">{text}</p>
+    const borderColor = borderColors[index % borderColors.length];
 
-                  {/* Imagen visible solo en mobile */}
-                  <img
-                    src={img}
-                    alt={`Imagen de servicio ${title}`}
-                    className="block lg:hidden w-full h-40 object-cover rounded-md mt-4"
-                    loading="lazy"
-                  />
+    return (
+      <div
+      >
+<motion.div
+  initial={{ y: 100, opacity: 0 }}
+  animate={{ y: 0, opacity: 1 }}
+  transition={{ duration: 0.5, ease: "easeOut" }}
+  whileHover={{ scale: 1.02 }}
+  className={`w-full relative bg-white p-6 rounded-lg shadow-lg border-l-8 ${borderColor} text-center hover:shadow-2xl transition-all overflow-hidden min-h-[200px] flex flex-col justify-center`}
+>
+  <Link to={link} onClick={handleLinkClick} className="block">
+    <h3 className="text-2xl font-semibold text-black mb-3">
+      {title}
+    </h3>
 
-                  {/* Botones ver más */}
-                  <button
-                    className="block lg:hidden mt-4 w-full px-6 py-2 rounded-md text-white font-semibold transition-all objecto-cover"
-                    style={{ backgroundColor: buttonColors[title] }}
-                  >
-                    Ver más
-                  </button>
+    <img
+      src={img}
+      alt={`Imagen de servicio ${title}`}
+      className="block lg:hidden w-full h-32 object-cover rounded-md mt-3"
+      loading="lazy"
+    />
 
-                  {/* Imagen animada visible solo en desktop */}
-                  <motion.div
-                    className="hidden lg:flex opacity-0 absolute inset-0 items-center justify-center bg-black bg-opacity-70 transition-opacity"
-                    whileHover={{ opacity: 1 }}
-                    transition={{ duration: 0.4 }}
-                  >
-                    <motion.img
-                      src={img}
-                      alt={`Imagen de servicio ${title}`}
-                      className="w-full h-full object-cover rounded-lg"
-                      initial={{ scale: 1 }}
-                      whileHover={{ scale: 1.1 }}
-                      transition={{ duration: 0.3 }}
-                      loading="lazy"
-                    />
-                  </motion.div>
-                </Link>
-              </motion.div>
-            );
-          })}
-        </div>
+    <button
+      className="block lg:hidden mt-3 w-full px-5 py-2 rounded-md text-white font-semibold transition-all"
+      style={{ backgroundColor: buttonColors[title] }}
+    >
+      Ver más
+    </button>
+
+    <motion.div
+      className="hidden lg:flex opacity-0 absolute inset-0 items-center justify-center bg-black bg-opacity-70"
+      whileHover={{ opacity: 1 }}
+      transition={{ duration: 0.25, ease: "easeOut" }}
+    >
+      <motion.img
+        src={img}
+        alt={`Imagen de servicio ${title}`}
+        className="w-full h-full object-cover rounded-lg"
+        whileHover={{ scale: 1.1 }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
+        loading="lazy"
+      />
+    </motion.div>
+  </Link>
+</motion.div>
+      </div>
+    );
+  })}
+</div>
       </section>
 
       {/* Sección Informativa */}
@@ -402,9 +445,9 @@ const ServicesSection = () => {
             {techniques.map(({ name, icon }, index) => (
               <div
                 key={index}
-                className="flex flex-col items-center justify-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all"
+                className="flex flex-col items-center justify-center bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all "
               >
-                <div className="flex justify-center items-center">{icon}</div>
+                <div className="flex justify-center items-center ">{icon}</div>
                 <h3 className="text-xl font-semibold text-gray-800 mt-4">
                   {name}
                 </h3>
