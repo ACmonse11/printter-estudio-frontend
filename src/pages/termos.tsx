@@ -1,17 +1,10 @@
-import { useState } from "react";
+import React, { Suspense } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import portadacor from "../assets/img/corporative/Portada-Corp.webp";
-import kits from "../assets/img/corporative/Kits.webp";
-import reconocimiento from "../assets/img/corporative/Reconocimiento.webp";
-import agendas from "../assets/img/corporative/Agendas.webp";
-import articulos from "../assets/img/corporative/Articulos-Promo.webp";
-import cajas from "../assets/img/corporative/Caja-Perso.webp";
-import signs from "../assets/img/corporative/Señales.webp";
-import regalos from "../assets/img/corporative/Regalos-Personalizados.webp";
-import papeleria from "../assets/img/corporative/Papeleria-Corporativa.webp";
 
-import React, { Suspense } from "react";
+import termos from "../assets/img/termo/termo.termo.webp";
+import plastico from "../assets/img/termo/plastico.webp";
+import sublimacion from "../assets/img/termo/sublimacion.webp";
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -24,212 +17,670 @@ interface SectionProps {
 }
 
 const fadeInVariants = {
-  hidden: { opacity: 0, y: 50 },
+  hidden: {
+    opacity: 0,
+    y: 40,
+  },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.4, ease: "easeOut" },
+    transition: {
+      duration: 0.7,
+      ease: "easeOut",
+    },
   },
-  exit: { opacity: 0, y: -50, transition: { duration: 0.3 } },
 };
 
 const Section = ({ children, id }: SectionProps) => {
   const { ref, inView } = useInView({
-    triggerOnce: false,
-    threshold: 0,
+    triggerOnce: true,
+    threshold: 0.1,
   });
-  
 
   return (
-    <motion.div
+    <motion.section
       ref={ref}
       id={id}
-      className="py-16"
       variants={fadeInVariants}
       initial="hidden"
       animate={inView ? "visible" : "hidden"}
     >
       {children}
-    </motion.div>
+    </motion.section>
   );
 };
 
 const services = [
   {
-    title: "Kits",
-    desc: "Armamos tus kits para que te enfoques en lo que realmente importa.",
-    img: kits,
+    title: "PLASTICOS",
+    img: plastico,
   },
   {
-    title: "Reconocimientos",
-    desc: "Herramientas que valoran a las personas y potencian su compromiso y rendimiento.",
-    img: reconocimiento,
+    title: "TERMOS",
+    img: termos,
   },
   {
-    title: "Agendas",
-    desc: "Desde un regalo de bienvenida hasta para tus eventos mas importantes.",
-    img: agendas,
-  },
-  {
-    title: "Artículos Promocionales",
-    desc: "Ofrecemos una selección de artículos que fortalezcan la identidad de las marcas.",
-    img: articulos,
-  },
-  {
-    title: "Papelería Corporativa",
-    desc: "Papelería con diseño corporativo que proyecta profesionalismo y refuerza la imagen de tu empresa.",
-    img: papeleria,
-  },
-  {
-    title: "Regalos Corporativos",
-    desc: "Personalizamos cada detalle con la identidad de tu empresa.",
-    img: regalos,
-  },
-  {
-    title: "Cajas Personalizadas",
-    desc: "Diseñamos cajas y empaques que protegen tus envíos y reflejan la esencia de tu marca.",
-    img: cajas,
-  },
-  {
-    title: "Señalética",
-    desc: "Ofrecemos servicio de impresión de señalización y decoración para empresas y comercios.",
-    img: signs,
+    title: "SUBLIMACIÓN",
+    img: sublimacion,
   },
 ];
 
-const Corporate = () => {
-  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
-  const [showMore, setShowMore] = useState(false);
-
-  const handleClick = () => {
-    setShowMore(!showMore);
-  };
-
+const Termos = () => {
   return (
-    <>
+    <div className="overflow-x-hidden bg-[#dcefff]">
+
       <Navbar />
-      <div
-        className="min-h-[60vh] flex items-center justify-center bg-gradient-to-r from-[#CCBAB1] to-[#D9D9D9] relative"
-        style={{
-          backgroundImage: `url(${portadacor})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
+
+      {/* HERO */}
+      <section
+        className="
+        relative
+        overflow-hidden
+        bg-[#a6ceef]
+        pt-28
+        sm:pt-32
+        pb-16
+        sm:pb-24
+      "
       >
-        <div className="container mx-auto px-6 py-12 flex flex-col items-center text-white relative z-10">
-          <div className="text-center">
-            <motion.h1
-              className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 drop-shadow-lg"
-              initial={{ opacity: 0, y: -50 }}
+
+        {/* DECORATIONS */}
+        <div className="
+          absolute
+          top-[-120px]
+          right-[-120px]
+          w-[320px]
+          sm:w-[450px]
+          h-[320px]
+          sm:h-[450px]
+          bg-[#6eb6e7]
+          opacity-30
+          rounded-full
+          blur-3xl
+        "></div>
+
+        <div className="
+          absolute
+          bottom-[-150px]
+          left-[-150px]
+          w-[350px]
+          sm:w-[500px]
+          h-[350px]
+          sm:h-[500px]
+          bg-white
+          opacity-20
+          rounded-full
+          blur-3xl
+        "></div>
+
+        {/* GRID EFFECT */}
+        <div className="
+          absolute
+          inset-0
+          opacity-[0.05]
+          bg-[radial-gradient(#163047_1px,transparent_1px)]
+          [background-size:22px_22px]
+        "></div>
+
+        <div className="
+          max-w-7xl
+          mx-auto
+          px-4
+          sm:px-6
+          lg:px-8
+          relative
+          z-10
+        ">
+
+          <div className="
+            grid
+            grid-cols-1
+            lg:grid-cols-2
+            gap-12
+            lg:gap-16
+            items-start
+          ">
+
+            {/* LEFT */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
+              transition={{ duration: 0.8 }}
+              className="text-center lg:text-left"
             >
-              Promocionales Corporativos
-            </motion.h1>
-            <motion.p
-              className="text-sm sm:text-base md:text-lg text-center mb-6"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.3, duration: 1 }}
+
+              {/* BADGE */}
+              <div className="
+                inline-flex
+                items-center
+                bg-white/70
+                backdrop-blur-md
+                px-5
+                py-2
+                rounded-full
+                text-[#163047]
+                text-sm
+                sm:text-base
+                font-semibold
+                shadow-lg
+                mb-8
+                border
+                border-white/40
+              ">
+                Soluciones Corporativas Premium
+              </div>
+
+              {/* TITLE */}
+              <h1 className="
+                text-4xl
+                sm:text-5xl
+                lg:text-7xl
+                font-black
+                text-[#163047]
+                leading-[1.05]
+              ">
+                TERMOS
+                
+              </h1>
+
+              {/* DESCRIPTION */}
+              <p className="
+                mt-6
+                text-base
+                sm:text-lg
+                lg:text-xl
+                text-[#35556d]
+                leading-relaxed
+                max-w-2xl
+                mx-auto
+                lg:mx-0
+              ">
+                Descubre nuestra amplia variedad de termos disponibles en distintos materiales, desde acero inoxidable de alta resistencia hasta metálicos y plásticos rígidos.
+              </p>
+
+              {/* BUTTONS */}
+              <div className="
+                mt-10
+                flex
+                flex-col
+                sm:flex-row
+                gap-4
+                justify-center
+                lg:justify-start
+              ">
+
+                <a
+                  href="#services"
+                  className="
+                    w-full
+                    sm:w-auto
+                    bg-[#163047]
+                    hover:bg-[#244864]
+                    text-white
+                    px-8
+                    py-4
+                    rounded-2xl
+                    font-bold
+                    text-base
+                    sm:text-lg
+                    shadow-[0_15px_35px_rgba(0,0,0,0.18)]
+                    transition-all
+                    duration-300
+                    hover:scale-[1.03]
+                    text-center
+                  "
+                >
+                  Ver Servicios
+                </a>
+
+                <a
+                  href="https://wa.me/5219833110283"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="
+                    w-full
+                    sm:w-auto
+                    bg-white/70
+                    backdrop-blur-md
+                    hover:bg-white
+                    text-[#163047]
+                    px-8
+                    py-4
+                    rounded-2xl
+                    font-semibold
+                    text-base
+                    sm:text-lg
+                    shadow-lg
+                    border
+                    border-white/40
+                    transition-all
+                    duration-300
+                    hover:scale-[1.03]
+                    text-center
+                  "
+                >
+                  Contactar
+                </a>
+              </div>
+            </motion.div>
+
+            {/* RIGHT */}
+            <motion.div
+              className="relative hidden lg:block"
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
             >
-              Descubre cómo un detalle puede mejorar la relación y experiencia
-              con tus clientes, proveedores e invitados.
-            </motion.p>
-            <a href="#services">
-              <motion.button
-                className="bg-transparent text-white px-5 py-2 sm:px-6 sm:py-3 rounded-lg font-bold text-base border-2 border-white hover:bg-white hover:text-gray-900 transition duration-150"
-                whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.9 }}
-                onClick={handleClick}
-              >
-                Ver más
-              </motion.button>
-            </a>
-          </div>
-        </div>
-      </div>
 
-      <Section id="servicios">
-        <div className="min-h-[50vh] max-w-7xl mx-auto text-center px-4 sm:px-6">
-          <div
-            id="services"
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 justify-items-center scroll-mt-50"
-          >
-            {services.map((service, index) => (
-              <motion.div
-                key={index}
-                className="relative transition"
-                variants={fadeInVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: false }}
-                onMouseEnter={() => setHoveredIndex(index)}
-                onMouseLeave={() => setHoveredIndex(null)}
-              >
-                {/* Mobile: imagen arriba flotante + carta debajo */}
-                <div className="lg:hidden flex flex-col items-center relative mb-8">
-                  {/* Imagen flotando */}
-                  <div className="z-10 relative">
-                    <img
-                      src={service.img}
-                      alt={service.title}
-                      className="w-64 h-65 object-contain -mb-7 rounded-t-xl"
-                    />
-                  </div>
+              <div className="
+                bg-white/30
+                backdrop-blur-xl
+                border
+                border-white/40
+                rounded-[40px]
+                p-8
+                shadow-[0_25px_80px_rgba(0,0,0,0.15)]
+              ">
 
-                  {/* Carta con texto */}
-                  <div className="bg-white rounded-xl shadow-md px-4 pt-8 pb-4 w-64 text-center z-0">
-                    <h3 className="text-base font-bold text-[#000] mb-1">
-                      {service.title}
-                    </h3>
-                    <p className="text-sm text-gray-700">{service.desc}</p>
-                  </div>
-                </div>
+                <div className="grid grid-cols-2 gap-5">
 
-                {/* Desktop: carta clásica con hover */}
-                <div className="hidden lg:flex w-65 h-60 bg-white rounded-xl shadow-lg hover:shadow-xl transition items-center justify-center overflow-hidden">
-                  {hoveredIndex === index ? (
-                    <img
-                      src={service.img}
-                      alt={service.title}
-                      className="w-full h-full object-contain transition-all duration-500 transform hover:scale-110"
-                    />
-                  ) : (
-                    <div className="text-center px-2">
-                      <h3 className="text-base font-bold text-[#000] mb-1">
+                  {services.slice(0, 4).map((service, index) => (
+                    <div
+                      key={index}
+                      className="
+                        bg-white
+                        rounded-3xl
+                        p-5
+                        shadow-lg
+                        hover:shadow-2xl
+                        transition-all
+                        duration-300
+                        hover:-translate-y-2
+                      "
+                    >
+                      <img
+                        src={service.img}
+                        alt={service.title}
+                        className="
+                          w-full
+                          h-40
+                          object-cover
+                          rounded-2xl
+                          mb-4
+                        "
+                      />
+
+                      <h3 className="
+                        text-[#163047]
+                        font-bold
+                        text-lg
+                      ">
                         {service.title}
                       </h3>
-                      <p className="text-sm text-gray-700">{service.desc}</p>
                     </div>
-                  )}
+                  ))}
                 </div>
-              </motion.div>
-            ))}
+              </div>
+            </motion.div>
           </div>
         </div>
-      </Section>
-      <div className="flex justify-center my-1 px-4">
-  <a
-    href="https://wa.me/5219833110283?text=Me%20gustaría%20ver%20su%20catálogo"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="bg-[#000] text-white py-2 px-4 rounded-lg font-bold text-lg hover:bg-[#232323] transition duration-300 text-center"
-  >
-    Consultar catálogo
-  </a>
-</div>
 
-      <Suspense fallback={<div>Loading Different...</div>}>
+        {/* WAVE */}
+        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+          <svg
+            className="relative block w-full h-[80px] sm:h-[120px]"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 1440 320"
+          >
+            <path
+              fill="#dcefff"
+              fillOpacity="1"
+              d="M0,224L60,208C120,192,240,160,360,165.3C480,171,600,213,720,224C840,235,960,213,1080,192C1200,171,1320,149,1380,138.7L1440,128L1440,320L0,320Z"
+            ></path>
+          </svg>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <Section id="services">
+
+        <section className="
+          relative
+          bg-[#dcefff]
+          py-16
+          sm:py-24
+          overflow-hidden
+        ">
+
+          {/* SHAPES */}
+          <div className="absolute top-10 left-10 w-40 h-40 border border-[#7ab8e4] rounded-full opacity-20"></div>
+
+          <div className="absolute bottom-10 right-10 w-56 h-56 border border-[#7ab8e4] rounded-full opacity-20"></div>
+
+          <div className="
+            max-w-7xl
+            mx-auto
+            px-4
+            sm:px-6
+            lg:px-8
+            relative
+            z-10
+          ">
+
+            {/* TITLE */}
+            <div className="text-center mb-16 sm:mb-20">
+
+              <span className="
+                bg-[#2d75b7]
+                text-white
+                px-6
+                py-2
+                rounded-full
+                text-sm
+                font-semibold
+                shadow-lg
+              ">
+                SOLUCIONES CORPORATIVAS
+              </span>
+
+              <h2 className="
+                mt-8
+                text-4xl
+                sm:text-5xl
+                lg:text-7xl
+                font-black
+                text-[#082b5b]
+              ">
+                Nuestros Servicios
+              </h2>
+
+              <div className="
+                w-28
+                h-1
+                bg-[#2d75b7]
+                mx-auto
+                rounded-full
+                mt-5
+              "></div>
+
+              <p className="
+                mt-8
+                max-w-3xl
+                mx-auto
+                text-base
+                sm:text-lg
+                lg:text-xl
+                text-[#35556d]
+                leading-relaxed
+              ">
+                Elige la técnica de personalización que mejor se adapte a tu diseño —grabado láser, serigrafía o impresión DTF UV— y crea un producto único que combine funcionalidad y estilo con tu marca.
+              </p>
+            </div>
+
+            {/* GRID */}
+            <div className="
+              grid
+              grid-cols-1
+              sm:grid-cols-2
+              lg:grid-cols-4
+              gap-6
+              sm:gap-8
+            ">
+
+              {services.map((service, index) => (
+                <motion.div
+                  key={index}
+                  whileHover={{ y: -10 }}
+                  transition={{ duration: 0.3 }}
+                  className="
+                    group
+                    bg-white
+                    rounded-[30px]
+                    overflow-hidden
+                    shadow-xl
+                    hover:shadow-2xl
+                    transition-all
+                    duration-500
+                  "
+                >
+
+                  {/* IMAGE */}
+                  <div className="
+                    relative
+                    overflow-hidden
+                    h-56
+                    sm:h-64
+                  ">
+
+                    <div className="
+                      absolute
+                      inset-0
+                      bg-[#d7ecff]
+                    "></div>
+
+                    <img
+                      src={service.img}
+                      alt={service.title}
+                      className="
+                        relative
+                        z-10
+                        w-full
+                        h-full
+                        object-contain
+                        p-6
+                        group-hover:scale-110
+                        transition-transform
+                        duration-700
+                      "
+                    />
+                  </div>
+
+                  {/* CONTENT */}
+                  <div className="px-6 pb-8 text-center">
+
+                    <h3 className="
+                      text-xl
+                      sm:text-2xl
+                      font-black
+                      text-[#163047]
+                      mb-4
+                    ">
+                      {service.title}
+                    </h3>
+
+                    <div className="
+                      w-14
+                      h-1
+                      bg-[#2d75b7]
+                      mx-auto
+                      rounded-full
+                      mb-4
+                    "></div>
+
+                    <p className="
+                      text-sm
+                      sm:text-base
+                      text-[#4f6679]
+                      leading-relaxed
+                    ">
+                      {service.desc}
+                    </p>
+
+                    <button className="
+                      mt-6
+                      w-12
+                      h-12
+                      rounded-full
+                      bg-[#2d75b7]
+                      text-white
+                      text-xl
+                      shadow-lg
+                      hover:scale-110
+                      transition-all
+                      duration-300
+                    ">
+                      →
+                    </button>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </section>
+      </Section>
+
+      {/* CTA */}
+      <section className="
+        bg-[#dcefff]
+        py-16
+        sm:py-24
+        px-4
+        sm:px-6
+      ">
+
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="
+            max-w-6xl
+            mx-auto
+            bg-[#163047]
+            rounded-[35px]
+            sm:rounded-[45px]
+            overflow-hidden
+            relative
+            shadow-[0_25px_80px_rgba(0,0,0,0.25)]
+          "
+        >
+
+          {/* EFFECTS */}
+          <div className="
+            absolute
+            top-[-50px]
+            right-[-50px]
+            w-64
+            h-64
+            bg-[#4f9ad1]
+            opacity-20
+            rounded-full
+            blur-3xl
+          "></div>
+
+          {/* CONTENT */}
+          <div className="
+            relative
+            z-10
+            px-6
+            sm:px-12
+            lg:px-20
+            py-14
+            sm:py-20
+            text-center
+          ">
+
+            <h2 className="
+              text-3xl
+              sm:text-5xl
+              lg:text-6xl
+              font-black
+              text-white
+              leading-tight
+            ">
+              Lleva tu marca
+              <span className="block text-[#a6ceef]">
+                al siguiente nivel
+              </span>
+            </h2>
+
+            <p className="
+              mt-6
+              max-w-3xl
+              mx-auto
+              text-base
+              sm:text-lg
+              lg:text-xl
+              text-[#d7ebf7]
+              leading-relaxed
+            ">
+              Diseñamos soluciones promocionales modernas,
+              profesionales y visualmente impactantes para
+              empresas que buscan destacar.
+            </p>
+
+            {/* BUTTONS */}
+            <div className="
+              mt-10
+              flex
+              flex-col
+              sm:flex-row
+              justify-center
+              gap-4
+            ">
+
+              <a
+                href="https://printterestudio.com/bio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  w-full
+                  sm:w-auto
+                  bg-[#a6ceef]
+                  hover:bg-[#cce9ff]
+                  text-[#163047]
+                  px-10
+                  py-4
+                  rounded-2xl
+                  font-black
+                  text-base
+                  sm:text-lg
+                  shadow-xl
+                  transition-all
+                  duration-300
+                  hover:scale-105
+                "
+              >
+                Consultar Catálogo
+              </a>
+
+              <a
+                href="#services"
+                className="
+                  w-full
+                  sm:w-auto
+                  border
+                  border-white/30
+                  hover:bg-white/10
+                  text-white
+                  px-10
+                  py-4
+                  rounded-2xl
+                  font-semibold
+                  text-base
+                  sm:text-lg
+                  transition-all
+                  duration-300
+                "
+              >
+                Ver Servicios
+              </a>
+            </div>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* COMPONENTS */}
+      <Suspense fallback={<div>Cargando...</div>}>
         <Different />
       </Suspense>
 
-      <Suspense fallback={<div>Loading FormContac...</div>}>
+      <Suspense fallback={<div>Cargando formulario...</div>}>
         <FormContac type="corporative" />
       </Suspense>
 
       <Footer />
-    </>
+    </div>
   );
 };
 
-export default Corporate;
+export default Termos;

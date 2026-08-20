@@ -1,11 +1,11 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
-import Sections from './pages/Sections';
-import Corporate from './pages/Corporate';
+import Sections from './pages/sections';
 import PrivacyPolicy from './pages/Privacy_Policy';
 import Textile from './pages/Textil';
 import Articulos from './pages/articulos';
-import Displays from './pages/displays';
+import Embalajes from './pages/Embalajes';
+import Papeleria from './pages/Papeleria';
 import Kits from './pages/kits';
 import Tazas from './pages/tazas';
 import Termos from './pages/termos';
@@ -17,14 +17,14 @@ const App: React.FC = () => {
     <>
       <Routes> 
         <Route path="/" element={<Sections />} />
-        <Route path="/Corporativo" element={<Corporate />} />
         <Route path="/Textil" element={<Textile />} />
-        <Route path="/articulos" element={<Articulos />} />
+        <Route path="/Articulos" element={<Articulos />} />
         <Route path="/Privacy_Policy" element={<PrivacyPolicy />} />
-        <Route path="/displays" element={<Displays />} />
-        <Route path="/kits" element={<Kits />} />
-        <Route path="/tazas" element={<Tazas />} />
-        <Route path="/termos" element={<Termos />} />
+        <Route path="/Embalajes" element={<Embalajes />} />
+        <Route path="/Papeleria" element={<Papeleria />} />
+        <Route path="/Kits" element={<Kits />} />
+        <Route path="/Tazas" element={<Tazas />} />
+        <Route path="/Termos" element={<Termos />} />
       </Routes>
       <WhatsappButton />
     </>

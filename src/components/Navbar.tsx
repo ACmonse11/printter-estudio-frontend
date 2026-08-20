@@ -5,14 +5,13 @@ const Navbar = () => {
   const location = useLocation();
 
   const navbarColors: Record<string, string> = {
-    "/Social": "bg-[#ccbab1]",
-    "/Corporativo": "bg-[#000000]",
-    "/Textil": "bg-[#00aeef]",
-    "/displays": "bg-[#54BAAD]",
-    "/kits": "bg-[#ec008c]",
-    "/tazas": "bg-[#57A161]",
-    "/termos": "bg-[#8C469C]",
-    "/articulos": "bg-[#fff200]",
+    "/Termos": "bg-[#a6ceef]",
+    "/Tazas": "bg-[#a6a6a6]",
+    "/Textil": "bg-[#ffbd59]",
+    "/Articulos": "bg-[#ffde59]",
+    "/Papeleria": "bg-[#ffecf5]",
+    "/Embalajes": "bg-[#b4dbcd]",
+    "/Kits": "bg-[#e6ccad]",
     
   };
 
